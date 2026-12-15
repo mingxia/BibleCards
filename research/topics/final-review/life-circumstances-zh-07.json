@@ -1,0 +1,2655 @@
+{
+  "schemaVersion": 1,
+  "status": "reviewed_batch_not_runtime",
+  "sourceCommit": "6aac348d1b4b556c0cc776d7138513e248c47a64",
+  "bibleBlobSha": "1bcc9a9a6b76061ad5052bc5849900b8af442a4d",
+  "indexBase": 0,
+  "reviewScope": "第七批：患难与逆境收尾、忧虑候选及相邻上下文",
+  "counts": {
+    "originalGroups": 48,
+    "overlapPairs": 0,
+    "approvedPassages": 39
+  },
+  "entries": [
+    {
+      "id": "PSA.27.4-6",
+      "topic": "adversity",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          27,
+          4
+        ],
+        "end": [
+          27,
+          6
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留寻求神、患难中蒙保守及赞美的连续诗段。",
+      "originalGroupIndices": [
+        52,
+        53
+      ],
+      "originalGroups": [
+        {
+          "index": 52,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              27,
+              5
+            ],
+            "end": [
+              27,
+              5
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:22",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 53,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              27,
+              6
+            ],
+            "end": [
+              27,
+              6
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:23",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7677,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 7678,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 7679,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.31.7-8",
+      "topic": "adversity",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          31,
+          7
+        ],
+        "end": [
+          31,
+          8
+        ]
+      },
+      "decision": "approved",
+      "reason": "神看见困苦及诗人的获救见证。",
+      "originalGroupIndices": [
+        54
+      ],
+      "originalGroups": [
+        {
+          "index": 54,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              31,
+              7
+            ],
+            "end": [
+              31,
+              7
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-022:7",
+              "reviewFile": "clarke-01",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7702,
+            "rowIndices": [
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.31.22-24",
+      "topic": "adversity",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          31,
+          22
+        ],
+        "end": [
+          31,
+          24
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留呼求蒙垂听的前提与壮胆劝勉。",
+      "originalGroupIndices": [
+        55
+      ],
+      "originalGroups": [
+        {
+          "index": 55,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              31,
+              23
+            ],
+            "end": [
+              31,
+              23
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-020:2",
+              "reviewFile": "clarke-03",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7709,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 7710,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.32.5-7",
+      "topic": "adversity",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          32,
+          5
+        ],
+        "end": [
+          32,
+          7
+        ]
+      },
+      "decision": "approved",
+      "reason": "补足认罪蒙赦的语境，不把诗歌比喻当作物理安全保证。",
+      "originalGroupIndices": [
+        56
+      ],
+      "originalGroups": [
+        {
+          "index": 56,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              32,
+              6
+            ],
+            "end": [
+              32,
+              7
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-020:0",
+              "reviewFile": "clarke-03",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7713,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 7714,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.34.18-20",
+      "topic": "adversity",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          34,
+          18
+        ],
+        "end": [
+          34,
+          20
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留伤心者蒙亲近及义人受苦的完整诗段。",
+      "originalGroupIndices": [
+        57
+      ],
+      "originalGroups": [
+        {
+          "index": 57,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              34,
+              19
+            ],
+            "end": [
+              34,
+              19
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-021:4",
+              "reviewFile": "clarke-03",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p534:27",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7731,
+            "rowIndices": [
+              3
+            ]
+          },
+          {
+            "cardId": 7732,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.68.5-6",
+      "topic": "adversity",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          68,
+          5
+        ],
+        "end": [
+          68,
+          6
+        ]
+      },
+      "decision": "approved",
+      "reason": "孤儿寡妇及孤独者的照顾，保留诗歌语境。",
+      "originalGroupIndices": [
+        65
+      ],
+      "originalGroups": [
+        {
+          "index": 65,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              68,
+              6
+            ],
+            "end": [
+              68,
+              6
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-037:0",
+              "reviewFile": "clarke-03",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7963,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.69.32-34",
+      "topic": "adversity",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          69,
+          32
+        ],
+        "end": [
+          69,
+          34
+        ]
+      },
+      "decision": "approved",
+      "reason": "完整呈现穷乏者蒙垂听及赞美。",
+      "originalGroupIndices": [
+        66
+      ],
+      "originalGroups": [
+        {
+          "index": 66,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              69,
+              33
+            ],
+            "end": [
+              69,
+              33
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-037:3",
+              "reviewFile": "clarke-03",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7991,
+            "rowIndices": [
+              2
+            ]
+          },
+          {
+            "cardId": 7992,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 7993,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.71.2-4",
+      "topic": "adversity",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          71,
+          2
+        ],
+        "end": [
+          71,
+          4
+        ]
+      },
+      "decision": "approved",
+      "reason": "完整求救祷告。",
+      "originalGroupIndices": [
+        67
+      ],
+      "originalGroups": [
+        {
+          "index": 67,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              71,
+              3
+            ],
+            "end": [
+              71,
+              3
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-022:10",
+              "reviewFile": "clarke-01",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7996,
+            "rowIndices": [
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 7997,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.71.19-21",
+      "topic": "adversity",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          71,
+          19
+        ],
+        "end": [
+          71,
+          21
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留诗人对神公义的赞美、复兴盼望及祈求。",
+      "originalGroupIndices": [
+        68
+      ],
+      "originalGroups": [
+        {
+          "index": 68,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              71,
+              20
+            ],
+            "end": [
+              71,
+              20
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-021:7",
+              "reviewFile": "clarke-03",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p540:31",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p568:17",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8003,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.107.13-16",
+      "topic": "adversity",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          107,
+          13
+        ],
+        "end": [
+          107,
+          16
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留呼求、获救与感谢的诗歌单元。",
+      "originalGroupIndices": [
+        69
+      ],
+      "originalGroups": [
+        {
+          "index": 69,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              107,
+              14
+            ],
+            "end": [
+              107,
+              14
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-037:4",
+              "reviewFile": "clarke-03",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8289,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 8290,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.107.19-22",
+      "topic": "adversity",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          107,
+          19
+        ],
+        "end": [
+          107,
+          22
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留呼求、医治及感谢的历史诗歌见证，不作普遍医治承诺。",
+      "originalGroupIndices": [
+        70
+      ],
+      "originalGroups": [
+        {
+          "index": 70,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              107,
+              19
+            ],
+            "end": [
+              107,
+              19
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-021:10",
+              "reviewFile": "clarke-03",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8291,
+            "rowIndices": [
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 8292,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.129.1-3",
+      "topic": "adversity",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          129,
+          1
+        ],
+        "end": [
+          129,
+          3
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留以色列群体的受苦见证及诗歌意象。",
+      "originalGroupIndices": [
+        71,
+        72
+      ],
+      "originalGroups": [
+        {
+          "index": 71,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              129,
+              1
+            ],
+            "end": [
+              129,
+              1
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p522:1",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 72,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              129,
+              2
+            ],
+            "end": [
+              129,
+              2
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p522:2",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8434,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.138.6-8",
+      "topic": "adversity",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          138,
+          6
+        ],
+        "end": [
+          138,
+          8
+        ]
+      },
+      "decision": "approved",
+      "reason": "完整保留低微者蒙看顾、患难及祈求。",
+      "originalGroupIndices": [
+        73,
+        74
+      ],
+      "originalGroups": [
+        {
+          "index": 73,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              138,
+              7
+            ],
+            "end": [
+              138,
+              7
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-022:13",
+              "reviewFile": "clarke-01",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p534:59",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 74,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              138,
+              8
+            ],
+            "end": [
+              138,
+              8
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:60",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8473,
+            "rowIndices": [
+              2
+            ]
+          },
+          {
+            "cardId": 8474,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.145.14-14",
+      "topic": "adversity",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          145,
+          14
+        ],
+        "end": [
+          145,
+          14
+        ]
+      },
+      "decision": "approved",
+      "reason": "独立完整的扶持诗句。",
+      "originalGroupIndices": [
+        75
+      ],
+      "originalGroups": [
+        {
+          "index": 75,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              145,
+              14
+            ],
+            "end": [
+              145,
+              14
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-022:15",
+              "reviewFile": "clarke-01",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8514,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.146.6-8",
+      "topic": "adversity",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          146,
+          6
+        ],
+        "end": [
+          146,
+          8
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留创造主的信实与对困苦者的照顾。",
+      "originalGroupIndices": [
+        76
+      ],
+      "originalGroups": [
+        {
+          "index": 76,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              146,
+              7
+            ],
+            "end": [
+              146,
+              7
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-037:1",
+              "reviewFile": "clarke-03",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8519,
+            "rowIndices": [
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 8520,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ROM.8.15-25",
+      "topic": "adversity",
+      "reference": {
+        "book": "ROM",
+        "start": [
+          8,
+          15
+        ],
+        "end": [
+          8,
+          25
+        ]
+      },
+      "decision": "approved",
+      "reason": "跨主题复用迫害主题已审段落，保留儿女身份及身体得赎的盼望。",
+      "originalGroupIndices": [
+        77
+      ],
+      "originalGroups": [
+        {
+          "index": 77,
+          "reference": {
+            "book": "ROM",
+            "start": [
+              8,
+              18
+            ],
+            "end": [
+              8,
+              18
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p484:2",
+              "reviewFile": "nave-a2-part2",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14740,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 14741,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 14742,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 14743,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 14744,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 14745,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ROM.8.26-27",
+      "topic": "adversity",
+      "reference": {
+        "book": "ROM",
+        "start": [
+          8,
+          26
+        ],
+        "end": [
+          8,
+          27
+        ]
+      },
+      "decision": "approved",
+      "reason": "完整圣灵帮助软弱及代祷的论述。",
+      "originalGroupIndices": [
+        78
+      ],
+      "originalGroups": [
+        {
+          "index": 78,
+          "reference": {
+            "book": "ROM",
+            "start": [
+              8,
+              26
+            ],
+            "end": [
+              8,
+              26
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:s-p2726.5:s-p2727:2",
+              "reviewFile": "nave-a2-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14746,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ROM.8.28-30",
+      "topic": "adversity",
+      "reference": {
+        "book": "ROM",
+        "start": [
+          8,
+          28
+        ],
+        "end": [
+          8,
+          30
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留爱神、被召及效法基督的上下文。",
+      "originalGroupIndices": [
+        79
+      ],
+      "originalGroups": [
+        {
+          "index": 79,
+          "reference": {
+            "book": "ROM",
+            "start": [
+              8,
+              28
+            ],
+            "end": [
+              8,
+              28
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p523:37",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p534:132",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14747,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 14748,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "1PE.5.6-7",
+      "topic": "anxiety",
+      "reference": {
+        "book": "1PE",
+        "start": [
+          5,
+          6
+        ],
+        "end": [
+          5,
+          7
+        ]
+      },
+      "decision": "approved",
+      "reason": "谦卑与卸下忧虑的完整劝勉。",
+      "originalGroupIndices": [
+        80,
+        81
+      ],
+      "originalGroups": [
+        {
+          "index": 80,
+          "reference": {
+            "book": "1PE",
+            "start": [
+              5,
+              6
+            ],
+            "end": [
+              5,
+              6
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:c-p239.4:c-p244:10",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p567:35",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 81,
+          "reference": {
+            "book": "1PE",
+            "start": [
+              5,
+              7
+            ],
+            "end": [
+              5,
+              7
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:c-p239.4:c-p244:11",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:t-p1135.2:t-p1136:7",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p534:169",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p567:36",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15893,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "GEN.32.9-12",
+      "topic": "anxiety",
+      "reference": {
+        "book": "GEN",
+        "start": [
+          32,
+          9
+        ],
+        "end": [
+          32,
+          12
+        ]
+      },
+      "decision": "approved",
+      "reason": "雅各面对以扫时的具体祈求，保留历史应许。",
+      "originalGroupIndices": [
+        82
+      ],
+      "originalGroups": [
+        {
+          "index": 82,
+          "reference": {
+            "book": "GEN",
+            "start": [
+              32,
+              11
+            ],
+            "end": [
+              32,
+              11
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:0",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 470,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 471,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 472,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "GEN.43.13-15",
+      "topic": "anxiety",
+      "reference": {
+        "book": "GEN",
+        "start": [
+          43,
+          13
+        ],
+        "end": [
+          43,
+          15
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留雅各送儿子赴埃及的决定、忧虑与祈愿。",
+      "originalGroupIndices": [
+        83
+      ],
+      "originalGroups": [
+        {
+          "index": 83,
+          "reference": {
+            "book": "GEN",
+            "start": [
+              43,
+              14
+            ],
+            "end": [
+              43,
+              14
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:s-p2305.2:s-p2321:0",
+              "reviewFile": "nave-a3",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 658,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 659,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 660,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEB.13.5-6",
+      "topic": "anxiety",
+      "reference": {
+        "book": "HEB",
+        "start": [
+          13,
+          5
+        ],
+        "end": [
+          13,
+          6
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留知足、神同在及不惧怕的关联。",
+      "originalGroupIndices": [
+        84
+      ],
+      "originalGroups": [
+        {
+          "index": 84,
+          "reference": {
+            "book": "HEB",
+            "start": [
+              13,
+              5
+            ],
+            "end": [
+              13,
+              5
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:c-p239.4:c-p244:9",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15772,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 15773,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JER.17.7-8",
+      "topic": "anxiety",
+      "reference": {
+        "book": "JER",
+        "start": [
+          17,
+          7
+        ],
+        "end": [
+          17,
+          8
+        ]
+      },
+      "decision": "approved",
+      "reason": "完整树木比喻，干旱中的信靠而非免除艰难。",
+      "originalGroupIndices": [
+        85,
+        86
+      ],
+      "originalGroups": [
+        {
+          "index": 85,
+          "reference": {
+            "book": "JER",
+            "start": [
+              17,
+              7
+            ],
+            "end": [
+              17,
+              7
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:c-p239.4:c-p244:3",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 86,
+          "reference": {
+            "book": "JER",
+            "start": [
+              17,
+              8
+            ],
+            "end": [
+              17,
+              8
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:c-p239.4:c-p244:4",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 10076,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 10077,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JHN.14.1-3",
+      "topic": "anxiety",
+      "reference": {
+        "book": "JHN",
+        "start": [
+          14,
+          1
+        ],
+        "end": [
+          14,
+          3
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留耶稣离去及预备住处的特定安慰。",
+      "originalGroupIndices": [
+        87
+      ],
+      "originalGroups": [
+        {
+          "index": 87,
+          "reference": {
+            "book": "JHN",
+            "start": [
+              14,
+              1
+            ],
+            "end": [
+              14,
+              1
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:t-p1135.2:t-p1136:3",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p534:121",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14013,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 14014,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "LUK.8.22-25",
+      "topic": "anxiety",
+      "reference": {
+        "book": "LUK",
+        "start": [
+          8,
+          22
+        ],
+        "end": [
+          8,
+          25
+        ]
+      },
+      "decision": "approved",
+      "reason": "完整平静风浪叙事。",
+      "originalGroupIndices": [
+        88
+      ],
+      "originalGroups": [
+        {
+          "index": 88,
+          "reference": {
+            "book": "LUK",
+            "start": [
+              8,
+              22
+            ],
+            "end": [
+              8,
+              24
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:t-p1135.2:t-p1147:2",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 13398,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 13399,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 13400,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "LUK.10.38-42",
+      "topic": "anxiety",
+      "reference": {
+        "book": "LUK",
+        "start": [
+          10,
+          38
+        ],
+        "end": [
+          10,
+          42
+        ]
+      },
+      "decision": "approved",
+      "reason": "完整马大与马利亚的叙事，不将家务照顾本身视为错误。",
+      "originalGroupIndices": [
+        89,
+        90
+      ],
+      "originalGroups": [
+        {
+          "index": 89,
+          "reference": {
+            "book": "LUK",
+            "start": [
+              10,
+              40
+            ],
+            "end": [
+              10,
+              40
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:c-p239.4:c-p246:0",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 90,
+          "reference": {
+            "book": "LUK",
+            "start": [
+              10,
+              41
+            ],
+            "end": [
+              10,
+              41
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:c-p239.4:c-p246:1",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 13465,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 13466,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 13467,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "LUK.12.6-7",
+      "topic": "anxiety",
+      "reference": {
+        "book": "LUK",
+        "start": [
+          12,
+          6
+        ],
+        "end": [
+          12,
+          7
+        ]
+      },
+      "decision": "approved",
+      "reason": "完整麻雀与人的价值对照。",
+      "originalGroupIndices": [
+        91,
+        92
+      ],
+      "originalGroups": [
+        {
+          "index": 91,
+          "reference": {
+            "book": "LUK",
+            "start": [
+              12,
+              6
+            ],
+            "end": [
+              12,
+              6
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:118",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 92,
+          "reference": {
+            "book": "LUK",
+            "start": [
+              12,
+              7
+            ],
+            "end": [
+              12,
+              7
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:119",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 13499,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "LUK.21.34-36",
+      "topic": "anxiety",
+      "reference": {
+        "book": "LUK",
+        "start": [
+          21,
+          34
+        ],
+        "end": [
+          21,
+          36
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留末世警醒与祈求语境，不将普通忧虑视为道德失败。",
+      "originalGroupIndices": [
+        95
+      ],
+      "originalGroups": [
+        {
+          "index": 95,
+          "reference": {
+            "book": "LUK",
+            "start": [
+              21,
+              34
+            ],
+            "end": [
+              21,
+              34
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:c-p239.4:c-p240:9",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 13672,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 13673,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MAT.8.23-27",
+      "topic": "anxiety",
+      "reference": {
+        "book": "MAT",
+        "start": [
+          8,
+          23
+        ],
+        "end": [
+          8,
+          27
+        ]
+      },
+      "decision": "approved",
+      "reason": "跨主题复用怀疑主题已批准的平静风浪叙事。",
+      "originalGroupIndices": [
+        98
+      ],
+      "originalGroups": [
+        {
+          "index": 98,
+          "reference": {
+            "book": "MAT",
+            "start": [
+              8,
+              23
+            ],
+            "end": [
+              8,
+              26
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:t-p1135.2:t-p1147:0",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 12546,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 12547,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MAT.10.29-31",
+      "topic": "anxiety",
+      "reference": {
+        "book": "MAT",
+        "start": [
+          10,
+          29
+        ],
+        "end": [
+          10,
+          31
+        ]
+      },
+      "decision": "approved",
+      "reason": "完整麻雀及不要惧怕的教导。",
+      "originalGroupIndices": [
+        99
+      ],
+      "originalGroups": [
+        {
+          "index": 99,
+          "reference": {
+            "book": "MAT",
+            "start": [
+              10,
+              29
+            ],
+            "end": [
+              10,
+              31
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:107",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 12581,
+            "rowIndices": [
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 12582,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MAT.11.28-30",
+      "topic": "anxiety",
+      "reference": {
+        "book": "MAT",
+        "start": [
+          11,
+          28
+        ],
+        "end": [
+          11,
+          30
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留安息的邀请及负轭学习的前提。",
+      "originalGroupIndices": [
+        100
+      ],
+      "originalGroups": [
+        {
+          "index": 100,
+          "reference": {
+            "book": "MAT",
+            "start": [
+              11,
+              28
+            ],
+            "end": [
+              11,
+              28
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-022:25",
+              "reviewFile": "clarke-01",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 12601,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 12602,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MAT.14.24-27",
+      "topic": "anxiety",
+      "reference": {
+        "book": "MAT",
+        "start": [
+          14,
+          24
+        ],
+        "end": [
+          14,
+          27
+        ]
+      },
+      "decision": "approved",
+      "reason": "完整风浪中门徒惊慌及耶稣安慰的叙事单元。",
+      "originalGroupIndices": [
+        101
+      ],
+      "originalGroups": [
+        {
+          "index": 101,
+          "reference": {
+            "book": "MAT",
+            "start": [
+              14,
+              27
+            ],
+            "end": [
+              14,
+              27
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:109",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 12660,
+            "rowIndices": [
+              2
+            ]
+          },
+          {
+            "cardId": 12661,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MRK.4.35-41",
+      "topic": "anxiety",
+      "reference": {
+        "book": "MRK",
+        "start": [
+          4,
+          35
+        ],
+        "end": [
+          4,
+          41
+        ]
+      },
+      "decision": "approved",
+      "reason": "完整马可平静风浪叙事，保留与平行福音书的独立来源。",
+      "originalGroupIndices": [
+        102
+      ],
+      "originalGroups": [
+        {
+          "index": 102,
+          "reference": {
+            "book": "MRK",
+            "start": [
+              4,
+              36
+            ],
+            "end": [
+              4,
+              39
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:t-p1135.2:t-p1147:1",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 12984,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 12985,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 12986,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MRK.5.35-43",
+      "topic": "anxiety",
+      "reference": {
+        "book": "MRK",
+        "start": [
+          5,
+          35
+        ],
+        "end": [
+          5,
+          43
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留睚鲁女儿死而复生的特定叙事，不作普遍医治保证。",
+      "originalGroupIndices": [
+        103,
+        104
+      ],
+      "originalGroups": [
+        {
+          "index": 103,
+          "reference": {
+            "book": "MRK",
+            "start": [
+              5,
+              35
+            ],
+            "end": [
+              5,
+              35
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:t-p1135.2:t-p1136:1",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 104,
+          "reference": {
+            "book": "MRK",
+            "start": [
+              5,
+              36
+            ],
+            "end": [
+              5,
+              36
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:t-p1135.2:t-p1136:2",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 13001,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 13002,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 13003,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 13004,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 13005,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MRK.6.49-51",
+      "topic": "anxiety",
+      "reference": {
+        "book": "MRK",
+        "start": [
+          6,
+          49
+        ],
+        "end": [
+          6,
+          51
+        ]
+      },
+      "decision": "approved",
+      "reason": "完整惊慌、安慰及风止住的叙事单元。",
+      "originalGroupIndices": [
+        105
+      ],
+      "originalGroups": [
+        {
+          "index": 105,
+          "reference": {
+            "book": "MRK",
+            "start": [
+              6,
+              50
+            ],
+            "end": [
+              6,
+              50
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:115",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 13025,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 13026,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PHP.4.6-7",
+      "topic": "anxiety",
+      "reference": {
+        "book": "PHP",
+        "start": [
+          4,
+          6
+        ],
+        "end": [
+          4,
+          7
+        ]
+      },
+      "decision": "approved",
+      "reason": "祷告、感谢与平安的完整劝勉。",
+      "originalGroupIndices": [
+        106,
+        107
+      ],
+      "originalGroups": [
+        {
+          "index": 106,
+          "reference": {
+            "book": "PHP",
+            "start": [
+              4,
+              6
+            ],
+            "end": [
+              4,
+              6
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:c-p239.4:c-p240:12",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:c-p239.4:c-p244:7",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:t-p1135.2:t-p1136:6",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 107,
+          "reference": {
+            "book": "PHP",
+            "start": [
+              4,
+              7
+            ],
+            "end": [
+              4,
+              7
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:c-p239.4:c-p244:8",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15378,
+            "rowIndices": [
+              2
+            ]
+          },
+          {
+            "cardId": 15379,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PRO.12.25-25",
+      "topic": "anxiety",
+      "reference": {
+        "book": "PRO",
+        "start": [
+          12,
+          25
+        ],
+        "end": [
+          12,
+          25
+        ]
+      },
+      "decision": "approved",
+      "reason": "独立完整的忧虑与良言智慧句。",
+      "originalGroupIndices": [
+        111
+      ],
+      "originalGroups": [
+        {
+          "index": 111,
+          "reference": {
+            "book": "PRO",
+            "start": [
+              12,
+              25
+            ],
+            "end": [
+              12,
+              25
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p517:55",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8646,
+            "rowIndices": [
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PRO.16.2-3",
+      "topic": "anxiety",
+      "reference": {
+        "book": "PRO",
+        "start": [
+          16,
+          2
+        ],
+        "end": [
+          16,
+          3
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留神衡量人心的前提，不作为计划必然成功的承诺。",
+      "originalGroupIndices": [
+        112
+      ],
+      "originalGroups": [
+        {
+          "index": 112,
+          "reference": {
+            "book": "PRO",
+            "start": [
+              16,
+              3
+            ],
+            "end": [
+              16,
+              3
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:c-p239.4:c-p244:2",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8673,
+            "rowIndices": [
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.3.1-6",
+      "topic": "anxiety",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          3,
+          1
+        ],
+        "end": [
+          3,
+          6
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留敌人增加、祈求蒙垂听与安睡信靠的连续诗段。",
+      "originalGroupIndices": [
+        113
+      ],
+      "originalGroups": [
+        {
+          "index": 113,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              3,
+              1
+            ],
+            "end": [
+              3,
+              1
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:29",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7519,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7520,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7521,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

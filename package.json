@@ -9,7 +9,8 @@
     "lint": "tsc --noEmit",
     "import:data": "python3 scripts/build_data.py --source ./legacy-sources",
     "test:data": "python3 tests/check_data.py",
-    "check:release": "npm run test:data && npm run lint && npm run build && node scripts/check-export.mjs"
+    "check:release": "npm run test:data && npm run test:reader && npm run lint && npm run build && node scripts/check-export.mjs",
+    "test:reader": "node tests/reader-core.test.mjs"
   },
   "dependencies": {
     "next": "^15.5.0",

@@ -1,0 +1,1944 @@
+{
+  "counts": {
+    "paragraphs": 98,
+    "selected": 38,
+    "held": 60
+  },
+  "rows": [
+    {
+      "source": "clarke",
+      "node": "CL-008",
+      "paragraphIndex": 0,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Psalm 103:3-5",
+          "book": "PSA",
+          "chapter": 103,
+          "verses": [
+            3,
+            4,
+            5
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-008",
+      "paragraphIndex": 1,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Proverbs 3:7, 8",
+          "book": "PRO",
+          "chapter": 3,
+          "verses": [
+            7,
+            8
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-008",
+      "paragraphIndex": 2,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Proverbs 4:22",
+          "book": "PRO",
+          "chapter": 4,
+          "verses": [
+            22
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-020",
+      "paragraphIndex": 0,
+      "topic": "adversity",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 32:6, 7",
+          "book": "PSA",
+          "chapter": 32,
+          "verses": [
+            6,
+            7
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-020",
+      "paragraphIndex": 2,
+      "topic": "adversity",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 31:23",
+          "book": "PSA",
+          "chapter": 31,
+          "verses": [
+            23
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-020",
+      "paragraphIndex": 1,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Job 5:19",
+          "book": "JOB",
+          "chapter": 5,
+          "verses": [
+            19
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-020",
+      "paragraphIndex": 3,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Psalm 91:10",
+          "book": "PSA",
+          "chapter": 91,
+          "verses": [
+            10
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-020",
+      "paragraphIndex": 4,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Proverbs 12:21",
+          "book": "PRO",
+          "chapter": 12,
+          "verses": [
+            21
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-020",
+      "paragraphIndex": 5,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Proverbs 15:19",
+          "book": "PRO",
+          "chapter": 15,
+          "verses": [
+            19
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-021",
+      "paragraphIndex": 3,
+      "topic": "sorrow",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 30:5",
+          "book": "PSA",
+          "chapter": 30,
+          "verses": [
+            5
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-021",
+      "paragraphIndex": 11,
+      "topic": "sorrow",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 126:5, 6",
+          "book": "PSA",
+          "chapter": 126,
+          "verses": [
+            5,
+            6
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-021",
+      "paragraphIndex": 4,
+      "topic": "adversity",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 34:19",
+          "book": "PSA",
+          "chapter": 34,
+          "verses": [
+            19
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-021",
+      "paragraphIndex": 7,
+      "topic": "adversity",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 71:20",
+          "book": "PSA",
+          "chapter": 71,
+          "verses": [
+            20
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-021",
+      "paragraphIndex": 8,
+      "topic": "adversity",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 18:27, 28",
+          "book": "PSA",
+          "chapter": 18,
+          "verses": [
+            27,
+            28
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-021",
+      "paragraphIndex": 10,
+      "topic": "adversity",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 107:19",
+          "book": "PSA",
+          "chapter": 107,
+          "verses": [
+            19
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-021",
+      "paragraphIndex": 14,
+      "topic": "adversity",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Proverbs 24:16",
+          "book": "PRO",
+          "chapter": 24,
+          "verses": [
+            16
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-021",
+      "paragraphIndex": 5,
+      "topic": "discouragement",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 42:11",
+          "book": "PSA",
+          "chapter": 42,
+          "verses": [
+            11
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-021",
+      "paragraphIndex": 9,
+      "topic": "discouragement",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 146:8",
+          "book": "PSA",
+          "chapter": 146,
+          "verses": [
+            8
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-021",
+      "paragraphIndex": 0,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Job 8:20, 21",
+          "book": "JOB",
+          "chapter": 8,
+          "verses": [
+            20,
+            21
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-021",
+      "paragraphIndex": 1,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Job 11:16",
+          "book": "JOB",
+          "chapter": 11,
+          "verses": [
+            16
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-021",
+      "paragraphIndex": 2,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Job 36:16",
+          "book": "JOB",
+          "chapter": 36,
+          "verses": [
+            16
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-021",
+      "paragraphIndex": 6,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Psalm 68:13",
+          "book": "PSA",
+          "chapter": 68,
+          "verses": [
+            13
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-021",
+      "paragraphIndex": 12,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Proverbs 11:8",
+          "book": "PRO",
+          "chapter": 11,
+          "verses": [
+            8
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-021",
+      "paragraphIndex": 13,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Proverbs 12:13",
+          "book": "PRO",
+          "chapter": 12,
+          "verses": [
+            13
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-021",
+      "paragraphIndex": 15,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Jeremiah 29:11",
+          "book": "JER",
+          "chapter": 29,
+          "verses": [
+            11
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-021",
+      "paragraphIndex": 16,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Jeremiah 31:12, 13",
+          "book": "JER",
+          "chapter": 31,
+          "verses": [
+            12,
+            13
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-021",
+      "paragraphIndex": 17,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Hosea 6:1",
+          "book": "HOS",
+          "chapter": 6,
+          "verses": [
+            1
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-023",
+      "paragraphIndex": 0,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Exodus 23:25",
+          "book": "EXO",
+          "chapter": 23,
+          "verses": [
+            25
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-023",
+      "paragraphIndex": 1,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Exodus 15:26",
+          "book": "EXO",
+          "chapter": 15,
+          "verses": [
+            26
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-023",
+      "paragraphIndex": 2,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Job 33:24-26, 28",
+          "book": "JOB",
+          "chapter": 33,
+          "verses": [
+            24,
+            25,
+            26,
+            28
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-023",
+      "paragraphIndex": 3,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Psalm 91:3, 5, 6",
+          "book": "PSA",
+          "chapter": 91,
+          "verses": [
+            3,
+            5,
+            6
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-023",
+      "paragraphIndex": 4,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Psalm 103:3",
+          "book": "PSA",
+          "chapter": 103,
+          "verses": [
+            3
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-023",
+      "paragraphIndex": 5,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Deuteronomy 7:15",
+          "book": "DEU",
+          "chapter": 7,
+          "verses": [
+            15
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-023",
+      "paragraphIndex": 6,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Jeremiah 33:6",
+          "book": "JER",
+          "chapter": 33,
+          "verses": [
+            6
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-027",
+      "paragraphIndex": 4,
+      "topic": "anxiety",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Proverbs 3:25, 26",
+          "book": "PRO",
+          "chapter": 3,
+          "verses": [
+            25,
+            26
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-027",
+      "paragraphIndex": 0,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Deuteronomy 20:4; 23:14",
+          "book": "DEU",
+          "chapter": 20,
+          "verses": [
+            4
+          ],
+          "missing": []
+        },
+        {
+          "raw": "Deuteronomy 20:4; 23:14",
+          "book": "DEU",
+          "chapter": 23,
+          "verses": [
+            14
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-027",
+      "paragraphIndex": 1,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Job 5:20",
+          "book": "JOB",
+          "chapter": 5,
+          "verses": [
+            20
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-027",
+      "paragraphIndex": 2,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Psalm 60:12",
+          "book": "PSA",
+          "chapter": 60,
+          "verses": [
+            12
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-027",
+      "paragraphIndex": 3,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "2Chronicles 13:12",
+          "book": "2CH",
+          "chapter": 13,
+          "verses": [
+            12
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-027",
+      "paragraphIndex": 5,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Isaiah 41:11, 12",
+          "book": "ISA",
+          "chapter": 41,
+          "verses": [
+            11,
+            12
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-027",
+      "paragraphIndex": 6,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Jeremiah 39:17, 18",
+          "book": "JER",
+          "chapter": 39,
+          "verses": [
+            17,
+            18
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-028",
+      "paragraphIndex": 3,
+      "topic": "enemies",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 17:7",
+          "book": "PSA",
+          "chapter": 17,
+          "verses": [
+            7
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-028",
+      "paragraphIndex": 4,
+      "topic": "enemies",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 27:5, 6",
+          "book": "PSA",
+          "chapter": 27,
+          "verses": [
+            5,
+            6
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-028",
+      "paragraphIndex": 5,
+      "topic": "enemies",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 37:32, 33, 40",
+          "book": "PSA",
+          "chapter": 37,
+          "verses": [
+            32,
+            33,
+            40
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-028",
+      "paragraphIndex": 11,
+      "topic": "enemies",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Proverbs 16:7",
+          "book": "PRO",
+          "chapter": 16,
+          "verses": [
+            7
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-028",
+      "paragraphIndex": 15,
+      "topic": "injustice",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Luke 18:7, 8",
+          "book": "LUK",
+          "chapter": 18,
+          "verses": [
+            7,
+            8
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-028",
+      "paragraphIndex": 17,
+      "topic": "courage",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Hebrews 13:6; Psalm 118:6",
+          "book": "HEB",
+          "chapter": 13,
+          "verses": [
+            6
+          ],
+          "missing": []
+        },
+        {
+          "raw": "Hebrews 13:6; Psalm 118:6",
+          "book": "PSA",
+          "chapter": 118,
+          "verses": [
+            6
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-028",
+      "paragraphIndex": 0,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "2Kings 6:16",
+          "book": "2KI",
+          "chapter": 6,
+          "verses": [
+            16
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-028",
+      "paragraphIndex": 1,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "2Chronicles 14:11",
+          "book": "2CH",
+          "chapter": 14,
+          "verses": [
+            11
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-028",
+      "paragraphIndex": 2,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "2Kings 17:39",
+          "book": "2KI",
+          "chapter": 17,
+          "verses": [
+            39
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-028",
+      "paragraphIndex": 6,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Psalm 97:10",
+          "book": "PSA",
+          "chapter": 97,
+          "verses": [
+            10
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-028",
+      "paragraphIndex": 7,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Psalm 112:8",
+          "book": "PSA",
+          "chapter": 112,
+          "verses": [
+            8
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-028",
+      "paragraphIndex": 8,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Psalm 118:7",
+          "book": "PSA",
+          "chapter": 118,
+          "verses": [
+            7
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-028",
+      "paragraphIndex": 9,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Psalm 125:3",
+          "book": "PSA",
+          "chapter": 125,
+          "verses": [
+            3
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-028",
+      "paragraphIndex": 10,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Job 8:22",
+          "book": "JOB",
+          "chapter": 8,
+          "verses": [
+            22
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-028",
+      "paragraphIndex": 12,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Isaiah 25:5",
+          "book": "ISA",
+          "chapter": 25,
+          "verses": [
+            5
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-028",
+      "paragraphIndex": 13,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Isaiah 54:15, 17",
+          "book": "ISA",
+          "chapter": 54,
+          "verses": [
+            15,
+            17
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-028",
+      "paragraphIndex": 14,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Deuteronomy 28:7",
+          "book": "DEU",
+          "chapter": 28,
+          "verses": [
+            7
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-028",
+      "paragraphIndex": 16,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Acts 18:10",
+          "book": "ACT",
+          "chapter": 18,
+          "verses": [
+            10
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-028",
+      "paragraphIndex": 18,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Luke 1:71, 74, 75",
+          "book": "LUK",
+          "chapter": 1,
+          "verses": [
+            71,
+            74,
+            75
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-037",
+      "paragraphIndex": 0,
+      "topic": "adversity",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 68:6",
+          "book": "PSA",
+          "chapter": 68,
+          "verses": [
+            6
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-037",
+      "paragraphIndex": 1,
+      "topic": "adversity",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 146:7",
+          "book": "PSA",
+          "chapter": 146,
+          "verses": [
+            7
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-037",
+      "paragraphIndex": 3,
+      "topic": "adversity",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 69:33",
+          "book": "PSA",
+          "chapter": 69,
+          "verses": [
+            33
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-037",
+      "paragraphIndex": 4,
+      "topic": "adversity",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 107:14",
+          "book": "PSA",
+          "chapter": 107,
+          "verses": [
+            14
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-037",
+      "paragraphIndex": 2,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Deuteronomy 30:4",
+          "book": "DEU",
+          "chapter": 30,
+          "verses": [
+            4
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-037",
+      "paragraphIndex": 5,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Isaiah 51:14",
+          "book": "ISA",
+          "chapter": 51,
+          "verses": [
+            14
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-037",
+      "paragraphIndex": 6,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Isaiah 49:25",
+          "book": "ISA",
+          "chapter": 49,
+          "verses": [
+            25
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-037",
+      "paragraphIndex": 7,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Jeremiah 15:11",
+          "book": "JER",
+          "chapter": 15,
+          "verses": [
+            11
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-073",
+      "paragraphIndex": 10,
+      "topic": "perseverance",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Romans 5:3, 4",
+          "book": "ROM",
+          "chapter": 5,
+          "verses": [
+            3,
+            4
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-073",
+      "paragraphIndex": 16,
+      "topic": "perseverance",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "James 1:3, 12",
+          "book": "JAS",
+          "chapter": 1,
+          "verses": [
+            3,
+            12
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-073",
+      "paragraphIndex": 19,
+      "topic": "perseverance",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "1Peter 1:7",
+          "book": "1PE",
+          "chapter": 1,
+          "verses": [
+            7
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-073",
+      "paragraphIndex": 2,
+      "topic": "spiritual-growth",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Proverbs 3:12",
+          "book": "PRO",
+          "chapter": 3,
+          "verses": [
+            12
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-073",
+      "paragraphIndex": 4,
+      "topic": "spiritual-growth",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 94:12, 13",
+          "book": "PSA",
+          "chapter": 94,
+          "verses": [
+            12,
+            13
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-073",
+      "paragraphIndex": 5,
+      "topic": "spiritual-growth",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 119:67, 71, 75",
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            67,
+            71,
+            75
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-073",
+      "paragraphIndex": 11,
+      "topic": "spiritual-growth",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "2Corinthians 4:16, 17",
+          "book": "2CO",
+          "chapter": 4,
+          "verses": [
+            16,
+            17
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-073",
+      "paragraphIndex": 14,
+      "topic": "spiritual-growth",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Philippians 1:19",
+          "book": "PHP",
+          "chapter": 1,
+          "verses": [
+            19
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-073",
+      "paragraphIndex": 17,
+      "topic": "spiritual-growth",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Hebrews 12:6, 7, 10, 11",
+          "book": "HEB",
+          "chapter": 12,
+          "verses": [
+            6,
+            7,
+            10,
+            11
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-073",
+      "paragraphIndex": 0,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Job 5:17, 18",
+          "book": "JOB",
+          "chapter": 5,
+          "verses": [
+            17,
+            18
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-073",
+      "paragraphIndex": 1,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Deuteronomy 8:5",
+          "book": "DEU",
+          "chapter": 8,
+          "verses": [
+            5
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-073",
+      "paragraphIndex": 3,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Isaiah 1:25",
+          "book": "ISA",
+          "chapter": 1,
+          "verses": [
+            25
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-073",
+      "paragraphIndex": 6,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Job 36:8-10",
+          "book": "JOB",
+          "chapter": 36,
+          "verses": [
+            8,
+            9,
+            10
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-073",
+      "paragraphIndex": 7,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Isaiah 48:10",
+          "book": "ISA",
+          "chapter": 48,
+          "verses": [
+            10
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-073",
+      "paragraphIndex": 8,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Isaiah 27:9",
+          "book": "ISA",
+          "chapter": 27,
+          "verses": [
+            9
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-073",
+      "paragraphIndex": 9,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "1Corinthians 11:32",
+          "book": "1CO",
+          "chapter": 11,
+          "verses": [
+            32
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-073",
+      "paragraphIndex": 12,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Hosea 2:6, 7",
+          "book": "HOS",
+          "chapter": 2,
+          "verses": [
+            6,
+            7
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-073",
+      "paragraphIndex": 13,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Revelation 3:19",
+          "book": "REV",
+          "chapter": 3,
+          "verses": [
+            19
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-073",
+      "paragraphIndex": 15,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Daniel 11:35",
+          "book": "DAN",
+          "chapter": 11,
+          "verses": [
+            35
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-073",
+      "paragraphIndex": 18,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Daniel 12:10",
+          "book": "DAN",
+          "chapter": 12,
+          "verses": [
+            10
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-073",
+      "paragraphIndex": 20,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Zechariah 13:9",
+          "book": "ZEC",
+          "chapter": 13,
+          "verses": [
+            9
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-190",
+      "paragraphIndex": 1,
+      "topic": "persecution",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "2Timothy 2:12",
+          "book": "2TI",
+          "chapter": 2,
+          "verses": [
+            12
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-190",
+      "paragraphIndex": 3,
+      "topic": "persecution",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Matthew 5:10-12",
+          "book": "MAT",
+          "chapter": 5,
+          "verses": [
+            10,
+            11,
+            12
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-190",
+      "paragraphIndex": 4,
+      "topic": "persecution",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Romans 8:17, 35-37",
+          "book": "ROM",
+          "chapter": 8,
+          "verses": [
+            17,
+            35,
+            36,
+            37
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-190",
+      "paragraphIndex": 5,
+      "topic": "persecution",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "2Corinthians 4:9",
+          "book": "2CO",
+          "chapter": 4,
+          "verses": [
+            9
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-190",
+      "paragraphIndex": 6,
+      "topic": "persecution",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "1Peter 3:14, 17",
+          "book": "1PE",
+          "chapter": 3,
+          "verses": [
+            14,
+            17
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-190",
+      "paragraphIndex": 7,
+      "topic": "persecution",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Hebrews 10:34, 35",
+          "book": "HEB",
+          "chapter": 10,
+          "verses": [
+            34,
+            35
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-190",
+      "paragraphIndex": 8,
+      "topic": "persecution",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "1Peter 4:12-14",
+          "book": "1PE",
+          "chapter": 4,
+          "verses": [
+            12,
+            13,
+            14
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-190",
+      "paragraphIndex": 0,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Matthew 10:39",
+          "book": "MAT",
+          "chapter": 10,
+          "verses": [
+            39
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-190",
+      "paragraphIndex": 2,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Matthew 19:29",
+          "book": "MAT",
+          "chapter": 19,
+          "verses": [
+            29
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Context-sensitive promise, historical setting, speaker, judgment or health guarantee; retain in research."
+    }
+  ],
+  "cumulative": {
+    "nodes": 25,
+    "paragraphs": 221,
+    "selected": 117,
+    "held": 104,
+    "duplicateParagraphs": 0,
+    "missingNodes": [],
+    "expectedNodes": 25
+  },
+  "limitations": "Initial quotation review only. No clinical guarantees, no runtime approval. Nave and full context pending."
+}

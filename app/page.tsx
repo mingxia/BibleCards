@@ -12,6 +12,10 @@ type Daily = {date:string;period:'morning'|'evening';cardIds:number[];references
 type Dialog = 'guide'|'scope'|'settings'|'locate'|'daily'|'stats'|'favourites'|null;
 type Context = {kind:'normal'}|{kind:'daily';date:string;period:'morning'|'evening';indices:number[];position:number;returnIndex:number;returnAnchor:number};
 const ADDRESS = 'biblecards.address.v1';
+const sentences=(card:BibleCard)=>card[7].flatMap(([verse,text])=>{
+  const parts=text.match(/[^。！？!?]+[。！？!?]*(?:[”」』’])?|[。！？!?]+/g)??[text];
+  return parts.flatMap(part=>{if(part.length<=70)return [part];const clauses=part.match(/[^，；、,;]+[，；、,;]*|[，；、,;]+/g)??[part];return clauses.flatMap(c=>c.length>70?(c.match(/.{1,58}/gu)??[c]):[c])}).map((text,i)=>({verse,text,first:i===0}));
+});
 const GUIDE = 'biblecards.guide.v1';
 const PROGRESS = 'biblecards.progress.v8';
 const CONFIG = 'biblecards.settings.v8';
@@ -50,6 +54,7 @@ export default function Page(){
   const [eveningTime,setEveningTime]=useState('20:00');
   const [currentVerse,setCurrentVerse]=useState(-1);
   const [reading,setReading]=useState(false);
+  const [paused,setPaused]=useState(false);
   const [continuous,setContinuous]=useState(false);
   const [anim,setAnim]=useState('');
   const [favourites,setFavourites]=useState<number[]>([]);
@@ -67,6 +72,7 @@ export default function Page(){
   const swipeRef=useRef<{x:number;y:number;time:number}|null>(null);
   const timerRef=useRef<number|undefined>(undefined);
   const current = bible?.cards[index];
+  const lines=useMemo(()=>current?sentences(current):[],[current]);
   const [anchor,setAnchor]=useState(0);
   const [located,setLocated]=useState(-1);
   const [pages,setPages]=useState<number[][]>([]);
@@ -97,7 +103,7 @@ export default function Page(){
   },[current,fontSize]);
   const activeAnchor=reading&&currentVerse>=0?currentVerse:anchor;
   const pageNumber=Math.max(0,pages.findIndex(p=>p.includes(activeAnchor)));
-  const visible=pages[pageNumber]??current?.[7].map((_,i)=>i)??[];
+  const visible=pages[pageNumber]??lines.map((_,i)=>i);
   const backCard=queued===null?null:bible?.cards[queued];
   useEffect(()=>()=>{window.clearTimeout(moveTimer.current);window.clearTimeout(returnTimer.current)},[]);
   const activeTopic = topics.find(t=>t.id===scope);
@@ -116,9 +122,9 @@ export default function Page(){
       if(gone)return;
       if(b.books.length!==66||b.cards.length!==16255)throw new Error('经文数据校验失败，未通过完整性检查');
       setBible(b);setTopics(t);setDaily(d);
-      const savedAddress=read<{book:number;chapter:number;first:string;part:number;verse:string;anchor:number}|null>(ADDRESS,null);
+      const savedAddress=read<{book:number;chapter:number;first:string;part:number;verse:string;anchor:number;sentence?:boolean}|null>(ADDRESS,null);
       let restored=Math.min(b.cards.length-1,Math.max(0,read(PROGRESS,0)));
-      if(savedAddress){const exact=b.cards.findIndex(c=>c[0]===savedAddress.book&&c[1]===savedAddress.chapter&&c[2]===savedAddress.first&&c[4]===savedAddress.part);const fallback=b.cards.findIndex(c=>c[0]===savedAddress.book&&c[1]===savedAddress.chapter&&c[7].some(v=>v[0]===savedAddress.verse));if(exact>=0||fallback>=0){restored=exact>=0?exact:fallback;const v=b.cards[restored][7].findIndex(v=>v[0]===savedAddress.verse);setAnchor(v>=0?v:Math.max(0,Math.min(b.cards[restored][7].length-1,savedAddress.anchor||0)))}}
+      if(savedAddress){const exact=b.cards.findIndex(c=>c[0]===savedAddress.book&&c[1]===savedAddress.chapter&&c[2]===savedAddress.first&&c[4]===savedAddress.part);const fallback=b.cards.findIndex(c=>c[0]===savedAddress.book&&c[1]===savedAddress.chapter&&c[7].some(v=>v[0]===savedAddress.verse));if(exact>=0||fallback>=0){restored=exact>=0?exact:fallback;const ls=sentences(b.cards[restored]);const v=ls.findIndex(v=>v.verse===savedAddress.verse);const a=savedAddress.anchor;setAnchor(savedAddress.sentence===true&&ls[a]?.verse===savedAddress.verse?a:Math.max(0,v))}}
       setIndex(restored);
       if(!read(GUIDE,false))setDialog('guide');
       const cfg=read(CONFIG,{fontSize:32,rate:0.9,morningTime:'07:00',eveningTime:'20:00',scope:'all'});
@@ -129,32 +135,31 @@ export default function Page(){
     return ()=>{gone=true};
   },[]);
   useEffect(()=>{positionRef.current={index,scope,context};if(bible&&context.kind==='normal')localStorage.setItem(PROGRESS,JSON.stringify(index))},[index,scope,context,bible]);
-  useEffect(()=>{if(!current||context.kind!=='normal')return;const a=reading&&currentVerse>=0?currentVerse:anchor;try{localStorage.setItem(ADDRESS,JSON.stringify({book:current[0],chapter:current[1],first:current[2],part:current[4],verse:current[7][a]?.[0]??current[2],anchor:a}))}catch{}},[current,context,anchor,reading,currentVerse]);
+  useEffect(()=>{if(!current||context.kind!=='normal')return;const a=reading&&currentVerse>=0?currentVerse:anchor;try{localStorage.setItem(ADDRESS,JSON.stringify({book:current[0],chapter:current[1],first:current[2],part:current[4],verse:lines[a]?.verse??current[2],anchor:a,sentence:true}))}catch{}},[current,context,anchor,reading,currentVerse,lines]);
   useEffect(()=>{if(!bible)return;localStorage.setItem(CONFIG,JSON.stringify({fontSize,rate,morningTime,eveningTime,scope}))},[bible,fontSize,rate,morningTime,eveningTime,scope]);
   useEffect(()=>{const t=setInterval(()=>setNow(new Date()),60_000);return()=>clearInterval(t)},[]);
 
   const commitStudy=useCallback(()=>{
     const start=startedRef.current;startedRef.current=null;
     if(start===null)return;
-    const elapsed=Math.min(120000,Math.max(0,Date.now()-start))/1000;
-    if(elapsed<0.001)return;
-    const key=dateKey(new Date());
-    const h={...historyRef.current,[key]:(historyRef.current[key]??0)+elapsed};
-    historyRef.current=h;localStorage.setItem(STATS,JSON.stringify(h));setHistory(h);
+    let begin=start;const end=Date.now();const h={...historyRef.current};
+    while(begin<end){const d=new Date(begin);const midnight=new Date(d.getFullYear(),d.getMonth(),d.getDate()+1).getTime();const stop=Math.min(end,midnight);const key=dateKey(d);h[key]=(h[key]??0)+(stop-begin)/1000;begin=stop}
+    historyRef.current=h;try{localStorage.setItem(STATS,JSON.stringify(h))}catch{}setHistory(h);
   },[]);
   const stopSpeech=useCallback(()=>{
     tokenRef.current++;
     commitStudy();
     utterRef.current=null;
     if(typeof window!=='undefined'&&'speechSynthesis' in window){try{speechSynthesis.cancel()}catch{}}
-    setReading(false);setContinuous(false);setCurrentVerse(-1);
+    setReading(false);setContinuous(false);setPaused(false);setCurrentVerse(-1);
   },[commitStudy]);
   useEffect(()=>{
-    const onHide=()=>{if(document.visibilityState==='hidden'){commitStudy()}};
+    const onHide=()=>{if(document.visibilityState==='hidden'){stopSpeech()}};
+    const interval=window.setInterval(()=>{if(startedRef.current!==null){commitStudy();if(document.visibilityState==='visible'&&speechSynthesis.speaking&&!speechSynthesis.paused)startedRef.current=Date.now()}},10000);
     document.addEventListener('visibilitychange',onHide);
     window.addEventListener('pagehide',commitStudy);
-    return()=>{document.removeEventListener('visibilitychange',onHide);window.removeEventListener('pagehide',commitStudy)};
-  },[commitStudy]);
+    return()=>{window.clearInterval(interval);document.removeEventListener('visibilitychange',onHide);window.removeEventListener('pagehide',commitStudy)};
+  },[commitStudy,stopSpeech]);
   useEffect(()=>()=>{tokenRef.current++;try{speechSynthesis.cancel()}catch{}},[]);
 
   const showNotice=useCallback((msg:string)=>{
@@ -205,37 +210,42 @@ export default function Page(){
     }
     stopSpeech();
     const myToken=tokenRef.current;
-    setContinuous(keepGoing);setReading(true);
+    setContinuous(keepGoing);setReading(true);setPaused(false);
     const speakPart=(cardIdx:number,verseIdx:number)=>{
       if(tokenRef.current!==myToken)return;
       const c=bible.cards[cardIdx];if(!c){setReading(false);return}
-      const verses=c[7];
+      const verses=sentences(c);
       if(verseIdx>=verses.length){
-        if(!keepGoing){setReading(false);setCurrentVerse(-1);return}
+        if(!keepGoing){stopSpeech();return}
         const ctx=positionRef.current.context;
         let next=cardIdx+1;
         if(ctx.kind==='daily'){
-          const p=ctx.indices.indexOf(cardIdx)+1;
-          if(p>=ctx.indices.length){setReading(false);setCurrentVerse(-1);showNotice('今天的经文已听完');return}
+          const p=ctx.position+1;
+          if(p>=ctx.indices.length){stopSpeech();showNotice('今天的经文已听完');return}
           next=ctx.indices[p];setContext({...ctx,position:p});
         }else if(next>=bible.cards.length)next=0;
         setAnchor(0);setPages([]);setIndex(next);setAnim('page-turn-left');window.setTimeout(()=>setAnim(''),230);
         speakPart(next,0);return;
       }
-      setCurrentVerse(verseIdx);
-      const u=new SpeechSynthesisUtterance(verses[verseIdx][1]);
+      setAnchor(verseIdx);setCurrentVerse(verseIdx);
+      const u=new SpeechSynthesisUtterance(verses[verseIdx].text);
       u.lang='zh-CN';u.rate=rate;
       const voices=speechSynthesis.getVoices();
       const preferred=voices.find(v=>v.lang.toLowerCase().startsWith('zh')&&v.localService)||voices.find(v=>v.lang.toLowerCase().startsWith('zh'));
       if(preferred)u.voice=preferred;
       utterRef.current=u;
-      u.onstart=()=>{if(myToken===tokenRef.current)startedRef.current=Date.now()};
+      u.onstart=()=>{if(myToken===tokenRef.current&&document.visibilityState==='visible')startedRef.current=Date.now()};
       u.onend=()=>{if(myToken!==tokenRef.current)return;commitStudy();utterRef.current=null;speakPart(cardIdx,verseIdx+1)};
-      u.onerror=e=>{if(myToken!==tokenRef.current)return;commitStudy();utterRef.current=null;setReading(false);setCurrentVerse(-1);if(e.error!=='canceled'&&e.error!=='interrupted')showNotice(`朗读中断：${e.error}`)};
-      try{speechSynthesis.resume();speechSynthesis.speak(u)}catch{setReading(false);showNotice('语音服务暂时不可用')}
+      u.onerror=e=>{if(myToken!==tokenRef.current)return;commitStudy();utterRef.current=null;stopSpeech();if(e.error!=='canceled'&&e.error!=='interrupted')showNotice(`朗读中断：${e.error}`)};
+      try{speechSynthesis.resume();speechSynthesis.speak(u)}catch{stopSpeech();showNotice('语音服务暂时不可用')}
     };
-    speakPart(startCard,startVerse);
+    window.setTimeout(()=>speakPart(startCard,startVerse),120);
   },[bible,rate,stopSpeech,commitStudy,showNotice]);
+  const tapSentence=(i:number)=>{
+    setLocated(-1);setAnchor(i);
+    if(reading&&currentVerse===i&&!paused){tokenRef.current++;commitStudy();try{speechSynthesis.cancel()}catch{}utterRef.current=null;setPaused(true);return}
+    speak(index,i,reading&&continuous);
+  };
   const onSwipeStart=(e:React.TouchEvent)=>{const p=e.touches[0];if(e.touches.length!==1||movingRef.current){swipeRef.current=null;return}if(p)swipeRef.current={x:p.clientX,y:p.clientY,time:Date.now()}};
   const onSwipeEnd=(e:React.TouchEvent)=>{
     const origin=swipeRef.current;const p=e.changedTouches[0];swipeRef.current=null;
@@ -282,7 +292,7 @@ export default function Page(){
       const m=piece.match(/^(\d+)(?:-(\d+))?/);return m&&verse>=Number(m[1])&&verse<=Number(m[2]??m[1])
     })));
     if(found<0){showNotice('无法定位该节');return}
-    setContext({kind:'normal'});changeTo(found);const v=bible.cards[found][7].findIndex(v=>verseNumbers(v[0]).includes(verse));setAnchor(Math.max(0,v));setLocated(v);setDialog(null);
+    setContext({kind:'normal'});changeTo(found);const v=sentences(bible.cards[found]).findIndex(v=>verseNumbers(v.verse).includes(verse));setAnchor(Math.max(0,v));setLocated(v);setDialog(null);
   };
   const [locateBook,setLocateBook]=useState(0);const [locateChapter,setLocateChapter]=useState(1);const [locateVerse,setLocateVerse]=useState(1);
   const chapters=bible?Array.from(new Set(bible.cards.filter(x=>x[0]===locateBook).map(x=>x[1]))):[];
@@ -302,7 +312,7 @@ export default function Page(){
   return <main className={`app ${reading?'immersive':''}`}>
     <header className="header">
       <div className="header-title"><img className="brand-symbol" src="/icons/icon.svg" alt="" width={37} height={44}/><div><div className="brand-main">卡片圣经</div><div className="brand-sub">一张卡片，一段经文，一刻陪伴。</div></div></div>
-      {reading&&<span className="status header-status">{continuous?'连读中':'诵读中'}</span>}
+      {reading&&<span className="status header-status">{paused?'已暂停':continuous?'连读中':'诵读中'}</span>}
       <div className="header-actions">
         {reading?<><button className="outlinebtn" onClick={stopSpeech}>结束</button></>:<>
           <button title="今日晨晚读" aria-label="今日晨晚读" className="iconbtn" onClick={()=>setDialog('daily')}><CalendarDays size={24}/></button>
@@ -319,8 +329,8 @@ export default function Page(){
           <button className={`seg ${reading&&!continuous?'active':''}`} onClick={()=>reading&&!continuous?stopSpeech():speak(index,anchor,false)} aria-label="单读本卡">单读</button>
           <button className={`seg ${reading&&continuous?'active':''}`} onClick={()=>reading&&continuous?stopSpeech():speak(index,anchor,true)} aria-label="连续朗读">连读</button>
         </div></div>
-        <div className="verses" ref={viewportRef} aria-live="off">{visible.map(i=>{const [v,text]=current[7][i];return <div className={`verse ${reading&&currentVerse===i?'active':located===i?'located':''}`} key={i} onClick={()=>{setLocated(-1);setAnchor(i);speak(index,i,false)}}><sup>{v}</sup><span className="verse-text">{text}</span></div>})}</div>
-        <div className="verse-measure" ref={measureRef} aria-hidden="true">{current[7].map(([v,text],i)=><div className="verse" key={i}><sup>{v}</sup><span className="verse-text">{text}</span></div>)}</div>
+        <div className="verses" ref={viewportRef} aria-live="off">{visible.map(i=>{const item=lines[i];if(!item)return null;const {verse:v,text}=item;return <div className={`verse ${reading&&currentVerse===i?'active':located===i?'located':''}`} key={i} onClick={()=>tapSentence(i)} role="button" tabIndex={0} onKeyDown={e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();tapSentence(i)}}}>{(item.first||i===visible[0])&&<sup>{v}</sup>}<span className="verse-text">{text}</span></div>})}</div>
+        <div className="verse-measure" ref={measureRef} aria-hidden="true">{lines.map(({verse:v,text},i)=><div className="verse" key={i}><sup>{v}</sup><span className="verse-text">{text}</span></div>)}</div>
         <div className="footnote"><span>{context.kind==='daily'?'今日经文 '+(context.position+1)+' / '+context.indices.length:activeTopic?`主题 · ${activeTopic.label}`:'完整圣经 · 66 卷'}</span><button className="iconbtn" aria-label={isFavourite?'取消收藏':'收藏经文'} title={isFavourite?'取消收藏':'收藏经文'} onClick={toggleFavourite}><Heart size={21} fill={isFavourite?'#873f37':'none'}/></button></div>
       </article>
       {returnPoint&&!movingRef.current&&context.kind==='normal'&&<button className="return-reading" onClick={()=>{stopSpeech();setIndex(returnPoint.index);setAnchor(returnPoint.anchor);setPages([]);setReturnPoint(null)}}>↶ 回到刚才</button>}

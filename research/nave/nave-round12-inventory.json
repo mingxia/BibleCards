@@ -1,0 +1,981 @@
+{
+  "source": "research/nave/nave-round11-review.json",
+  "runtime": "public/data/topics.json",
+  "counts": {
+    "p1": 106,
+    "runtime": 38,
+    "overlap": 38,
+    "p1NotInReader": 68,
+    "runtimeOutsideP1": 0
+  },
+  "candidates": [
+    {
+      "id": "a-p468.12",
+      "english": "AFFLICTIONS AND ADVERSITIES",
+      "category": "人生处境",
+      "referenceCount": 982,
+      "sourceExcerpt": "–MISCELLANY OF MINOR SUB-TOPICS .God regulates the measure of afflictions Ps 80:5; Isa 9:1; Jer 46:28 .Determines the continuance of Ge 15:13,14; Nu 14:33; Isa 10:25; Jer 29:10",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "a-p1324.9",
+      "english": "ANGER",
+      "category": "品格与德行",
+      "referenceCount": 198,
+      "sourceExcerpt": "–General scriptures concerning Ge 4:6; 49:7; 2Ch 28:9; Job 5:2; 19:29; Ps 37:8; 55:3; 76:10; Pr 6:34; 12:16; 14:17,29; 15:1,18; 16:14,29,32; 17:14; 19:11,12,19; 21:24; 22:24,25; 25:28; 27:3,4; 29:8,9,22; 30:33; Ec 7:9; Ho 7:16; Am 1:11; Jon 4:4; Mt 5:22; 2Co 12:20; Ga 5:19-21; Eph 4:26,31; Col 3:8; 1Ti 2:8; Tit 1:7; Jas 1:19,20 –See HATRED –See JEA",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "a-p2206.3",
+      "english": "ASSURANCE",
+      "category": "核心信仰",
+      "referenceCount": 57,
+      "sourceExcerpt": "–Produced by faith Eph 3:12; 2Ti 1:12; Heb 10:22 –Made full by hope Heb 6:11,19 –Confirmed by love 1Jo 3:14,19; 4:18",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "a-p2297.2",
+      "english": "ATONEMENT",
+      "category": "核心信仰",
+      "referenceCount": 160,
+      "sourceExcerpt": "–For tabernacle and furniture Le 16:15-20,33 –In consummation of the Levites Nu 8:21 –For those defiled by the dead Nu 6:11",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "b-p610.4",
+      "english": "BEREAVEMENT",
+      "category": "人生处境",
+      "referenceCount": 22,
+      "sourceExcerpt": "–From God Ex 12:29; Ho 9:12 –Mourning in, forbidden to Aaron, on account of his sons’ wickedness Le 10:6 –And to Ezekiel, for his wife Eze 24:16-18",
+      "alreadyInReader": true,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "b-p997.3",
+      "english": "BLESSING",
+      "category": "生命与盼望",
+      "referenceCount": 416,
+      "sourceExcerpt": "–For blessing before eating, see PRAYER –See THANKSGIVING AND PRAYER BEFORE TAKING FOOD –See also BENEDICTIONS",
+      "alreadyInReader": true,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "b-p1458.2",
+      "english": "BROTHER",
+      "category": "家庭与人际",
+      "referenceCount": 38,
+      "sourceExcerpt": "–Signifies .a relative, Ge 14:16; 29:12 .a neighbor De 23:7; Jud 21:6; Neh 5:7",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "c-p239.4",
+      "english": "CARE",
+      "category": "人生处境",
+      "referenceCount": 30,
+      "sourceExcerpt": "–WORLDLY Ps 39:6; 127:2; Ec 4:8; Mt 6:25-34; 13:22; Mr 4:19; Lu 8:14; 12:27; 14:18-20; 21:34; 1Co 7:32,33; Php 4:6; 2Ti 2:4 .See CARNAL MINDEDNESS .See RICHES",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "c-p571.2",
+      "english": "CHARITABLENESS",
+      "category": "品格与德行",
+      "referenceCount": 28,
+      "sourceExcerpt": "–General scriptures concerning Pr 10:12; 17:9; Mt 5:23,24; 6:14; 7:1-5; 18:21-35; Lu 6:36-42; 17:3,4; Joh 7:24; Ro 14:1-23; 1Co 4:5; 10:28-33; 13:1-13; 16:14; Ga 6:1; Eph 4:32; Col 3:13,14; 1Ti 1:5; 4:12; 2Ti 2:22; Jas 2:13; 4:11,12; 1Pe 3:9; 4:8 –See LOVE –See UNCHARITABLENESS",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "c-p670.2",
+      "english": "CHILDREN",
+      "category": "家庭与人际",
+      "referenceCount": 467,
+      "sourceExcerpt": "–In answer to prayer .To Abraham Ge 15:2-5; with 21:1,2 .Isaac Ge 25:21",
+      "alreadyInReader": true,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "c-p1458.2",
+      "english": "CONFESSION",
+      "category": "灵性生活",
+      "referenceCount": 20,
+      "sourceExcerpt": "–OF CHRIST Mt 3:11; 7:21-23; 10:32,33; Lu 12:8; Joh 1:15-18; 9:22-38; 12:42,43; Ac 8:35-37; 18:5; 19:4,5; Ro 10:9-11; 1Co 12:3; 1Jo 1:6; 2:4; 4:2,3,15 .See TESTIMONY, RELIGIOUS –OF SIN",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "c-p1617.2",
+      "english": "CONTENTMENT",
+      "category": "品格与德行",
+      "referenceCount": 33,
+      "sourceExcerpt": "–General scriptures concerning Ps 16:6; 37:7,16; Pr 14:10,14; 15:13,15,30; 16:8; 17:1,22; 30:8; Ec 2:24; 3:12,13; 4:6; 5:12; 6:7-9; 8:15; 9:7-9; Lu 3:14; 1Co 7:17,20,21,24; Ga 5:26; Php 4:11,12; 1Ti 6:6-8; Heb 13:5 –See AFFLICTION, RESIGNATION IN –See RESIGNATION",
+      "alreadyInReader": true,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "c-p1890.2",
+      "english": "COURAGE",
+      "category": "品格与德行",
+      "referenceCount": 60,
+      "sourceExcerpt": "–Enjoined upon Joshua De 31:7,8,22,23; Jos 1:1-9 –The Israelites Le 26:6-8; 2Ch 32:7,8 –Solomon 1Ch 22:13; 28:20",
+      "alreadyInReader": true,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "d-p315.2",
+      "english": "DEATH",
+      "category": "生命与盼望",
+      "referenceCount": 381,
+      "sourceExcerpt": "–Miscellaneous Subjects .Called GIVING UP THE GHOST Ge 25:8; 35:29; La 1:19; Ac 5:10 .KING OF TERRORS Job 18:14",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "d-p677.2",
+      "english": "DESPONDENCY",
+      "category": "人生处境",
+      "referenceCount": 45,
+      "sourceExcerpt": "–General scriptures concerning Nu 17:12,13; De 28:65-67; Job 3:1-26; 17:13-16; Ps 31:22; 77:7-9; Pr 13:12; Isa 2:19; Jer 2:25; 8:20; 18:12; La 3:1-21; 5:22; Ho 10:8; Jon 2:2-4; Mic 7:1-7; Mt 24:30; Lu 13:27,28; 23:29,30; Re 6:14-17; 9:5,6 –See AFFLICTION –See RESIGNATION",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "d-p743.2",
+      "english": "DILIGENCE",
+      "category": "品格与德行",
+      "referenceCount": 49,
+      "sourceExcerpt": "–Jesus an example of Mr 1:35; Lu 2:49 –Required by God in seeking him 1Ch 22:19; Heb 11:6 –Obeying him De 6:17; 11:13",
+      "alreadyInReader": true,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "d-p836.2",
+      "english": "DISEASE",
+      "category": "人生处境",
+      "referenceCount": 49,
+      "sourceExcerpt": "–Sent from God Le 14:34 –As judgments Ps 107:17; Isa 3:17 –INSTANCES OF",
+      "alreadyInReader": true,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "d-p1042.2",
+      "english": "DOUBTING",
+      "category": "人生处境",
+      "referenceCount": 82,
+      "sourceExcerpt": "–General scriptures concerning Job 4:3-6; 9:16-23; 23:15-17; 30:20,21; Ps 22:2; 31:22; 42:5,6; 49:5; 73:13-17; 77:3,7-9; Pr 24:10; Isa 40:27,28; 49:14,15; 50:2; Jer 8:18; 15:18; 45:3; La 3:8,17,18; 5:20; Ho 10:3; Mt 8:26; 14:31; 17:17; Mr 4:38,40; 9:19; Lu 8:25; 9:40; 1Pe 1:6 –EXEMPLIFIED Ge 12:12,13; 15:8; 18:12-14; 19:30; 20:2,11; 26:7; Ex 3:11; ",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "e-p607.2",
+      "english": "ENEMY",
+      "category": "人生处境",
+      "referenceCount": 27,
+      "sourceExcerpt": "–General scriptures concerning Ex 23:5; Job 31:29,30; Ps 35:1-28; Pr 24:17,18; 25:21,22; Mt 5:43-48; Lu 6:27-36; Ro 12:14,20 –The wickedness of David’s Ps 56:5; 57:4,6; 62:4; 69:4,9; 71:10; 102:8; 109:2-5; 129:1-3 –His imprecations against",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "e-p660.2",
+      "english": "ENVY",
+      "category": "品格与德行",
+      "referenceCount": 61,
+      "sourceExcerpt": "–General scriptures concerning Job 5:2,3; Ps 37:1,7; 49:16; 73:3,17-20; 112:10; Pr 3:31; 14:30; 23:17; 24:1,19; 27:4; Ec 4:4; So 8:6; Isa 26:11; Eze 35:11; Ro 1:29; 13:13; 1Co 3:3; 13:4; 2Co 12:20; Ga 5:19-21,26; 1Ti 6:4,5; Tit 3:3; Jas 3:14,16; 4:5; 5:9; 1Pe 2:1 –INSTANCES OF .Cain, of Abel Ge 4:4-8",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "f-p10.2",
+      "english": "FAITH",
+      "category": "核心信仰",
+      "referenceCount": 766,
+      "sourceExcerpt": "–General scriptures concerning 2Sa 22:31; Ps 2:12; 5:11; 7:1; 9:9,10; 18:30; 32:10; 33:18,19; 34:1-8,22; 36:7; 40:4; 64:10; 78:5-7; 84:5,12; 112:5,7,8; 118:8,9; 125:1; 147:11; Pr 3:5; 14:26; 22:19; 28:25; 29:25; 30:5; Isa 10:20; 14:32; 26:3; 30:15; 57:13; Jer 17:7,8; 39:18; Na 1:7; Mt 9:22; 21:21,22; Mr 9:23,24; 11:23,24; Lu 7:50; 8:48-50; 17:5; 18",
+      "alreadyInReader": true,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "f-p137.2",
+      "english": "FAITHFULNESS",
+      "category": "品格与德行",
+      "referenceCount": 23,
+      "sourceExcerpt": "–EXHORTATION TO Ps 12:1; 31:23; Pr 20:6; 28:20; Mt 10:22; 24:45-47; 25:14-23; Lu 12:42-44; 16:10-12; 19:12-27; 1Co 4:2; Re 2:10 .See OBEDIENCE, EXHORTATION TO .See PERSEVERANCE",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "f-p270.2",
+      "english": "FAMILY",
+      "category": "家庭与人际",
+      "referenceCount": 96,
+      "sourceExcerpt": "–OF SAINTS .Blessed Ps 128:3,6 .Should be taught God’s word De 4:9,10",
+      "alreadyInReader": true,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "f-p329.3",
+      "english": "FASTING",
+      "category": "灵性生活",
+      "referenceCount": 83,
+      "sourceExcerpt": "–Observed on occasions of public calamities 2Sa 1:12 –Afflictions Ps 35:13; Da 6:18 –Private afflictions 2Sa 12:16",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "f-p411.2",
+      "english": "REVERENCE",
+      "category": "灵性生活",
+      "referenceCount": 236,
+      "sourceExcerpt": "REVERENCEGe 35:5; Ex 18:21; 20:18-20; Le 22:32; De 4:10; 5:29; 6:2,13; 10:12,20,21; 13:4; 14:23; 28:49,58; Jos 4:24; 24:14; 1Sa 2:30; 12:14,24; 2Sa 23:3; 1Ki 8:40; 2Ki 17:28,36,39; 1Ch 16:30; 2Ch 19:7,9; Ezr 10:3; Ne 5:9; Job 28:28; 37:24; Ps 2:11; 4:4; 15:4; 19:9; 22:23,25; 25:12-14; 31:19; 33:8,18; 34:7,9; 46:10; 52:6; 60:4; 64:9; 66:16; 67:7; 72",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "f-p783.1",
+      "english": "FORGIVENESS",
+      "category": "核心信仰",
+      "referenceCount": 46,
+      "sourceExcerpt": "–OF ENEMIES Ex 23:4,5; Pr 19:11; 24:17,29; 25:21,22; Ec 7:21; Mt 5:7,39-41,43-48; 6:12,14,15; 18:21-35; Mr 11:25,26; Lu 6:27-37; 11:4; 17:3,4; Ro 12:14,17,19-21; 1Co 4:12,13; Eph 4:32; Col 3:13; Phm 1:10-18; 1Pe 3:9 .See ENEMY –INSTANCES OF",
+      "alreadyInReader": true,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "f-p898.2",
+      "english": "FRIENDS",
+      "category": "家庭与人际",
+      "referenceCount": 21,
+      "sourceExcerpt": "–Jesus calls his disciples by this term Joh 15:14,15 –FALSE FRIENDS .Instances of",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "f-p911.2",
+      "english": "FRIENDSHIP",
+      "category": "家庭与人际",
+      "referenceCount": 64,
+      "sourceExcerpt": "–General scriptures concerning De 13:6-9; Job 6:14,15; 16:2,20; 19:13-22; Ps 35:13,14; 41:9; 55:12-14; 88:8,18; Pr 11:13; 17:9,17; 18:24; 22:24-27; 25:17,19; 27:6,9,10,14,17,19; Ec 4:9-12; Am 3:3; 2Ti 4:16 –INSTANCES OF .Abraham and Lot Ge 14:14-16",
+      "alreadyInReader": true,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "g-p395.2",
+      "english": "GIFTS FROM GOD",
+      "category": "生命与盼望",
+      "referenceCount": 65,
+      "sourceExcerpt": "–SPIRITUAL .Christ, the Saviour Isa 42:6; 55:4; Joh 3:16; 4:10; 6:32,33 .The Holy Spirit, the Comforter",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "g-p498.2",
+      "english": "GLORIFYING GOD",
+      "category": "灵性生活",
+      "referenceCount": 67,
+      "sourceExcerpt": "–Commanded 1Ch 16:28; Ps 22:23; Isa 42:12 –Due to him 1Ch 16:29 –For his holiness Ps 99:9; Re 15:4",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "g-p624.2",
+      "english": "GOD",
+      "category": "核心信仰",
+      "referenceCount": 3627,
+      "sourceExcerpt": "–Appearances of .To Adam Ge 3:8-21 .To Abraham Ge 18:2-33",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "g-p1000.4",
+      "english": "GOSPEL",
+      "category": "核心信仰",
+      "referenceCount": 195,
+      "sourceExcerpt": "–Called .GOSPEL OF THE KINGDOM Mt 4:23; 24:14 .GOSPEL OF GOD Ro 1:1; 15:16; 1Th 2:8; 1Ti 1:11; 1Pe 4:17",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "g-p1169.5",
+      "english": "GRACE OF GOD",
+      "category": "核心信仰",
+      "referenceCount": 74,
+      "sourceExcerpt": "–General scriptures concerning Ge 15:6; 20:6; De 7:6-9; 9:4-6; Job 10:12; 22:2,3; Ps 94:17-19; 138:3; 143:11; Da 9:18; 10:18,19; Joh 6:44,45; 17:11,12,15; Ac 4:29,30; 26:22; Ro 3:22-24; 4:4,5,16; 5:2,6-8,15-21; 9:10-16; 11:5,6; 1Co 1:4-8; 10:13; 15:10; 2Co 1:12; Ga 1:15,16; Eph 1:5-9,11,12; 2:8,9; 3:16; 4:7; 6:10; Php 1:19; 2:13; 1Th 1:1; 5:28; 1Ti",
+      "alreadyInReader": true,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "h-p222.2",
+      "english": "HAPPINESS",
+      "category": "生命与盼望",
+      "referenceCount": 74,
+      "sourceExcerpt": "–OF THE WICKED .Is limited to this life Ps 17:14; Lu 16:25 .Is short Job 20:5",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "h-p535.2",
+      "english": "HEAVEN",
+      "category": "生命与盼望",
+      "referenceCount": 215,
+      "sourceExcerpt": "–GOD’S DWELLING PLACE De 26:15; 1Ki 8:30,39,43,49; 1Ch 16:31; 21:26; 2Ch 2:6; 6:18,21,27,30,33,35,39; 30:27; Ne 9:27; Job 22:12,14; Ps 2:4; 11:4; 20:6; 33:13; 102:19; 103:19; 113:5; 123:1; 135:6; Ec 5:2; Isa 57:15; 63:15; 66:1; Jer 23:24; La 3:41,50; Da 4:35; 5:23; Zec 2:13; Mt 5:34,45; 6:9; 10:32,33; 11:25; 12:50; 16:17; 18:10,14; Mr 11:25,26; 16:",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "h-p848.2",
+      "english": "HOLINESS",
+      "category": "核心信仰",
+      "referenceCount": 207,
+      "sourceExcerpt": "–General scriptures concerning Ge 17:1; 35:2; Ex 19:6; 22:31; 28:36; 39:30; Le 10:8-10; 11:44,45,47; 19:2; 20:7,26; De 13:17; 14:2; 18:13; 26:19; 28:9; 30:2,10; Jos 7:12,13; Job 5:24; 28:28; 36:21; Ps 4:4; 15:1-5; 24:3-5; 32:2; 37:27; 68:13; 73:1; 85:13; 94:15; 97:10; 119:1-3; Pr 11:23; 12:5; 16:17; 21:8,15,29; 22:1; Ec 7:1; Isa 4:3; 26:2,8,9; 32:1",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "h-p858.2",
+      "english": "HOLY SPIRIT",
+      "category": "核心信仰",
+      "referenceCount": 286,
+      "sourceExcerpt": "–General scriptures concerning Ge 1:2; 6:3; 41:38; Ex 31:3; 35:31; Nu 27:18; Ne 9:20; Job 16:19; 32:8; 33:4; Ps 51:11,12; 103:9; 139:7; Isa 4:4; 6:8; 11:2; 28:6; 30:1; 32:15; 40:13; 42:1; 44:3,4; 48:16; 51:12; 54:13; 59:19,21; 61:1; 63:10,11,14; Eze 36:27; 37:9,14; 39:29; Joe 2:28,29; Mic 2:7; 3:8; Hag 2:5; Zec 4:1-7; 12:10; Mt 1:18,20; 3:11,16,17;",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "h-p965.2",
+      "english": "HONESTY",
+      "category": "品格与德行",
+      "referenceCount": 38,
+      "sourceExcerpt": "–General scriptures concerning Le 19:35,36; De 16:20; 25:13-16; Job 27:6; Ps 7:3,4; 15:5; 24:4; Pr 4:25; 11:1; 12:22; 16:11; 20:10,23; Isa 33:15,16; Eze 45:10; Mt 7:12; Mr 10:19; Lu 3:12,13; 6:31; Ac 24:16; 2Co 4:1,2; 7:2; 8:21; Php 4:8; Col 3:22; 1Th 4:11,12; Heb 13:18; 1Pe 2:12 –INSTANCES OF .Jacob, returning money which had been placed in the sa",
+      "alreadyInReader": true,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "h-p992.2",
+      "english": "HOPE",
+      "category": "生命与盼望",
+      "referenceCount": 79,
+      "sourceExcerpt": "–General scriptures concerning Ps 9:18; 16:9; 31:24; 33:18,22; 38:15; 39:7; 43:5; 71:5,14; 78:5-7; 119:74,81,116,166; 130:7; 146:5; Pr 10:28; 13:12; 14:32; 23:18; 24:14; Isa 38:18; Jer 17:7; La 3:21,24,26; Ho 2:15; Joe 3:16; Zec 9:12; Ac 23:6; 24:14,15; 26:7,8; 28:20; Ro 4:18; 5:2-5; 8:24,25; 12:12; 15:4,13; 1Co 13:13; 15:19; 2Co 3:12; Ga 5:5; Eph ",
+      "alreadyInReader": true,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "h-p1071.2",
+      "english": "HOSPITALITY",
+      "category": "家庭与人际",
+      "referenceCount": 70,
+      "sourceExcerpt": "–General scriptures concerning Ex 22:21; 23:9; Le 19:10,33,34; 24:22; De 10:18,19; 26:12,13; 27:19; Pr 9:1-5; 23:6-8; Isa 58:6,7; Mt 22:2-10; 25:34-46; Lu 14:12-14; Ro 12:13; 16:1,2; 1Ti 3:2; 5:10; Tit 1:7,8; Heb 13:2; 1Pe 4:9,11; 3Jo 1:5-8 –See GUEST –See STRANGERS",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "h-p1171.2",
+      "english": "HUMILITY",
+      "category": "品格与德行",
+      "referenceCount": 170,
+      "sourceExcerpt": "–General scriptures concerning De 9:4-29; 15:15; 32:7; Job 5:11; 22:29; 25:5,6; Ps 9:12; 10:17; 22:6,26; 25:9; 37:11; 69:32; 86:1; 131:1,2; 138:6; 147:6; Pr 3:34; 10:8; 11:2; 12:15; 15:33; 16:19; 18:12; 22:4; 25:6,7; 27:2; 29:23; 30:32; Ec 5:2; Isa 29:19; 51:1; 57:15; 66:2; Jer 45:5; Eze 16:63; Mic 6:8; Zep 3:11,12; Mt 5:3; 11:29; 18:2-4; 20:26,27;",
+      "alreadyInReader": true,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "h-p1219.2",
+      "english": "HUSBAND",
+      "category": "家庭与人际",
+      "referenceCount": 30,
+      "sourceExcerpt": "–General scriptures concerning Ge 2:23,24; Nu 5:11-31; De 22:13-21; 24:5; Pr 5:15-19; Ec 9:9; Mal 2:14-16; Mt 19:5; Mr 10:7; 1Co 7:3,5,14,16,33; 11:3; Eph 5:22-33; Col 3:18,19; 1Ti 5:8; 1Pe 3:7 –FAITHFUL .Instances of",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "i-p131.3",
+      "english": "IMMORTALITY",
+      "category": "生命与盼望",
+      "referenceCount": 104,
+      "sourceExcerpt": "–General scriptures concerning Ge 5:24; 2Sa 12:23; 2Ki 2:11; Ne 9:5; Job 4:17-21; 14:13; Ps 16:10,11; 21:4; 22:26; 23:6; 31:5; 36:9; 37:18,27; 49:7-9,14,15; 73:26; 86:12; 102:4,25-28; 121:8; 133:3; 145:1,2; Pr 14:32; Ec 3:21; 12:7; Isa 14:9; 25:8; 26:19; 38:18,19; Eze 32:31; Da 12:2,3; Mt 10:28; 16:26; 19:16,17; 25:46; Mr 10:30; 12:26,27; Lu 9:25; ",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "i-p458.2",
+      "english": "INTEGRITY",
+      "category": "品格与德行",
+      "referenceCount": 111,
+      "sourceExcerpt": "–General scriptures concerning Ge 18:19; Ex 18:21; De 16:19,20; 2Sa 22:21; Job 10:7; 13:15,18; 16:17; 27:4-6; 29:14; 31:1-40; Ps 7:3-5,8; 15:1-5; 17:3; 18:20; 24:3-5; 26:1-3; 69:4; 73:2-22; 119:121; Pr 1:3; 2:2,5,9; 3:3,4; 4:25-27; 10:9; 11:3,5; 12:22; 14:30; 15:21; 16:11; 19:1; 20:7; 21:3,15; 22:11; 28:6,20; Isa 26:7; 33:15,16; 56:1; Jer 7:5,7; Ez",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "i-p496.2",
+      "english": "INTERCESSION",
+      "category": "灵性生活",
+      "referenceCount": 273,
+      "sourceExcerpt": "–OF MAN WITH MAN 1Sa 2:25 –INSTANCES OF .Reuben for Joseph Ge 37:21,22",
+      "alreadyInReader": true,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "j-p734.2",
+      "english": "JESUS, THE CHRIST",
+      "category": "核心信仰",
+      "referenceCount": 3826,
+      "sourceExcerpt": "–HISTORY OF .Genealogy of Mt 1:1-17; Lu 3:23-38 .Facts before the birth of",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "j-p1996.2",
+      "english": "JOY",
+      "category": "生命与盼望",
+      "referenceCount": 254,
+      "sourceExcerpt": "–Attributed to God De 28:63; 30:9; Jer 32:41 –In heaven Lu 15:10-32 –UNCLASSIFIED SCRIPTURES RELATING TO De 12:18; 1Sa 2:1; 1Ch 16:27; 2Ch 7:10; Ezr 6:22; Ne 8:10,12; 12:43; Job 8:21; 22:21,26; 33:26; Ps 2:11; 4:7; 5:11; 9:2,14; 13:5; 14:7; 16:5,6,8,9,11; 17:15; 19:8; 20:5; 21:1,6; 28:7; 30:5,11,12; 32:1,2,11; 33:21; 35:9; 36:8; 40:16; 42:4; 43:4; ",
+      "alreadyInReader": true,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "j-p2226.2",
+      "english": "JUSTICE",
+      "category": "品格与德行",
+      "referenceCount": 40,
+      "sourceExcerpt": "–General scriptures concerning Ex 23:1-3,6-8; Le 19:13-15; De 16:18-20; 25:1-4; Ezr 7:26; Ps 72:1,2; 82:2-4; Pr 17:15,26; 18:5,17; 20:8; 22:27; 24:23; 28:21; 29:26; Ec 3:16,17; 5:8; 7:7; Isa 1:17; 56:1; 59:14,15; Jer 22:1-4; La 3:35,36; Am 5:7,11,12; Mic 7:3; Hab 1:4; Zec 8:16; Mt 5:23; 12:7; Joh 7:24,51; 1Co 13:6 –See COURTS –See JUDGES",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "j-p2231.2",
+      "english": "JUSTIFICATION",
+      "category": "核心信仰",
+      "referenceCount": 66,
+      "sourceExcerpt": "–General scriptures concerning Ge 15:6; Ps 32:2; 71:16; 89:16; Isa 42:21; 45:24,25; 46:12,13; 50:8; 51:5,6; 53:11; 54:17; 56:1; 61:10; Jer 23:6; Hab 2:4; Zec 3:4; Joh 5:24; Ac 13:39; Ro 1:16,17; 2:13; 3:21,22,24-26,28,30; 4:3-25; 5:1,9,11-21; 6:22; 7:1-25; 8:1,30,31,33,34; 9:30-32; 10:1-21; 1Co 1:30; 6:11; 2Co 5:19,21; Ga 2:14-21; 3:6,8,9,11,21,22,",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "k-p82.2",
+      "english": "KINDNESS",
+      "category": "品格与德行",
+      "referenceCount": 60,
+      "sourceExcerpt": "–General scriptures concerning Le 19:34; De 22:1-4; Ps 112:5; Pr 14:21; 19:22; 31:26; Isa 11:13; Zec 7:9,10; Mt 5:7,42; 25:34-36; Lu 6:30,34,35; Ac 20:35; Ro 12:15; 15:1,2,5; 1Co 13:4-7; Ga 6:1,2,10; Eph 4:32; Col 3:12,14; 1Ti 5:9,10; Heb 5:2; 1Pe 3:8,9; 4:8; 2Pe 1:7; 1Jo 3:17,18 –INSTANCES OF .Pharaoh to Jacob Ge 45:16-20; 47:5,6",
+      "alreadyInReader": true,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "l-p10.2",
+      "english": "LABOR",
+      "category": "人生处境",
+      "referenceCount": 21,
+      "sourceExcerpt": "–General scriptures concerning Ge 3:19; Ex 20:9-11; 23:12; 34:21; Le 19:13; De 24:14,15; 25:4; Ec 5:12; Jer 22:13; Mal 3:5; Mt 20:1-15; Lu 10:7; Ac 20:35; 1Co 9:9; Eph 4:28; 1Th 4:11,12; 2Th 3:7-13; 1Ti 5:18; Jas 5:4 –See EMPLOYEE –See EMPLOYER",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "l-p481.2",
+      "english": "LIFE",
+      "category": "生命与盼望",
+      "referenceCount": 187,
+      "sourceExcerpt": "–MISCELLANY OF MINOR SUB-TOPICS .Breath of Ge 2:7 .Called SPIRIT OF GOD Job 27:3",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "l-p599.2",
+      "english": "LONGEVITY",
+      "category": "生命与盼望",
+      "referenceCount": 61,
+      "sourceExcerpt": "–General scriptures concerning Ge 6:3; Ex 20:12; 1Ki 3:11-14; Job 5:26; Ps 21:4; 34:11-13; 90:10; 91:16; Pr 3:1,2,16; 9:11; 10:27; Isa 65:20; 1Pe 3:10,11 –See OLD AGE –INSTANCES OF",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "l-p679.2",
+      "english": "LOVE",
+      "category": "家庭与人际",
+      "referenceCount": 331,
+      "sourceExcerpt": "–OF CHILDREN FOR PARENTS .See CHILDREN –OF GOD, LOVE OF",
+      "alreadyInReader": true,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "m-p330.2",
+      "english": "MARRIAGE",
+      "category": "家庭与人际",
+      "referenceCount": 136,
+      "sourceExcerpt": "–Consanguinous, Abraham and Sarah Ge 11:29; 12:13; 20:3,9-16 –Isaac and Rebekah Ge 24:3,4,67; 28:2 –Jacob and his wives Ge 29:15-30",
+      "alreadyInReader": true,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "m-p559.2",
+      "english": "MEDITATION",
+      "category": "灵性生活",
+      "referenceCount": 26,
+      "sourceExcerpt": "–General scriptures concerning Jos 1:8; Ps 1:2; 4:4; 19:14; 39:3; 49:3; 63:5,6; 73:12-22; 77:10-12; 104:34; 119:11,15,16,23,48,55,59,78,97-99,148; 139:17,18; 143:5; 1Ti 4:13-15 –INSTANCE OF .Isaac Ge 24:63",
+      "alreadyInReader": true,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "m-p568.2",
+      "english": "MEEKNESS",
+      "category": "品格与德行",
+      "referenceCount": 109,
+      "sourceExcerpt": "–General scriptures concerning Ps 22:26; 25:9; 37:11; 76:8,9; 147:6; 149:4; Pr 14:29; 15:1,18; 16:32; 17:1; 19:11; 20:3; 25:15; 29:8; Ec 7:8; 10:4; Isa 11:4; 29:19; La 3:28-30; Am 3:3; Zep 2:3; Mt 5:5,9,38-42; 11:29; 27:13,14; Mr 9:50; Lu 6:29; Ro 12:14,18; 14:19; 1Co 6:7; 7:15; 10:32; 13:4,5,7; 2Co 10:1; 13:11; Ga 5:22,23,26; 6:1; Eph 4:1,2; Php 2",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "m-p670.3",
+      "english": "MERCY",
+      "category": "品格与德行",
+      "referenceCount": 29,
+      "sourceExcerpt": "–General scriptures concerning 2Sa 22:26; Ps 18:25; 37:25,26; 85:10; Pr 3:3,4; 11:17; 12:10; 14:21,22,31; 20:28; 21:21; Ho 4:1; 12:6; Mic 6:8; Mt 5:7; 23:23; Lu 6:36; Ro 12:8; Col 3:12,13; Jas 2:13 –See GOD, MERCY OF –See KINDNESS",
+      "alreadyInReader": true,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "m-p1694.4",
+      "english": "MOTHER",
+      "category": "家庭与人际",
+      "referenceCount": 27,
+      "sourceExcerpt": "–General scriptures concerning Ex 20:12; 21:15,17; Le 18:7; 19:3; 20:9; De 5:16; 1Ki 19:20; Pr 1:8; 6:20; 10:1; 15:20; 19:26; 20:20; 23:22-25; 28:24; 29:15; 30:11,17; Mt 10:37; 15:4-6; 19:19; Mr 7:10-12; 10:19; Lu 18:20; Eph 6:2; 2Ti 1:5 –See CHILDREN, DUTY OF –See PARENTS",
+      "alreadyInReader": true,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "m-p1724.2",
+      "english": "MOURNING",
+      "category": "人生处境",
+      "referenceCount": 89,
+      "sourceExcerpt": "–For the dead .Head uncovered Le 10:6; 21:10 .Lying on the ground 2Sa 12:16",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "n-p213.2",
+      "english": "NEIGHBOR",
+      "category": "家庭与人际",
+      "referenceCount": 28,
+      "sourceExcerpt": "–General scriptures concerning Ex 20:16; 23:4,5; Le 6:2-5; 19:13,16-18; De 22:1-4; Ps 15:1-3; Pr 3:28,29; Isa 58:6-14; Jer 22:13; Zec 8:16,17; Mt 7:12; 19:19; 22:39; 25:34-46; Mr 12:31; Lu 10:25-37; Ro 13:9,10; 15:2; Ga 5:14; 6:10; Heb 13:3; Jas 2:8,9 –See DUTY –See MAN",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "o-p88.2",
+      "english": "OBEDIENCE",
+      "category": "核心信仰",
+      "referenceCount": 333,
+      "sourceExcerpt": "–General scriptures concerning Ge 18:19; Ex 19:5; 20:6; 24:7; Nu 9:23; 14:24; De 5:10; Jos 14:6-14; 22:2; 24:24; 1Ki 3:14; 2Ki 18:6; 21:8; Ne 1:5; Ps 1:2; 18:44; 25:10; 99:7; 103:17,18,20,21; 111:10; 112:1; 119:2,4-6,8,10,15,16,22,30,31,33,44,45,55,56,59,60,72,77,87, 97,100-102,104-106,109,112,129,167,168; 143:10; Pr 1:33; 19:16; 28:7; Isa 1:19; Je",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "o-p295.2",
+      "english": "OLD AGE",
+      "category": "人生处境",
+      "referenceCount": 25,
+      "sourceExcerpt": "–General scriptures concerning Ge 15:15; 47:9; De 34:7; 2Sa 19:34-37; 1Ch 29:28; Job 5:26; 11:17; 12:12; 32:4-9; 42:17; Ps 71:9,18; 90:10; 92:14; 148:12,13; Pr 16:31; Ec 6:3,6; 12:1-7; Isa 46:4; Lu 2:37; Tit 2:2,3; Phm 1:9 –See LONGEVITY –See INFIRMITIES",
+      "alreadyInReader": true,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "o-p392.2",
+      "english": "OPPRESSION",
+      "category": "人生处境",
+      "referenceCount": 70,
+      "sourceExcerpt": "–God is a refuge from Ps 9:9 –Prayers against Ps 17:9; 44:24; 119:121,134; Isa 38:14 –God’s help promised against Ps 12:5; 72:4,14; Jer 50:34",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "o-p426.3",
+      "english": "ORPHAN",
+      "category": "人生处境",
+      "referenceCount": 47,
+      "sourceExcerpt": "–General scriptures concerning Ex 22:22-24; De 10:18; 14:28,29; 16:11,14; 24:17-22; 26:12,13; 27:19; Job 6:27; 22:9; 24:3,9; 29:12,13; 31:16-18,21; Ps 10:14,17,18; 27:10; 68:5; 82:3; 94:6; 146:9; Pr 23:10; Isa 1:17,23; 10:1,2; Jer 5:28; 7:6,7; 22:3; 49:11; Ho 14:3; Mal 3:5; Jas 1:27 –See ADOPTION –See CHILDREN",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "p-p99.2",
+      "english": "PARENTS",
+      "category": "家庭与人际",
+      "referenceCount": 132,
+      "sourceExcerpt": "–Covenant, benefits of, entailed on children Ge 6:18; Ex 20:6; Ps 103:17 –Curses entailed Ex 20:5; Le 20:5; Isa 14:20; Jer 9:14; La 5:7; Eze 16:44; 45 –Involved in children’s wickedness 1Sa 2:27-36; 4:10-22",
+      "alreadyInReader": true,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "p-p215.3",
+      "english": "PATIENCE",
+      "category": "品格与德行",
+      "referenceCount": 66,
+      "sourceExcerpt": "–General scriptures concerning Ps 37:7-9; Pr 15:18; Ec 7:8,9; La 3:26,27; Lu 8:15; 21:19; Ro 2:7; 5:3,4; 8:25; 12:12; 15:4,5; 1Co 13:4,5; 2Co 6:4-6; 12:12; Ga 6:9; Eph 4:1,2; Col 1:10,11; 3:12,13; 1Th 1:3; 5:14; 2Th 3:5; 1Ti 3:2,3; 6:11; 2Ti 2:24,25; Tit 2:1,2,9; Heb 6:12,15; 10:36; 12:1; Jas 1:3,4,19; 5:7,8; 1Pe 2:19-23; 2Pe 1:5,6; Re 1:9; 13:10; ",
+      "alreadyInReader": true,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "p-p374.2",
+      "english": "PEACE",
+      "category": "生命与盼望",
+      "referenceCount": 128,
+      "sourceExcerpt": "–EXEMPLIFIED .By Abraham Ge 13:8,9 .Abimelech Ge 26:29",
+      "alreadyInReader": true,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "p-p516.2",
+      "english": "PERSECUTION",
+      "category": "人生处境",
+      "referenceCount": 297,
+      "sourceExcerpt": "–OF JESUS Ge 3:15; Ps 2:1-5; 22:1,2,6-8,11-21; 69:1-21; 109:25; Isa 49:7; 50:6; 52:14; 53:2-5,7-10; Mic 5:1; Mt 2:13; 11:19; 12:14,24; 16:1; 20:22; 22:15; 26:3,4,14-16,59,67; 27:25-30,39-44; Mr 3:6,21,22; 11:18; 12:13; 14:1,48,65; 15:14,34; 16:17; Lu 4:28,29; 6:11; 7:34; 11:15,53,54; 12:50; 13:31; 19:14,47; 20:20; 22:2-5,52,53,63-65; 23:11,23; Joh ",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "p-p553.2",
+      "english": "PERSEVERANCE",
+      "category": "品格与德行",
+      "referenceCount": 121,
+      "sourceExcerpt": "–General scriptures concerning 1Ch 16:11; Job 17:9; Ps 37:24,28; 73:24; 138:8; Pr 4:18; Jer 32:40; Ho 12:6; Mt 10:22; 24:13; Mr 4:3-8; 13:13; Lu 10:42; 22:31,32; Joh 6:37,39,40; 8:31,32; 10:28,29; 15:4,5,7,9; Ac 11:23; 13:43; 14:21,22; Ro 2:6,7; 8:30,33-35,37-39; 11:29; 1Co 1:8,9; 15:1,2,58; 16:13; 2Co 1:21,22; 5:9,15; Ga 5:1,10; 6:9; Eph 4:14; 6:1",
+      "alreadyInReader": true,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "p-p1057.2",
+      "english": "POOR",
+      "category": "人生处境",
+      "referenceCount": 249,
+      "sourceExcerpt": "–Atonement money of, uniform with that of the rich people Ex 30:15 –Inexpensive offerings of people who have very little money Le 5:7; 12:8; 14:21,22 –See ALMS",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "p-p1266.2",
+      "english": "PRAISE",
+      "category": "灵性生活",
+      "referenceCount": 288,
+      "sourceExcerpt": "–Song of Moses, after the passage through the Red Sea Ex 15:1-19 –Of Miriam Ex 15:21 –Of Deborah, after defeating the Canaanites Jud 5",
+      "alreadyInReader": true,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "p-p1283.24",
+      "english": "PRAYER",
+      "category": "灵性生活",
+      "referenceCount": 708,
+      "sourceExcerpt": "–MISCELLANY OF MINOR SUB-TOPICS .Prayer test proposed by Elijah 1Ki 18:24-39 .Daily, in the morning Ps 5:3; 88:13; 143:8; Isa 33:2",
+      "alreadyInReader": true,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "p-p1554.8",
+      "english": "PRIDE",
+      "category": "品格与德行",
+      "referenceCount": 202,
+      "sourceExcerpt": "–General scriptures concerning Ex 18:10,11; Le 26:19; De 8:11-14,17-20; Jud 9:14,15; 1Sa 2:3-5; 1Ki 20:11; 2Ki 14:9,10; 2Ch 25:18,19; Job 11:12; 12:2,3; 13:2,5; 15:1-13; 18:3; 21:31,32; 32:9-13; 37:24; Ps 9:20; 10:2-6,11; 12:4; 18:27; 31:23; 49:11; 52:7; 73:6,8,9; 75:4-6; 101:5; 119:21,69,70,78; 138:6; Pr 3:34; 6:16,17; 8:13; 10:17; 11:2,12; 12:9,1",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "p-p2183.2",
+      "english": "PURITY",
+      "category": "品格与德行",
+      "referenceCount": 33,
+      "sourceExcerpt": "–OF HEART Ps 12:6; 19:8; 24:3-5; 51:7; 65:3; 119:140; Pr 15:26; 20:9; 21:8; 30:12; Isa 1:18,25; 6:7; Da 12:10; Mic 6:11; Mal 3:2,3; Mt 5:8; Joh 15:2; Php 4:8; 1Ti 1:5; 3:9; 5:22; 2Ti 1:3; 2:21,22; Tit 1:15; Heb 9:13,14; 10:2; Jas 4:8; 1Pe 1:22; 1Jo 3:3 .For the symbolisms of purity .See ABLUTIONS",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "r-p306.2",
+      "english": "REDEMPTION",
+      "category": "核心信仰",
+      "referenceCount": 31,
+      "sourceExcerpt": "–Of persons or property Le 25:25-34; 27:2-13,14-33; Ru 4:3-10 –Redemption money paid to priests Nu 3:46-51 –Of the firstborn",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "r-p348.3",
+      "english": "REGENERATION",
+      "category": "核心信仰",
+      "referenceCount": 183,
+      "sourceExcerpt": "–General scriptures concerning De 29:4; 30:6; 1Ki 8:58; Ps 36:9; 51:2,7,10; 65:3; 68:18; 87:4,6; 110:3; Pr 4:23; 12:28; 14:27; 16:1; Isa 1:16,17,25; 4:4; 12:3; 26:12; 29:23; 32:3,4,15,17; 35:5,6; 42:16; 43:7; 44:3-5; 49:9; 55:1-3; Jer 13:23; 17:13,14; 24:7; 31:3,33,34; 32:38-40; 33:6; Eze 11:19,20; 16:9; 18:31; 36:26,27,29; 37:1-14; 44:7,9; Zec 12:",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "r-p483.2",
+      "english": "REPENTANCE",
+      "category": "核心信仰",
+      "referenceCount": 282,
+      "sourceExcerpt": "–(A complete reversal of one’ s attitude and values, i. e. a turning toward God) –Attributed to God Ge 6:6,7; Ex 32:14; De 32:36; Jud 2:18; 1Sa 15:11,29,35; 2Sa 24:16; 1Ch 21:15; Ps 106:45; 110:4; 135:14; Jer 15:6; 18:8,10; 26:3; 42:10; Joe 2:13; Am 7:3,6; Jon 3:9,10 –The burden of the preaching",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "r-p658.2",
+      "english": "REST",
+      "category": "生命与盼望",
+      "referenceCount": 25,
+      "sourceExcerpt": "–Divine institutions for .See SABBATH –Days of Ex 23:12; 34:21",
+      "alreadyInReader": true,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "r-p672.3",
+      "english": "RESURRECTION",
+      "category": "核心信仰",
+      "referenceCount": 75,
+      "sourceExcerpt": "–General scriptures concerning Job 14:12-15; 19:25-27; Ps 16:9,10; 17:15; 49:15; Isa 25:8; 26:19; Eze 37:1-14; Da 12:2,3,13; Ho 13:14; Mt 22:23-32; 24:31; 25:1-13; 27:52,53; Mr 12:18-27; Lu 14:14; 20:27-38; Joh 5:21,25,28,29; 6:39,40,44,54; 11:23-25; 14:19; Ac 2:26-31; 4:1,2; 17:18,32; 23:6,8; 24:14,15; 26:6-8; Ro 4:16-21; 8:10,11,19,21-23; 1Co 6:1",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "r-p732.2",
+      "english": "REVENGE",
+      "category": "家庭与人际",
+      "referenceCount": 29,
+      "sourceExcerpt": "–Forbidden Le 19:18; Pr 24:29; Ro 12:17,19; 1Th 5:15; 1Pe 3:9 –Jesus an example of forbearing 1Pe 2:23 –Rebuked by Jesus Lu 9:54,55",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "r-p754.2",
+      "english": "REVERENCE",
+      "category": "灵性生活",
+      "referenceCount": 31,
+      "sourceExcerpt": "–For God Ge 17:3; Ex 3:5; 19:16-24; 34:29-35; Isa 45:9 –See FEAR OF GOD –For God’ s house Le 19:30; 26:2",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "r-p903.2",
+      "english": "RIGHTEOUSNESS",
+      "category": "核心信仰",
+      "referenceCount": 147,
+      "sourceExcerpt": "–By faith Ge 15:6; Ro 4:3,5,9,11,13,20,22,24 –Garment of Job 29:14; Mt 22:11-14 –Counted (regarded) for the sake of obedience De 6:25; Job 33:26",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "s-p125.2",
+      "english": "SALVATION",
+      "category": "核心信仰",
+      "referenceCount": 299,
+      "sourceExcerpt": "–ILLUSTRATED BY .A horn Ps 18:2; Lu 1:69 .A tower 2Sa 22:51",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "s-p222.6",
+      "english": "SANCTIFICATION",
+      "category": "核心信仰",
+      "referenceCount": 60,
+      "sourceExcerpt": "–Firstborn of Israelites sanctified Ex 13:2 –All Israel sanctified Ex 19:10,14 –Material things sanctified by anointing Ex 40:9-11",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "s-p678.2",
+      "english": "SELF-DENIAL",
+      "category": "灵性生活",
+      "referenceCount": 105,
+      "sourceExcerpt": "–General scriptures concerning Ge 22:1-12; 2Sa 24:24; Ps 132:3-5; Pr 16:32; 23:2; Da 10:3; Mt 5:29,30; 8:19-22; 10:37-39; 13:44-46; 16:24,25; 18:8,9; 19:12,21; Mr 2:14; 8:34,35; 9:43; 10:29; 12:43,44; Lu 5:11,27; 9:23,24,57-60; 14:26-33; 18:27-30; 21:2-4; Joh 12:25; Ac 20:22-24; 21:13; Ro 6:6; 8:12,13,35,36; 13:14; 14:1-22; 15:1-5; 1Co 6:12; 8:10-1",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "s-p724.2",
+      "english": "SELFISHNESS",
+      "category": "品格与德行",
+      "referenceCount": 30,
+      "sourceExcerpt": "–General scriptures concerning Ge 4:9; Nu 32:6; Ps 38:11; Pr 11:26; 18:17; 24:11,12; 28:27; Eze 34:18; Mic 3:11; Hag 1:4,9,10; Zec 7:6; Mal 1:10; Mt 19:21,22; Lu 6:32-34; Ro 14:15; 15:1-3; 1Co 10:24; 2Co 5:15; Ga 6:2; Php 2:4,20,21; 2Ti 3:2-4; Jas 2:15,16; 1Jo 3:17 –See LIBERALITY –See POOR",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "s-p1839.2",
+      "english": "SIN",
+      "category": "核心信仰",
+      "referenceCount": 623,
+      "sourceExcerpt": "–MISCELLANY OF MINOR SUB-TOPICS .Paul’ s discussion of the responsibility for Ro 2; 3; 4; 5; 6; 7; 8; 9 .Degrees in Lu 7:41-47; 12:47,48",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "s-p1949.2",
+      "english": "SINCERITY",
+      "category": "品格与德行",
+      "referenceCount": 32,
+      "sourceExcerpt": "–Does not exempt from guilt Ge 20 –See IGNORANCE, SINS OF –Forgiveness of enemies must be sincere Mt 18:35",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "s-p2305.2",
+      "english": "SORROW",
+      "category": "人生处境",
+      "referenceCount": 26,
+      "sourceExcerpt": "–God takes notice .Of Hagar’ s Ge 21:17-20 .Of the Israelites Ex 3:7-10",
+      "alreadyInReader": true,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "s-p2664.2",
+      "english": "STRIFE",
+      "category": "家庭与人际",
+      "referenceCount": 106,
+      "sourceExcerpt": "–General scriptures concerning Ge 13:8; 45:24; De 1:12; Ps 31:20; 55:9; 80:6; Pr 3:20; 6:12-14,16-19; 10:12; 13:10; 15:18; 16:28; 17:1,14,19; 18:6,19; 19:13; 20:3; 21:19; 22:10; 23:29,30; 25:8,24; 26:17,20,21; 27:15; 28:25; 29:22; 30:33; Isa 41:11,12; 58:4; Hab 1:3; Mt 5:25,39-41; 10:34-36; 12:25; 18:15-17; Mr 3:24,25; Lu 11:17; 12:51-53,58,59; Ro ",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "s-p2726.5",
+      "english": "SUFFERING",
+      "category": "人生处境",
+      "referenceCount": 66,
+      "sourceExcerpt": "–FOR CHRIST Ac 9:16; Ro 8:17-23,26; 1Co 4:12,13; 2Co 1:7; 4:11-18; Php 1:29; 2:27-30; 3:10; Col 1:24; 2Th 1:4,5; 2Ti 2:12; Jas 5:10; 1Pe 4:13,14; 5:10 .See AFFLICTION .See PERSECUTION",
+      "alreadyInReader": true,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "t-p306.2",
+      "english": "TEMPERANCE",
+      "category": "品格与德行",
+      "referenceCount": 21,
+      "sourceExcerpt": "–General scriptures concerning Es 1:7,8; Pr 23:1-3; 25:16; Da 1:8,12-16; Ro 13:14; 1Co 9:25,27; Php 4:5; 1Th 5:6-8; 1Ti 3:2,3,8; Tit 1:7,8; 2:2,3,12; 2Pe 1:5,6 –See ABSTINENCE –See DRUNKENNESS",
+      "alreadyInReader": true,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "t-p482.2",
+      "english": "TEMPTATION",
+      "category": "灵性生活",
+      "referenceCount": 182,
+      "sourceExcerpt": "–General scriptures concerning Ge 3:1-13; 20:6; Ex 34:12-16; De 7:25; 8:11-14,17,18; 13:3; 1Ch 21:1; 2Ch 32:30,31; Ps 119:165; Pr 1:10-17; 2:10-12,16; 4:14,15; 5:6-21; 6:27,28; 7:7-23; 9:15-17; 12:26; 13:14; 14:27; 16:29; 19:27; 28:10; Ec 7:26; Isa 33:15,16; Jer 2:24,25; 35:5-7; Ho 7:5; Am 2:12; Mt 4:1-11; 5:19; 12:45; 13:22; 18:6-9; 26:31,41; Mr 4",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "t-p563.2",
+      "english": "THANKFULNESS",
+      "category": "灵性生活",
+      "referenceCount": 275,
+      "sourceExcerpt": "–Jesus set an example of Mt 11:25; 26:27; Joh 11:41 –The heavenly host engage in Re 4:9; 7:11,12; 11:16,17 –Commanded Ps 50:14",
+      "alreadyInReader": true,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "t-p1135.2",
+      "english": "TROUBLE",
+      "category": "人生处境",
+      "referenceCount": 33,
+      "sourceExcerpt": "–BORROWING Mt 6:25-34; Mr 5:35,36; Joh 14:1; 16:6,7; Php 4:6; 1Pe 5:7 .See AFFLICTION .See SUFFERING",
+      "alreadyInReader": true,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "t-p1189.2",
+      "english": "TRUTH",
+      "category": "品格与德行",
+      "referenceCount": 129,
+      "sourceExcerpt": "–Saints should worship God in Joh 4:24; with Ps 145:18 –Serve God in Jos 24:14; 1Sa 12:24 –Walk in the presence of God in 1Ki 2:4; 2Ki 20:3",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "u-p7.2",
+      "english": "UNBELIEF",
+      "category": "核心信仰",
+      "referenceCount": 172,
+      "sourceExcerpt": "–General scriptures concerning Ex 4:1; Nu 11:21-23; 20:12,13; Ps 78:19,21,22,32; 95:8-11; 106:7,24; Isa 6:9,10; 7:9; 53:1-3; 58:3; Jer 5:12-14; Mal 1:2,7; Mt 10:14,15; 11:16-19; 13:13-15,58; 17:17,19,20; 21:32; Mr 4:24,25; 6:2-6; 9:24; 16:14,16; Lu 7:31-35; 8:12,18; 10:16; 12:46; 13:34; 14:16-24; 16:31; 18:8; 19:41,42; 22:67; 24:11,21,25,26,36-45; ",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "u-p97.2",
+      "english": "UNSELFISHNESS",
+      "category": "品格与德行",
+      "referenceCount": 52,
+      "sourceExcerpt": "–General scriptures concerning Ro 12:10; 15:1-3; 1Co 9:19-23; 10:24,33; 13:4,5; 2Co 5:14,15; 8:9; Php 2:3,4; Jas 2:8 –INSTANCES OF .Abraham Ge 13:9; 14:23,24",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "w-p9.2",
+      "english": "WAITING",
+      "category": "灵性生活",
+      "referenceCount": 69,
+      "sourceExcerpt": "–Upon God .As the God of providence Jer 14:22 .As the God of salvation Ps 25:5",
+      "alreadyInReader": true,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "w-p212.2",
+      "english": "WATCHFULNESS",
+      "category": "灵性生活",
+      "referenceCount": 81,
+      "sourceExcerpt": "–General scriptures concerning Ex 23:13; 34:12; De 4:9,23; 6:17; 11:16; 12:13; 27:9; Jos 22:5; 23:11; 1Ki 2:3,4; 8:25; 2Ch 19:7; Ne 4:9; Job 36:18-21; Ps 39:1; 102:7; 119:9; 141:3; Pr 4:23,25,26; 8:34; 16:17; 28:26; Na 2:1; Hab 2:1; Mal 2:15; Mt 6:1; 16:6; 18:10; 24:4; 25:13; 24:42-51; 26:40,41; Mr 4:24; 13:9-23,32-37; Lu 8:18; 11:35; 12:15,35-40; ",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "w-p445.2",
+      "english": "WIDOW",
+      "category": "人生处境",
+      "referenceCount": 56,
+      "sourceExcerpt": "–Vows of, binding Nu 30:9 –When they are daughters of priests, they are to be supported by their fathers Le 22:13 –Priests forbidden to marry Le 21:14",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "w-p462.2",
+      "english": "WIFE",
+      "category": "家庭与人际",
+      "referenceCount": 75,
+      "sourceExcerpt": "–Called .DESIRE OF THE EYES Eze 24:16 –HELP Ge 2:18,20",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "w-p608.2",
+      "english": "WISDOM",
+      "category": "品格与德行",
+      "referenceCount": 351,
+      "sourceExcerpt": "–Of Joseph Ge 41:16,25-39; Ac 7:10 –Of Moses Ac 7:22 –Of Bezaleel Ex 31:3-5; 35:31-35; 36:1",
+      "alreadyInReader": true,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "w-p851.2",
+      "english": "WORD OF GOD",
+      "category": "核心信仰",
+      "referenceCount": 456,
+      "sourceExcerpt": "–Called .BOOK Ps 40:7; Re 22:19 .BOOK OF THE LORD Isa 34:16",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    },
+    {
+      "id": "w-p966.2",
+      "english": "WORSHIP",
+      "category": "灵性生活",
+      "referenceCount": 232,
+      "sourceExcerpt": "–To be rendered only to God Ex 20:3; De 5:7; 6:13; Mt 4:10; Lu 4:8; Ac 10:26; 14:15; Col 2:18; Re 19:10; 22:8 –Of Jesus .See JESUS, WORSHIP OF",
+      "alreadyInReader": false,
+      "status": "pending_content_review"
+    }
+  ],
+  "runtimeOutsideP1": [],
+  "unmappedRuntime": [
+    {
+      "id": "f-p10.2",
+      "english": "FAITH",
+      "count": 2
+    },
+    {
+      "id": "p-p1283.24",
+      "english": "PRAYER",
+      "count": 1
+    }
+  ],
+  "note": "Inventory only; source excerpts are not full semantic review. No runtime changes."
+}

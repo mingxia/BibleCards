@@ -1,0 +1,17 @@
+{
+  "restored_path": "research/nave/nave-round10.json",
+  "restored_sha256": "4be74eb6c0a79a0d2cc938b139b3249716725e3de93b5fab7a0fbd3c46e8d2de",
+  "compressed_sha256": "6693661c8b4a716bfa54f3b1ce02b77843d24c44a8182e20e3092fc479223819",
+  "compression": "gzip+base64",
+  "parts": [
+    "nave-round10.b64.part00",
+    "nave-round10.b64.part01",
+    "nave-round10.b64.part02",
+    "nave-round10.b64.part03",
+    "nave-round10.b64.part04",
+    "nave-round10.b64.part05",
+    "nave-round10.b64.part06"
+  ],
+  "original_size_bytes": 19489970,
+  "compressed_size_bytes": 3044057
+}

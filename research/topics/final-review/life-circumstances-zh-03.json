@@ -1,0 +1,1883 @@
+{
+  "schemaVersion": 1,
+  "status": "reviewed_batch_not_runtime",
+  "sourceCommit": "6aac348d1b4b556c0cc776d7138513e248c47a64",
+  "bibleBlobSha": "1bcc9a9a6b76061ad5052bc5849900b8af442a4d",
+  "indexBase": 0,
+  "reviewScope": "中文经文上下文终审，第三批（候选范围及相邻经节，另核对必要扩展范围）",
+  "counts": {
+    "originalGroups": 42,
+    "overlapPairs": 26,
+    "approvedPassages": 18
+  },
+  "entries": [
+    {
+      "id": "AMO.8.4-7",
+      "topic": "injustice",
+      "reference": {
+        "book": "AMO",
+        "start": [
+          8,
+          4
+        ],
+        "end": [
+          8,
+          7
+        ]
+      },
+      "decision": "approved",
+      "reason": "揭露商业欺诈、压迫穷人，并补入神对其行为的宣告。",
+      "originalGroupIndices": [
+        335,
+        336,
+        337
+      ],
+      "originalGroups": [
+        {
+          "index": 335,
+          "reference": {
+            "book": "AMO",
+            "start": [
+              8,
+              4
+            ],
+            "end": [
+              8,
+              4
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1099:32",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 336,
+          "reference": {
+            "book": "AMO",
+            "start": [
+              8,
+              4
+            ],
+            "end": [
+              8,
+              6
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p392.2:o-p403:31",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 337,
+          "reference": {
+            "book": "AMO",
+            "start": [
+              8,
+              6
+            ],
+            "end": [
+              8,
+              6
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1099:33",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 12019,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 12020,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 12021,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JOB.29.11-16",
+      "topic": "mercy",
+      "reference": {
+        "book": "JOB",
+        "start": [
+          29,
+          11
+        ],
+        "end": [
+          29,
+          16
+        ]
+      },
+      "decision": "approved",
+      "reason": "约伯回顾自己扶助弱者的行为，保留第一人称历史语境。",
+      "originalGroupIndices": [
+        469,
+        470,
+        471,
+        472
+      ],
+      "originalGroups": [
+        {
+          "index": 469,
+          "reference": {
+            "book": "JOB",
+            "start": [
+              29,
+              11
+            ],
+            "end": [
+              29,
+              13
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1068:6",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 470,
+          "reference": {
+            "book": "JOB",
+            "start": [
+              29,
+              11
+            ],
+            "end": [
+              29,
+              16
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1088:0",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 471,
+          "reference": {
+            "book": "JOB",
+            "start": [
+              29,
+              15
+            ],
+            "end": [
+              29,
+              15
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1068:7",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 472,
+          "reference": {
+            "book": "JOB",
+            "start": [
+              29,
+              16
+            ],
+            "end": [
+              29,
+              16
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1068:8",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7377,
+            "rowIndices": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 7378,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "LUK.10.29-37",
+      "topic": "neighbor-love",
+      "reference": {
+        "book": "LUK",
+        "start": [
+          10,
+          29
+        ],
+        "end": [
+          10,
+          37
+        ]
+      },
+      "decision": "approved",
+      "reason": "补齐邻舍问题、比喻及耶稣结论。",
+      "originalGroupIndices": [
+        494,
+        495
+      ],
+      "originalGroups": [
+        {
+          "index": 494,
+          "reference": {
+            "book": "LUK",
+            "start": [
+              10,
+              33
+            ],
+            "end": [
+              10,
+              35
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1091:0",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 495,
+          "reference": {
+            "book": "LUK",
+            "start": [
+              10,
+              34
+            ],
+            "end": [
+              10,
+              34
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:d-p836.2:d-p859:0",
+              "reviewFile": "nave-a2-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 13461,
+            "rowIndices": [
+              2
+            ]
+          },
+          {
+            "cardId": 13462,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 13463,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 13464,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MAT.25.31-40",
+      "topic": "neighbor-love",
+      "reference": {
+        "book": "MAT",
+        "start": [
+          25,
+          31
+        ],
+        "end": [
+          25,
+          40
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留审判场景及服事最小弟兄的解释；不是孤立的善行清单。",
+      "originalGroupIndices": [
+        497,
+        498,
+        499
+      ],
+      "originalGroups": [
+        {
+          "index": 497,
+          "reference": {
+            "book": "MAT",
+            "start": [
+              25,
+              34
+            ],
+            "end": [
+              25,
+              36
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:110",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 498,
+          "reference": {
+            "book": "MAT",
+            "start": [
+              25,
+              35
+            ],
+            "end": [
+              25,
+              35
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1069:37",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 499,
+          "reference": {
+            "book": "MAT",
+            "start": [
+              25,
+              36
+            ],
+            "end": [
+              25,
+              36
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1069:38",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 12844,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 12845,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 12846,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 12847,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "DEU.24.17-22",
+      "topic": "orphans-widows",
+      "reference": {
+        "book": "DEU",
+        "start": [
+          24,
+          17
+        ],
+        "end": [
+          24,
+          22
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留公平、收割留余及出埃及记忆，明确古以色列律法背景。",
+      "originalGroupIndices": [
+        528,
+        529,
+        530
+      ],
+      "originalGroups": [
+        {
+          "index": 528,
+          "reference": {
+            "book": "DEU",
+            "start": [
+              24,
+              17
+            ],
+            "end": [
+              24,
+              17
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:w-p445.2:w-p452:5",
+              "reviewFile": "nave-a4-part2",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 529,
+          "reference": {
+            "book": "DEU",
+            "start": [
+              24,
+              17
+            ],
+            "end": [
+              24,
+              22
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p426.3:o-p427:6",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 530,
+          "reference": {
+            "book": "DEU",
+            "start": [
+              24,
+              19
+            ],
+            "end": [
+              24,
+              21
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:w-p445.2:w-p452:6",
+              "reviewFile": "nave-a4-part2",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 2864,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 2865,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 2866,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JOB.31.16-23",
+      "topic": "orphans-widows",
+      "reference": {
+        "book": "JOB",
+        "start": [
+          31,
+          16
+        ],
+        "end": [
+          31,
+          23
+        ]
+      },
+      "decision": "approved",
+      "reason": "补全条件句及誓言结尾，保留约伯自辩语境。",
+      "originalGroupIndices": [
+        540,
+        541
+      ],
+      "originalGroups": [
+        {
+          "index": 540,
+          "reference": {
+            "book": "JOB",
+            "start": [
+              31,
+              16
+            ],
+            "end": [
+              31,
+              16
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:w-p445.2:w-p452:14",
+              "reviewFile": "nave-a4-part2",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 541,
+          "reference": {
+            "book": "JOB",
+            "start": [
+              31,
+              16
+            ],
+            "end": [
+              31,
+              18
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p426.3:o-p427:16",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7397,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 7398,
+            "rowIndices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 7399,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "1CO.4.9-13",
+      "topic": "persecution",
+      "reference": {
+        "book": "1CO",
+        "start": [
+          4,
+          9
+        ],
+        "end": [
+          4,
+          13
+        ]
+      },
+      "decision": "approved",
+      "reason": "完整呈现使徒受苦与回应，不作为要求受害者继续忍受伤害的指令。",
+      "originalGroupIndices": [
+        554,
+        555,
+        556
+      ],
+      "originalGroups": [
+        {
+          "index": 554,
+          "reference": {
+            "book": "1CO",
+            "start": [
+              4,
+              9
+            ],
+            "end": [
+              4,
+              13
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:78",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 555,
+          "reference": {
+            "book": "1CO",
+            "start": [
+              4,
+              12
+            ],
+            "end": [
+              4,
+              12
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:s-p2726.5:s-p2727:3",
+              "reviewFile": "nave-a2-part1",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 556,
+          "reference": {
+            "book": "1CO",
+            "start": [
+              4,
+              13
+            ],
+            "end": [
+              4,
+              13
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:s-p2726.5:s-p2727:4",
+              "reviewFile": "nave-a2-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14896,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 14897,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 14898,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "1PE.4.12-16",
+      "topic": "persecution",
+      "reference": {
+        "book": "1PE",
+        "start": [
+          4,
+          12
+        ],
+        "end": [
+          4,
+          16
+        ]
+      },
+      "decision": "approved",
+      "reason": "补足为基督受苦与因作恶受苦的区别。",
+      "originalGroupIndices": [
+        566,
+        567,
+        568,
+        569
+      ],
+      "originalGroups": [
+        {
+          "index": 566,
+          "reference": {
+            "book": "1PE",
+            "start": [
+              4,
+              12
+            ],
+            "end": [
+              4,
+              12
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p567:32",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 567,
+          "reference": {
+            "book": "1PE",
+            "start": [
+              4,
+              12
+            ],
+            "end": [
+              4,
+              14
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-190:8",
+              "reviewFile": "clarke-03",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p534:168",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:p-p516.2:p-p518:120",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 568,
+          "reference": {
+            "book": "1PE",
+            "start": [
+              4,
+              13
+            ],
+            "end": [
+              4,
+              13
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:s-p2726.5:s-p2727:15",
+              "reviewFile": "nave-a2-part1",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p487:5",
+              "reviewFile": "nave-a2-part2",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p567:33",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 569,
+          "reference": {
+            "book": "1PE",
+            "start": [
+              4,
+              14
+            ],
+            "end": [
+              4,
+              14
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-031:3",
+              "reviewFile": "clarke-02",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:s-p2726.5:s-p2727:16",
+              "reviewFile": "nave-a2-part1",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p487:6",
+              "reviewFile": "nave-a2-part2",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p523:45",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15885,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15886,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2TI.2.8-13",
+      "topic": "persecution",
+      "reference": {
+        "book": "2TI",
+        "start": [
+          2,
+          8
+        ],
+        "end": [
+          2,
+          13
+        ]
+      },
+      "decision": "approved",
+      "reason": "补足福音前提及可信之言的结尾。",
+      "originalGroupIndices": [
+        589,
+        590
+      ],
+      "originalGroups": [
+        {
+          "index": 589,
+          "reference": {
+            "book": "2TI",
+            "start": [
+              2,
+              9
+            ],
+            "end": [
+              2,
+              12
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:100",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 590,
+          "reference": {
+            "book": "2TI",
+            "start": [
+              2,
+              12
+            ],
+            "end": [
+              2,
+              12
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-190:1",
+              "reviewFile": "clarke-03",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:s-p2726.5:s-p2727:13",
+              "reviewFile": "nave-a2-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15568,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15569,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 15570,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ACT.4.13-22",
+      "topic": "persecution",
+      "reference": {
+        "book": "ACT",
+        "start": [
+          4,
+          13
+        ],
+        "end": [
+          4,
+          22
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留公会禁止传道、使徒回应及释放结果；3–12为被捕和答辩背景，不纳入此卡。",
+      "originalGroupIndices": [
+        593,
+        594
+      ],
+      "originalGroups": [
+        {
+          "index": 593,
+          "reference": {
+            "book": "ACT",
+            "start": [
+              4,
+              3
+            ],
+            "end": [
+              4,
+              18
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p547:0",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 594,
+          "reference": {
+            "book": "ACT",
+            "start": [
+              4,
+              16
+            ],
+            "end": [
+              4,
+              20
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:70",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14203,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 14204,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 14205,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 14206,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 14207,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ACT.5.17-20",
+      "topic": "persecution",
+      "reference": {
+        "book": "ACT",
+        "start": [
+          5,
+          17
+        ],
+        "end": [
+          5,
+          20
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留被捕原因、获释与受命传道的独立情节。",
+      "originalGroupIndices": [
+        596
+      ],
+      "originalGroups": [
+        {
+          "index": 596,
+          "reference": {
+            "book": "ACT",
+            "start": [
+              5,
+              18
+            ],
+            "end": [
+              5,
+              42
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p547:1",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14225,
+            "rowIndices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ACT.5.27-33",
+      "topic": "persecution",
+      "reference": {
+        "book": "ACT",
+        "start": [
+          5,
+          27
+        ],
+        "end": [
+          5,
+          33
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留质问、答辩及公会反应；不孤立第29节。",
+      "originalGroupIndices": [
+        596,
+        597
+      ],
+      "originalGroups": [
+        {
+          "index": 596,
+          "reference": {
+            "book": "ACT",
+            "start": [
+              5,
+              18
+            ],
+            "end": [
+              5,
+              42
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p547:1",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 597,
+          "reference": {
+            "book": "ACT",
+            "start": [
+              5,
+              29
+            ],
+            "end": [
+              5,
+              29
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:71",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14229,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 14230,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 14231,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 14232,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ACT.5.40-42",
+      "topic": "persecution",
+      "reference": {
+        "book": "ACT",
+        "start": [
+          5,
+          40
+        ],
+        "end": [
+          5,
+          42
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留受辱后继续传道的结尾；21–26及34–39为过渡和公会商议，不纳入精选。",
+      "originalGroupIndices": [
+        596,
+        598
+      ],
+      "originalGroups": [
+        {
+          "index": 596,
+          "reference": {
+            "book": "ACT",
+            "start": [
+              5,
+              18
+            ],
+            "end": [
+              5,
+              42
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p547:1",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 598,
+          "reference": {
+            "book": "ACT",
+            "start": [
+              5,
+              40
+            ],
+            "end": [
+              5,
+              42
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:72",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14235,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 14236,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEB.10.32-36",
+      "topic": "persecution",
+      "reference": {
+        "book": "HEB",
+        "start": [
+          10,
+          32
+        ],
+        "end": [
+          10,
+          36
+        ]
+      },
+      "decision": "approved",
+      "reason": "合并回顾苦难及劝勉忍耐，补足36节。",
+      "originalGroupIndices": [
+        613,
+        614
+      ],
+      "originalGroups": [
+        {
+          "index": 613,
+          "reference": {
+            "book": "HEB",
+            "start": [
+              10,
+              32
+            ],
+            "end": [
+              10,
+              34
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:106",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 614,
+          "reference": {
+            "book": "HEB",
+            "start": [
+              10,
+              34
+            ],
+            "end": [
+              10,
+              35
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-190:7",
+              "reviewFile": "clarke-03",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15729,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15730,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15731,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEB.11.24-27",
+      "topic": "persecution",
+      "reference": {
+        "book": "HEB",
+        "start": [
+          11,
+          24
+        ],
+        "end": [
+          11,
+          27
+        ]
+      },
+      "decision": "approved",
+      "reason": "补足摩西身份选择的起点，保留信心叙事。",
+      "originalGroupIndices": [
+        615,
+        616
+      ],
+      "originalGroups": [
+        {
+          "index": 615,
+          "reference": {
+            "book": "HEB",
+            "start": [
+              11,
+              25
+            ],
+            "end": [
+              11,
+              27
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:107",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 616,
+          "reference": {
+            "book": "HEB",
+            "start": [
+              11,
+              26
+            ],
+            "end": [
+              11,
+              26
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-031:2",
+              "reviewFile": "clarke-02",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15747,
+            "rowIndices": [
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 15748,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MAT.5.10-12",
+      "topic": "persecution",
+      "reference": {
+        "book": "MAT",
+        "start": [
+          5,
+          10
+        ],
+        "end": [
+          5,
+          12
+        ]
+      },
+      "decision": "approved",
+      "reason": "完整保留为义及为基督受逼迫的教导。",
+      "originalGroupIndices": [
+        667,
+        668
+      ],
+      "originalGroups": [
+        {
+          "index": 667,
+          "reference": {
+            "book": "MAT",
+            "start": [
+              5,
+              10
+            ],
+            "end": [
+              5,
+              12
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-190:3",
+              "reviewFile": "clarke-03",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p534:106",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:p-p516.2:p-p518:46",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 668,
+          "reference": {
+            "book": "MAT",
+            "start": [
+              5,
+              11
+            ],
+            "end": [
+              5,
+              12
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-031:1",
+              "reviewFile": "clarke-02",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 12483,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 12484,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "REV.2.8-11",
+      "topic": "persecution",
+      "reference": {
+        "book": "REV",
+        "start": [
+          2,
+          8
+        ],
+        "end": [
+          2,
+          11
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留士每拿教会完整书信；第9节针对原历史争议，不可泛化为对犹太人的评价。",
+      "originalGroupIndices": [
+        704,
+        705,
+        706
+      ],
+      "originalGroups": [
+        {
+          "index": 704,
+          "reference": {
+            "book": "REV",
+            "start": [
+              2,
+              8
+            ],
+            "end": [
+              2,
+              10
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p553:0",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 705,
+          "reference": {
+            "book": "REV",
+            "start": [
+              2,
+              9
+            ],
+            "end": [
+              2,
+              9
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:170",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 706,
+          "reference": {
+            "book": "REV",
+            "start": [
+              2,
+              10
+            ],
+            "end": [
+              2,
+              10
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:171",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p537:60",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:p-p516.2:p-p518:126",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 16027,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 16028,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 16029,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ROM.8.15-25",
+      "topic": "persecution",
+      "reference": {
+        "book": "ROM",
+        "start": [
+          8,
+          15
+        ],
+        "end": [
+          8,
+          25
+        ]
+      },
+      "decision": "approved",
+      "reason": "补足儿女身份及盼望结论，保留受造界与身体得赎的广义苦难语境。",
+      "originalGroupIndices": [
+        712,
+        713
+      ],
+      "originalGroups": [
+        {
+          "index": 712,
+          "reference": {
+            "book": "ROM",
+            "start": [
+              8,
+              17
+            ],
+            "end": [
+              8,
+              17
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p523:36",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:p-p516.2:p-p518:76",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 713,
+          "reference": {
+            "book": "ROM",
+            "start": [
+              8,
+              17
+            ],
+            "end": [
+              8,
+              23
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:s-p2726.5:s-p2727:1",
+              "reviewFile": "nave-a2-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14740,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 14741,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 14742,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 14743,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 14744,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 14745,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

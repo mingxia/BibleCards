@@ -1,0 +1,956 @@
+{
+  "counts": {
+    "paragraphs": 49,
+    "selected": 32,
+    "held": 17
+  },
+  "rows": [
+    {
+      "source": "clarke",
+      "node": "CL-022",
+      "paragraphIndex": 0,
+      "topic": "adversity",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 9:9",
+          "book": "PSA",
+          "chapter": 9,
+          "verses": [
+            9
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Direct thematic relevance in quoted source; verify surrounding passage and Chinese text before publication."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-022",
+      "paragraphIndex": 1,
+      "topic": "adversity",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 22:24",
+          "book": "PSA",
+          "chapter": 22,
+          "verses": [
+            24
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Direct thematic relevance in quoted source; verify surrounding passage and Chinese text before publication."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-022",
+      "paragraphIndex": 3,
+      "topic": "adversity",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 37:24, 39",
+          "book": "PSA",
+          "chapter": 37,
+          "verses": [
+            24,
+            39
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Direct thematic relevance in quoted source; verify surrounding passage and Chinese text before publication."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-022",
+      "paragraphIndex": 4,
+      "topic": "adversity",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 18:2",
+          "book": "PSA",
+          "chapter": 18,
+          "verses": [
+            2
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Direct thematic relevance in quoted source; verify surrounding passage and Chinese text before publication."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-022",
+      "paragraphIndex": 5,
+      "topic": "adversity",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 46:1-3",
+          "book": "PSA",
+          "chapter": 46,
+          "verses": [
+            1,
+            2,
+            3
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Direct thematic relevance in quoted source; verify surrounding passage and Chinese text before publication."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-022",
+      "paragraphIndex": 7,
+      "topic": "adversity",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 31:7",
+          "book": "PSA",
+          "chapter": 31,
+          "verses": [
+            7
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Direct thematic relevance in quoted source; verify surrounding passage and Chinese text before publication."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-022",
+      "paragraphIndex": 10,
+      "topic": "adversity",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 71:3",
+          "book": "PSA",
+          "chapter": 71,
+          "verses": [
+            3
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Direct thematic relevance in quoted source; verify surrounding passage and Chinese text before publication."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-022",
+      "paragraphIndex": 13,
+      "topic": "adversity",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 138:7",
+          "book": "PSA",
+          "chapter": 138,
+          "verses": [
+            7
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Direct thematic relevance in quoted source; verify surrounding passage and Chinese text before publication."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-022",
+      "paragraphIndex": 15,
+      "topic": "adversity",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 145:14",
+          "book": "PSA",
+          "chapter": 145,
+          "verses": [
+            14
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Direct thematic relevance in quoted source; verify surrounding passage and Chinese text before publication."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-022",
+      "paragraphIndex": 19,
+      "topic": "adversity",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Isaiah 50:10",
+          "book": "ISA",
+          "chapter": 50,
+          "verses": [
+            10
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Direct thematic relevance in quoted source; verify surrounding passage and Chinese text before publication."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-022",
+      "paragraphIndex": 20,
+      "topic": "adversity",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Lamentations 3:31-33",
+          "book": "LAM",
+          "chapter": 3,
+          "verses": [
+            31,
+            32,
+            33
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Direct thematic relevance in quoted source; verify surrounding passage and Chinese text before publication."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-022",
+      "paragraphIndex": 21,
+      "topic": "adversity",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Jeremiah 16:19",
+          "book": "JER",
+          "chapter": 16,
+          "verses": [
+            19
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Direct thematic relevance in quoted source; verify surrounding passage and Chinese text before publication."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-022",
+      "paragraphIndex": 24,
+      "topic": "adversity",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Nahum 1:7",
+          "book": "NAM",
+          "chapter": 1,
+          "verses": [
+            7
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Direct thematic relevance in quoted source; verify surrounding passage and Chinese text before publication."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-022",
+      "paragraphIndex": 26,
+      "topic": "adversity",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "John 16:33",
+          "book": "JHN",
+          "chapter": 16,
+          "verses": [
+            33
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Direct thematic relevance in quoted source; verify surrounding passage and Chinese text before publication."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-022",
+      "paragraphIndex": 27,
+      "topic": "adversity",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "2Corinthians 1:5",
+          "book": "2CO",
+          "chapter": 1,
+          "verses": [
+            5
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Direct thematic relevance in quoted source; verify surrounding passage and Chinese text before publication."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-022",
+      "paragraphIndex": 28,
+      "topic": "adversity",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "2Corinthians 4:8, 9",
+          "book": "2CO",
+          "chapter": 4,
+          "verses": [
+            8,
+            9
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Direct thematic relevance in quoted source; verify surrounding passage and Chinese text before publication."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-022",
+      "paragraphIndex": 6,
+      "topic": "anxiety",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 55:22",
+          "book": "PSA",
+          "chapter": 55,
+          "verses": [
+            22
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Direct thematic relevance in quoted source; verify surrounding passage and Chinese text before publication."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-022",
+      "paragraphIndex": 25,
+      "topic": "anxiety",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Matthew 11:28",
+          "book": "MAT",
+          "chapter": 11,
+          "verses": [
+            28
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Direct thematic relevance in quoted source; verify surrounding passage and Chinese text before publication."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-022",
+      "paragraphIndex": 11,
+      "topic": "discouragement",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 112:4",
+          "book": "PSA",
+          "chapter": 112,
+          "verses": [
+            4
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Direct thematic relevance in quoted source; verify surrounding passage and Chinese text before publication."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-022",
+      "paragraphIndex": 12,
+      "topic": "discouragement",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 136:23",
+          "book": "PSA",
+          "chapter": 136,
+          "verses": [
+            23
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Direct thematic relevance in quoted source; verify surrounding passage and Chinese text before publication."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-022",
+      "paragraphIndex": 14,
+      "topic": "discouragement",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 73:26",
+          "book": "PSA",
+          "chapter": 73,
+          "verses": [
+            26
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Direct thematic relevance in quoted source; verify surrounding passage and Chinese text before publication."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-022",
+      "paragraphIndex": 2,
+      "topic": "loneliness",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 27:10, 14",
+          "book": "PSA",
+          "chapter": 27,
+          "verses": [
+            10,
+            14
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Direct thematic relevance in quoted source; verify surrounding passage and Chinese text before publication."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-022",
+      "paragraphIndex": 16,
+      "topic": "poverty",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Isaiah 25:4",
+          "book": "ISA",
+          "chapter": 25,
+          "verses": [
+            4
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Direct thematic relevance in quoted source; verify surrounding passage and Chinese text before publication."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-022",
+      "paragraphIndex": 8,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Exodus 3:7",
+          "book": "EXO",
+          "chapter": 3,
+          "verses": [
+            7
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Historical, covenant, judgment, childbirth or indirect context requires further review."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-022",
+      "paragraphIndex": 9,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Psalm 41:1",
+          "book": "PSA",
+          "chapter": 41,
+          "verses": [
+            1
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Historical, covenant, judgment, childbirth or indirect context requires further review."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-022",
+      "paragraphIndex": 17,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Isaiah 27:8",
+          "book": "ISA",
+          "chapter": 27,
+          "verses": [
+            8
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Historical, covenant, judgment, childbirth or indirect context requires further review."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-022",
+      "paragraphIndex": 18,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Job 34:23",
+          "book": "JOB",
+          "chapter": 34,
+          "verses": [
+            23
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Historical, covenant, judgment, childbirth or indirect context requires further review."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-022",
+      "paragraphIndex": 22,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Jeremiah 30:11",
+          "book": "JER",
+          "chapter": 30,
+          "verses": [
+            11
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Historical, covenant, judgment, childbirth or indirect context requires further review."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-022",
+      "paragraphIndex": 23,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Micah 7:8, 9",
+          "book": "MIC",
+          "chapter": 7,
+          "verses": [
+            8,
+            9
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Historical, covenant, judgment, childbirth or indirect context requires further review."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-024",
+      "paragraphIndex": 0,
+      "topic": "illness",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 41:3",
+          "book": "PSA",
+          "chapter": 41,
+          "verses": [
+            3
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Direct thematic relevance in quoted source; verify surrounding passage and Chinese text before publication."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-024",
+      "paragraphIndex": 1,
+      "topic": "illness",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 116:6",
+          "book": "PSA",
+          "chapter": 116,
+          "verses": [
+            6
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Direct thematic relevance in quoted source; verify surrounding passage and Chinese text before publication."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-024",
+      "paragraphIndex": 2,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "1Timothy 2:15",
+          "book": "1TI",
+          "chapter": 2,
+          "verses": [
+            15
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Historical, covenant, judgment, childbirth or indirect context requires further review."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-024",
+      "paragraphIndex": 3,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Deuteronomy 7:13",
+          "book": "DEU",
+          "chapter": 7,
+          "verses": [
+            13
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Historical, covenant, judgment, childbirth or indirect context requires further review."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-024",
+      "paragraphIndex": 4,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Genesis 49:25",
+          "book": "GEN",
+          "chapter": 49,
+          "verses": [
+            25
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Historical, covenant, judgment, childbirth or indirect context requires further review."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-098",
+      "paragraphIndex": 0,
+      "topic": "comfort",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "John 14:16, 18",
+          "book": "JHN",
+          "chapter": 14,
+          "verses": [
+            16,
+            18
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Direct thematic relevance in quoted source; verify surrounding passage and Chinese text before publication."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-098",
+      "paragraphIndex": 1,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Acts 9:31",
+          "book": "ACT",
+          "chapter": 9,
+          "verses": [
+            31
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Historical, covenant, judgment, childbirth or indirect context requires further review."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-104",
+      "paragraphIndex": 1,
+      "topic": "comfort",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "John 14:18",
+          "book": "JHN",
+          "chapter": 14,
+          "verses": [
+            18
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Direct thematic relevance in quoted source; verify surrounding passage and Chinese text before publication."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-104",
+      "paragraphIndex": 2,
+      "topic": "comfort",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Isaiah 49:13",
+          "book": "ISA",
+          "chapter": 49,
+          "verses": [
+            13
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Direct thematic relevance in quoted source; verify surrounding passage and Chinese text before publication."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-104",
+      "paragraphIndex": 7,
+      "topic": "comfort",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Isaiah 51:12",
+          "book": "ISA",
+          "chapter": 51,
+          "verses": [
+            12
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Direct thematic relevance in quoted source; verify surrounding passage and Chinese text before publication."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-104",
+      "paragraphIndex": 9,
+      "topic": "comfort",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "2Corinthians 7:6",
+          "book": "2CO",
+          "chapter": 7,
+          "verses": [
+            6
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Direct thematic relevance in quoted source; verify surrounding passage and Chinese text before publication."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-104",
+      "paragraphIndex": 10,
+      "topic": "comfort",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "2Thessalonians 2:16, 17",
+          "book": "2TH",
+          "chapter": 2,
+          "verses": [
+            16,
+            17
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Direct thematic relevance in quoted source; verify surrounding passage and Chinese text before publication."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-104",
+      "paragraphIndex": 12,
+      "topic": "comfort",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "2Corinthians 1:3, 4",
+          "book": "2CO",
+          "chapter": 1,
+          "verses": [
+            3,
+            4
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Direct thematic relevance in quoted source; verify surrounding passage and Chinese text before publication."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-104",
+      "paragraphIndex": 0,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Isaiah 12:1",
+          "book": "ISA",
+          "chapter": 12,
+          "verses": [
+            1
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Historical, covenant, judgment, childbirth or indirect context requires further review."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-104",
+      "paragraphIndex": 3,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Isaiah 57:18",
+          "book": "ISA",
+          "chapter": 57,
+          "verses": [
+            18
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Historical, covenant, judgment, childbirth or indirect context requires further review."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-104",
+      "paragraphIndex": 4,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Jeremiah 6:16",
+          "book": "JER",
+          "chapter": 6,
+          "verses": [
+            16
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Historical, covenant, judgment, childbirth or indirect context requires further review."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-104",
+      "paragraphIndex": 5,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Isaiah 54:7, 8",
+          "book": "ISA",
+          "chapter": 54,
+          "verses": [
+            7,
+            8
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Historical, covenant, judgment, childbirth or indirect context requires further review."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-104",
+      "paragraphIndex": 6,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Isaiah 61:1-3",
+          "book": "ISA",
+          "chapter": 61,
+          "verses": [
+            1,
+            2,
+            3
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Historical, covenant, judgment, childbirth or indirect context requires further review."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-104",
+      "paragraphIndex": 8,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Proverbs 14:14",
+          "book": "PRO",
+          "chapter": 14,
+          "verses": [
+            14
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Historical, covenant, judgment, childbirth or indirect context requires further review."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-104",
+      "paragraphIndex": 11,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Isaiah 66:11, 13",
+          "book": "ISA",
+          "chapter": 66,
+          "verses": [
+            11,
+            13
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Historical, covenant, judgment, childbirth or indirect context requires further review."
+    }
+  ],
+  "limitations": "Clarke quoted passages reviewed; surrounding biblical context and Chinese mapping not yet verified. Nave not reviewed in this batch."
+}

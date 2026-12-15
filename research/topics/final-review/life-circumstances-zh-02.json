@@ -1,0 +1,1356 @@
+{
+  "schemaVersion": 1,
+  "status": "reviewed_batch_not_runtime",
+  "sourceCommit": "6aac348d1b4b556c0cc776d7138513e248c47a64",
+  "bibleBlobSha": "1bcc9a9a6b76061ad5052bc5849900b8af442a4d",
+  "indexBase": 0,
+  "reviewScope": "中文完整章节上下文终审，第二批",
+  "counts": {
+    "originalGroups": 30,
+    "overlapPairs": 21,
+    "approvedPassages": 15
+  },
+  "entries": [
+    {
+      "id": "PSA.55.4-8",
+      "topic": "anxiety",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          55,
+          4
+        ],
+        "end": [
+          55,
+          8
+        ]
+      },
+      "decision": "approved",
+      "reason": "恐惧与寻求安息的完整诗段；原长段含背叛与咒诅，不作为单一忧虑卡。",
+      "originalGroupIndices": [
+        117,
+        118
+      ],
+      "originalGroups": [
+        {
+          "index": 117,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              55,
+              1
+            ],
+            "end": [
+              55,
+              17
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:81",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 118,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              55,
+              4
+            ],
+            "end": [
+              55,
+              8
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p517:32",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7884,
+            "rowIndices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 7885,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.55.16-18",
+      "topic": "anxiety",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          55,
+          16
+        ],
+        "end": [
+          55,
+          18
+        ]
+      },
+      "decision": "approved",
+      "reason": "以祈求及平安收束，补入18节完成语义；保留诗人遭攻击的历史语境。",
+      "originalGroupIndices": [
+        117
+      ],
+      "originalGroups": [
+        {
+          "index": 117,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              55,
+              1
+            ],
+            "end": [
+              55,
+              17
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:81",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7889,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.56.1-4",
+      "topic": "anxiety",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          56,
+          1
+        ],
+        "end": [
+          56,
+          4
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留受欺压的背景及惧怕转向信靠。",
+      "originalGroupIndices": [
+        120
+      ],
+      "originalGroups": [
+        {
+          "index": 120,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              56,
+              1
+            ],
+            "end": [
+              56,
+              13
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:82",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7894,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 7895,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.56.8-13",
+      "topic": "anxiety",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          56,
+          8
+        ],
+        "end": [
+          56,
+          13
+        ]
+      },
+      "decision": "approved",
+      "reason": "眼泪被记念、信靠及感恩构成完整后段；保留祷告语境。",
+      "originalGroupIndices": [
+        120,
+        121
+      ],
+      "originalGroups": [
+        {
+          "index": 120,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              56,
+              1
+            ],
+            "end": [
+              56,
+              13
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:82",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 121,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              56,
+              8
+            ],
+            "end": [
+              56,
+              10
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:38",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7897,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7898,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7899,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "1TH.4.13-18",
+      "topic": "bereavement",
+      "reference": {
+        "book": "1TH",
+        "start": [
+          4,
+          13
+        ],
+        "end": [
+          4,
+          18
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留复活盼望及彼此劝慰；不将忧伤本身视为错误。",
+      "originalGroupIndices": [
+        143,
+        144,
+        145
+      ],
+      "originalGroups": [
+        {
+          "index": 143,
+          "reference": {
+            "book": "1TH",
+            "start": [
+              4,
+              13
+            ],
+            "end": [
+              4,
+              13
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:146",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 144,
+          "reference": {
+            "book": "1TH",
+            "start": [
+              4,
+              13
+            ],
+            "end": [
+              4,
+              18
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:b-p610.4:b-p623:4",
+              "reviewFile": "nave-a3",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 145,
+          "reference": {
+            "book": "1TH",
+            "start": [
+              4,
+              16
+            ],
+            "end": [
+              4,
+              18
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:147",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15467,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15468,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15469,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2SA.19.1-4",
+      "topic": "bereavement",
+      "reference": {
+        "book": "2SA",
+        "start": [
+          19,
+          1
+        ],
+        "end": [
+          19,
+          4
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留大卫丧子及众民悲哀的历史记叙，5–8节政治劝谏不纳入丧亲卡。",
+      "originalGroupIndices": [
+        151,
+        152
+      ],
+      "originalGroups": [
+        {
+          "index": 151,
+          "reference": {
+            "book": "2SA",
+            "start": [
+              19,
+              1
+            ],
+            "end": [
+              19,
+              8
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:s-p2305.2:s-p2315:1",
+              "reviewFile": "nave-a3",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 152,
+          "reference": {
+            "book": "2SA",
+            "start": [
+              19,
+              4
+            ],
+            "end": [
+              19,
+              4
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:b-p610.4:b-p622:1",
+              "reviewFile": "nave-a3",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 4683,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 4684,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "GEN.50.1-3",
+      "topic": "bereavement",
+      "reference": {
+        "book": "GEN",
+        "start": [
+          50,
+          1
+        ],
+        "end": [
+          50,
+          3
+        ]
+      },
+      "decision": "approved",
+      "reason": "约瑟及埃及人为雅各哀哭的历史记叙，保留真实哀悼。",
+      "originalGroupIndices": [
+        156,
+        157
+      ],
+      "originalGroups": [
+        {
+          "index": 156,
+          "reference": {
+            "book": "GEN",
+            "start": [
+              50,
+              1
+            ],
+            "end": [
+              50,
+              1
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:b-p610.4:b-p617:0",
+              "reviewFile": "nave-a3",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 157,
+          "reference": {
+            "book": "GEN",
+            "start": [
+              50,
+              1
+            ],
+            "end": [
+              50,
+              3
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:m-p1724.2:m-p1737:0",
+              "reviewFile": "nave-a3",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 774,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2CO.1.3-7",
+      "topic": "comfort",
+      "reference": {
+        "book": "2CO",
+        "start": [
+          1,
+          3
+        ],
+        "end": [
+          1,
+          7
+        ]
+      },
+      "decision": "approved",
+      "reason": "扩至7节完成同受苦楚、同得安慰的论述。",
+      "originalGroupIndices": [
+        168,
+        169,
+        170
+      ],
+      "originalGroups": [
+        {
+          "index": 168,
+          "reference": {
+            "book": "2CO",
+            "start": [
+              1,
+              3
+            ],
+            "end": [
+              1,
+              4
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-104:12",
+              "reviewFile": "clarke-01",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 169,
+          "reference": {
+            "book": "2CO",
+            "start": [
+              1,
+              3
+            ],
+            "end": [
+              1,
+              5
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:137",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 170,
+          "reference": {
+            "book": "2CO",
+            "start": [
+              1,
+              4
+            ],
+            "end": [
+              1,
+              6
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p537:45",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15063,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15064,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15065,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2TH.2.16-17",
+      "topic": "comfort",
+      "reference": {
+        "book": "2TH",
+        "start": [
+          2,
+          16
+        ],
+        "end": [
+          2,
+          17
+        ]
+      },
+      "decision": "approved",
+      "reason": "完整祝祷，不截断主语与祈愿。",
+      "originalGroupIndices": [
+        173,
+        174,
+        175
+      ],
+      "originalGroups": [
+        {
+          "index": 173,
+          "reference": {
+            "book": "2TH",
+            "start": [
+              2,
+              16
+            ],
+            "end": [
+              2,
+              16
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:149",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 174,
+          "reference": {
+            "book": "2TH",
+            "start": [
+              2,
+              16
+            ],
+            "end": [
+              2,
+              17
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-104:10",
+              "reviewFile": "clarke-01",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 175,
+          "reference": {
+            "book": "2TH",
+            "start": [
+              2,
+              17
+            ],
+            "end": [
+              2,
+              17
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:150",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15495,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 15496,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "LAM.3.22-26",
+      "topic": "comfort",
+      "reference": {
+        "book": "LAM",
+        "start": [
+          3,
+          22
+        ],
+        "end": [
+          3,
+          26
+        ]
+      },
+      "decision": "approved",
+      "reason": "慈爱、盼望与等候为独立诗段；27–30节不作为普遍安慰指令。",
+      "originalGroupIndices": [
+        191
+      ],
+      "originalGroups": [
+        {
+          "index": 191,
+          "reference": {
+            "book": "LAM",
+            "start": [
+              3,
+              22
+            ],
+            "end": [
+              3,
+              36
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p567:9",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 10756,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 10757,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "LAM.3.31-36",
+      "topic": "comfort",
+      "reference": {
+        "book": "LAM",
+        "start": [
+          3,
+          31
+        ],
+        "end": [
+          3,
+          36
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留怜悯与不认可屈枉人的上下文，避免把苦难及虐待合理化。",
+      "originalGroupIndices": [
+        191,
+        192,
+        193,
+        194
+      ],
+      "originalGroups": [
+        {
+          "index": 191,
+          "reference": {
+            "book": "LAM",
+            "start": [
+              3,
+              22
+            ],
+            "end": [
+              3,
+              36
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p567:9",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 192,
+          "reference": {
+            "book": "LAM",
+            "start": [
+              3,
+              31
+            ],
+            "end": [
+              3,
+              33
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:97",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 193,
+          "reference": {
+            "book": "LAM",
+            "start": [
+              3,
+              32
+            ],
+            "end": [
+              3,
+              32
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p481:4",
+              "reviewFile": "nave-a2-part2",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 194,
+          "reference": {
+            "book": "LAM",
+            "start": [
+              3,
+              33
+            ],
+            "end": [
+              3,
+              33
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p472:0",
+              "reviewFile": "nave-a2-part2",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 10759,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 10760,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MAT.8.23-27",
+      "topic": "doubt",
+      "reference": {
+        "book": "MAT",
+        "start": [
+          8,
+          23
+        ],
+        "end": [
+          8,
+          27
+        ]
+      },
+      "decision": "approved",
+      "reason": "完整平静风浪叙事，不孤立责问。",
+      "originalGroupIndices": [
+        245,
+        246
+      ],
+      "originalGroups": [
+        {
+          "index": 245,
+          "reference": {
+            "book": "MAT",
+            "start": [
+              8,
+              23
+            ],
+            "end": [
+              8,
+              27
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:d-p1042.2:d-p1044:34",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 246,
+          "reference": {
+            "book": "MAT",
+            "start": [
+              8,
+              26
+            ],
+            "end": [
+              8,
+              26
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:d-p1042.2:d-p1043:27",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 12546,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 12547,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MAT.14.28-33",
+      "topic": "doubt",
+      "reference": {
+        "book": "MAT",
+        "start": [
+          14,
+          28
+        ],
+        "end": [
+          14,
+          33
+        ]
+      },
+      "decision": "approved",
+      "reason": "补齐彼得请求及众人认信结尾，不孤立对疑惑的责问。",
+      "originalGroupIndices": [
+        249,
+        250
+      ],
+      "originalGroups": [
+        {
+          "index": 249,
+          "reference": {
+            "book": "MAT",
+            "start": [
+              14,
+              29
+            ],
+            "end": [
+              14,
+              31
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:d-p1042.2:d-p1044:37",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 250,
+          "reference": {
+            "book": "MAT",
+            "start": [
+              14,
+              31
+            ],
+            "end": [
+              14,
+              31
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:d-p1042.2:d-p1043:28",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 12662,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 12663,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MAT.5.43-48",
+      "topic": "enemies",
+      "reference": {
+        "book": "MAT",
+        "start": [
+          5,
+          43
+        ],
+        "end": [
+          5,
+          48
+        ]
+      },
+      "decision": "approved",
+      "reason": "完整爱仇敌教导及天父的榜样，不将其解释为必须留在受害处境。",
+      "originalGroupIndices": [
+        269,
+        270
+      ],
+      "originalGroups": [
+        {
+          "index": 269,
+          "reference": {
+            "book": "MAT",
+            "start": [
+              5,
+              43
+            ],
+            "end": [
+              5,
+              48
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:e-p607.2:e-p608:8",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 270,
+          "reference": {
+            "book": "MAT",
+            "start": [
+              5,
+              44
+            ],
+            "end": [
+              5,
+              44
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:47",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 12501,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 12502,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ISA.38.1-9",
+      "topic": "illness",
+      "reference": {
+        "book": "ISA",
+        "start": [
+          38,
+          1
+        ],
+        "end": [
+          38,
+          9
+        ]
+      },
+      "decision": "approved",
+      "reason": "补9节说明希西家痊愈；保留特定历史事件，不作为普遍延寿承诺。",
+      "originalGroupIndices": [
+        319,
+        320,
+        321
+      ],
+      "originalGroups": [
+        {
+          "index": 319,
+          "reference": {
+            "book": "ISA",
+            "start": [
+              38,
+              1
+            ],
+            "end": [
+              38,
+              8
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:d-p836.2:d-p851:1",
+              "reviewFile": "nave-a2-part1",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 320,
+          "reference": {
+            "book": "ISA",
+            "start": [
+              38,
+              2
+            ],
+            "end": [
+              38,
+              2
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:160",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 321,
+          "reference": {
+            "book": "ISA",
+            "start": [
+              38,
+              3
+            ],
+            "end": [
+              38,
+              3
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:161",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 9436,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 9437,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 9438,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 9439,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

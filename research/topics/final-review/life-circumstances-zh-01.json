@@ -1,0 +1,771 @@
+{
+  "schemaVersion": 1,
+  "status": "reviewed_batch_not_runtime",
+  "sourceCommit": "6aac348d1b4b556c0cc776d7138513e248c47a64",
+  "bibleBlobSha": "1bcc9a9a6b76061ad5052bc5849900b8af442a4d",
+  "indexBase": 0,
+  "reviewScope": "中文完整章节上下文终审，首批",
+  "counts": {
+    "originalGroups": 19,
+    "overlapPairs": 17,
+    "approvedPassages": 7
+  },
+  "entries": [
+    {
+      "id": "2CO.4.7-12",
+      "topic": "adversity",
+      "reference": {
+        "book": "2CO",
+        "start": [
+          4,
+          7
+        ],
+        "end": [
+          4,
+          12
+        ]
+      },
+      "decision": "approved",
+      "reason": "瓦器与宝贝、患难及耶稣的生死构成完整论述；保留使徒处境。",
+      "originalGroupIndices": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "originalGroups": [
+        {
+          "index": 6,
+          "reference": {
+            "book": "2CO",
+            "start": [
+              4,
+              7
+            ],
+            "end": [
+              4,
+              12
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p517:81",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "reference": {
+            "book": "2CO",
+            "start": [
+              4,
+              8
+            ],
+            "end": [
+              4,
+              9
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-022:28",
+              "reviewFile": "clarke-01",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "reference": {
+            "book": "2CO",
+            "start": [
+              4,
+              8
+            ],
+            "end": [
+              4,
+              10
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:139",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "reference": {
+            "book": "2CO",
+            "start": [
+              4,
+              8
+            ],
+            "end": [
+              4,
+              12
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:80",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15096,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 15097,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2CO.4.16-18",
+      "topic": "adversity",
+      "reference": {
+        "book": "2CO",
+        "start": [
+          4,
+          16
+        ],
+        "end": [
+          4,
+          18
+        ]
+      },
+      "decision": "approved",
+      "reason": "不丧胆、内在更新及永恒荣耀为独立结论；原11–18节的11–12由前组覆盖，13–15为复活信心及事奉过渡，不纳入本主题卡。",
+      "originalGroupIndices": [
+        10,
+        11,
+        12
+      ],
+      "originalGroups": [
+        {
+          "index": 10,
+          "reference": {
+            "book": "2CO",
+            "start": [
+              4,
+              11
+            ],
+            "end": [
+              4,
+              18
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:s-p2726.5:s-p2727:6",
+              "reviewFile": "nave-a2-part1",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 11,
+          "reference": {
+            "book": "2CO",
+            "start": [
+              4,
+              16
+            ],
+            "end": [
+              4,
+              16
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p517:82",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p534:140",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 12,
+          "reference": {
+            "book": "2CO",
+            "start": [
+              4,
+              17
+            ],
+            "end": [
+              4,
+              17
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p484:3",
+              "reviewFile": "nave-a2-part2",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p517:83",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p523:38",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p534:141",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p537:47",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15100,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15101,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.46.1-3",
+      "topic": "adversity",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          46,
+          1
+        ],
+        "end": [
+          46,
+          3
+        ]
+      },
+      "decision": "approved",
+      "reason": "避难所与不惧怕构成完整诗节。",
+      "originalGroupIndices": [
+        60,
+        61
+      ],
+      "originalGroups": [
+        {
+          "index": 60,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              46,
+              1
+            ],
+            "end": [
+              46,
+              1
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:35",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 61,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              46,
+              1
+            ],
+            "end": [
+              46,
+              3
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-022:5",
+              "reviewFile": "clarke-01",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7828,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.66.10-12",
+      "topic": "adversity",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          66,
+          10
+        ],
+        "end": [
+          66,
+          12
+        ]
+      },
+      "decision": "approved",
+      "reason": "试炼至蒙拯救的完整叙述；不把群体历史经验变为个人必然获益的承诺。",
+      "originalGroupIndices": [
+        62,
+        63,
+        64
+      ],
+      "originalGroups": [
+        {
+          "index": 62,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              66,
+              10
+            ],
+            "end": [
+              66,
+              10
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p537:13",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 63,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              66,
+              10
+            ],
+            "end": [
+              66,
+              12
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p517:33",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p524:25",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 64,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              66,
+              12
+            ],
+            "end": [
+              66,
+              12
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p478:2",
+              "reviewFile": "nave-a2-part2",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7953,
+            "rowIndices": [
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 7954,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "LUK.12.22-32",
+      "topic": "anxiety",
+      "reference": {
+        "book": "LUK",
+        "start": [
+          12,
+          22
+        ],
+        "end": [
+          12,
+          32
+        ]
+      },
+      "decision": "approved",
+      "reason": "从衣食忧虑到寻求神国与父的应许，保留完整教导。",
+      "originalGroupIndices": [
+        93,
+        94
+      ],
+      "originalGroups": [
+        {
+          "index": 93,
+          "reference": {
+            "book": "LUK",
+            "start": [
+              12,
+              22
+            ],
+            "end": [
+              12,
+              32
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:c-p239.4:c-p244:6",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 94,
+          "reference": {
+            "book": "LUK",
+            "start": [
+              12,
+              27
+            ],
+            "end": [
+              12,
+              27
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:c-p239.4:c-p240:7",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 13506,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 13507,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 13508,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 13509,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 13510,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MAT.6.25-34",
+      "topic": "anxiety",
+      "reference": {
+        "book": "MAT",
+        "start": [
+          6,
+          25
+        ],
+        "end": [
+          6,
+          34
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留忧虑主题完整教导及先求神国的条件，不作物质保证。",
+      "originalGroupIndices": [
+        96,
+        97
+      ],
+      "originalGroups": [
+        {
+          "index": 96,
+          "reference": {
+            "book": "MAT",
+            "start": [
+              6,
+              25
+            ],
+            "end": [
+              6,
+              34
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:c-p239.4:c-p240:3",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:t-p1135.2:t-p1136:0",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 97,
+          "reference": {
+            "book": "MAT",
+            "start": [
+              6,
+              26
+            ],
+            "end": [
+              6,
+              34
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:c-p239.4:c-p244:5",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 12517,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 12518,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 12519,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 12520,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 12521,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PRO.3.25-26",
+      "topic": "anxiety",
+      "reference": {
+        "book": "PRO",
+        "start": [
+          3,
+          25
+        ],
+        "end": [
+          3,
+          26
+        ]
+      },
+      "decision": "approved",
+      "reason": "惊恐与倚靠的因果关系完整，避免孤立第25节。",
+      "originalGroupIndices": [
+        108,
+        109,
+        110
+      ],
+      "originalGroups": [
+        {
+          "index": 108,
+          "reference": {
+            "book": "PRO",
+            "start": [
+              3,
+              25
+            ],
+            "end": [
+              3,
+              25
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p504:0",
+              "reviewFile": "nave-a2-part2",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 109,
+          "reference": {
+            "book": "PRO",
+            "start": [
+              3,
+              25
+            ],
+            "end": [
+              3,
+              26
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-027:4",
+              "reviewFile": "clarke-03",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 110,
+          "reference": {
+            "book": "PRO",
+            "start": [
+              3,
+              26
+            ],
+            "end": [
+              3,
+              26
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p504:1",
+              "reviewFile": "nave-a2-part2",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8567,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

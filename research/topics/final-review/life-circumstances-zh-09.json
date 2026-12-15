@@ -1,0 +1,2649 @@
+{
+  "schemaVersion": 1,
+  "status": "reviewed_batch_not_runtime",
+  "sourceCommit": "6aac348d1b4b556c0cc776d7138513e248c47a64",
+  "bibleBlobSha": "1bcc9a9a6b76061ad5052bc5849900b8af442a4d",
+  "indexBase": 0,
+  "reviewScope": "第九批：安慰、勇气、灰心候选及相邻上下文",
+  "counts": {
+    "originalGroups": 45,
+    "overlapPairs": 0,
+    "approvedPassages": 39,
+    "reusedTopicRelations": 0
+  },
+  "entries": [
+    {
+      "id": "EXO.3.7-10",
+      "topic": "comfort",
+      "reference": {
+        "book": "EXO",
+        "start": [
+          3,
+          7
+        ],
+        "end": [
+          3,
+          10
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留神看见以色列人的困苦及差遣摩西的具体历史语境。",
+      "originalGroupIndices": [
+        176
+      ],
+      "originalGroups": [
+        {
+          "index": 176,
+          "reference": {
+            "book": "EXO",
+            "start": [
+              3,
+              7
+            ],
+            "end": [
+              3,
+              10
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:s-p2305.2:s-p2308:0",
+              "reviewFile": "nave-a3",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 815,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 816,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 817,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "GEN.21.16-20",
+      "topic": "comfort",
+      "reference": {
+        "book": "GEN",
+        "start": [
+          21,
+          16
+        ],
+        "end": [
+          21,
+          20
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留夏甲哀哭、听见安慰、找到水源及孩子成长的叙事。",
+      "originalGroupIndices": [
+        177
+      ],
+      "originalGroups": [
+        {
+          "index": 177,
+          "reference": {
+            "book": "GEN",
+            "start": [
+              21,
+              17
+            ],
+            "end": [
+              21,
+              20
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:s-p2305.2:s-p2307:0",
+              "reviewFile": "nave-a3",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 260,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 261,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEB.2.17-18",
+      "topic": "comfort",
+      "reference": {
+        "book": "HEB",
+        "start": [
+          2,
+          17
+        ],
+        "end": [
+          2,
+          18
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留基督成为慈悲忠信大祭司及体恤受试探者的完整论述。",
+      "originalGroupIndices": [
+        178
+      ],
+      "originalGroups": [
+        {
+          "index": 178,
+          "reference": {
+            "book": "HEB",
+            "start": [
+              2,
+              18
+            ],
+            "end": [
+              2,
+              18
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:s-p2726.5:s-p2730:29",
+              "reviewFile": "nave-a2-part1",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p534:155",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15645,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEB.4.14-16",
+      "topic": "comfort",
+      "reference": {
+        "book": "HEB",
+        "start": [
+          4,
+          14
+        ],
+        "end": [
+          4,
+          16
+        ]
+      },
+      "decision": "approved",
+      "reason": "完整保留基督体恤软弱与来到施恩宝座前的劝勉。",
+      "originalGroupIndices": [
+        179,
+        180
+      ],
+      "originalGroups": [
+        {
+          "index": 179,
+          "reference": {
+            "book": "HEB",
+            "start": [
+              4,
+              15
+            ],
+            "end": [
+              4,
+              15
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:156",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 180,
+          "reference": {
+            "book": "HEB",
+            "start": [
+              4,
+              16
+            ],
+            "end": [
+              4,
+              16
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:157",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15660,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15661,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ISA.40.28-31",
+      "topic": "comfort",
+      "reference": {
+        "book": "ISA",
+        "start": [
+          40,
+          28
+        ],
+        "end": [
+          40,
+          31
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留创造主与人的疲乏对照及等候得力的诗歌语境。",
+      "originalGroupIndices": [
+        181
+      ],
+      "originalGroups": [
+        {
+          "index": 181,
+          "reference": {
+            "book": "ISA",
+            "start": [
+              40,
+              29
+            ],
+            "end": [
+              40,
+              29
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:74",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 9471,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 9472,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ISA.42.1-4",
+      "topic": "comfort",
+      "reference": {
+        "book": "ISA",
+        "start": [
+          42,
+          1
+        ],
+        "end": [
+          42,
+          4
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留仆人身份、温柔待弱者及设立公理的完整段落。",
+      "originalGroupIndices": [
+        182
+      ],
+      "originalGroups": [
+        {
+          "index": 182,
+          "reference": {
+            "book": "ISA",
+            "start": [
+              42,
+              3
+            ],
+            "end": [
+              42,
+              3
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:79",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 9491,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 9492,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ISA.49.13-16",
+      "topic": "comfort",
+      "reference": {
+        "book": "ISA",
+        "start": [
+          49,
+          13
+        ],
+        "end": [
+          49,
+          16
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留锡安感到被遗忘以及神回应的完整对话。",
+      "originalGroupIndices": [
+        183
+      ],
+      "originalGroups": [
+        {
+          "index": 183,
+          "reference": {
+            "book": "ISA",
+            "start": [
+              49,
+              13
+            ],
+            "end": [
+              49,
+              13
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-104:2",
+              "reviewFile": "clarke-01",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p534:81",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 9598,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 9599,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ISA.50.4-5",
+      "topic": "comfort",
+      "reference": {
+        "book": "ISA",
+        "start": [
+          50,
+          4
+        ],
+        "end": [
+          50,
+          5
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留受教、扶助疲乏者与聆听的关联。",
+      "originalGroupIndices": [
+        184
+      ],
+      "originalGroups": [
+        {
+          "index": 184,
+          "reference": {
+            "book": "ISA",
+            "start": [
+              50,
+              4
+            ],
+            "end": [
+              50,
+              4
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:82",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 9610,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 9611,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ISA.51.11-14",
+      "topic": "comfort",
+      "reference": {
+        "book": "ISA",
+        "start": [
+          51,
+          11
+        ],
+        "end": [
+          51,
+          14
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留被掳者归回及面对欺压的先知语境。",
+      "originalGroupIndices": [
+        185,
+        186
+      ],
+      "originalGroups": [
+        {
+          "index": 185,
+          "reference": {
+            "book": "ISA",
+            "start": [
+              51,
+              12
+            ],
+            "end": [
+              51,
+              12
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-104:7",
+              "reviewFile": "clarke-01",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:p-p516.2:p-p518:33",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 186,
+          "reference": {
+            "book": "ISA",
+            "start": [
+              51,
+              13
+            ],
+            "end": [
+              51,
+              13
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:34",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 9624,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 9625,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 9626,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ISA.66.12-13",
+      "topic": "comfort",
+      "reference": {
+        "book": "ISA",
+        "start": [
+          66,
+          12
+        ],
+        "end": [
+          66,
+          13
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留耶路撒冷复兴的母亲安慰意象，不泛化为物质承诺。",
+      "originalGroupIndices": [
+        187
+      ],
+      "originalGroups": [
+        {
+          "index": 187,
+          "reference": {
+            "book": "ISA",
+            "start": [
+              66,
+              13
+            ],
+            "end": [
+              66,
+              13
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:91",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 9793,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 9794,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JER.31.12-14",
+      "topic": "comfort",
+      "reference": {
+        "book": "JER",
+        "start": [
+          31,
+          12
+        ],
+        "end": [
+          31,
+          14
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留锡安归回、悲哀转为喜乐的历史性应许。",
+      "originalGroupIndices": [
+        188
+      ],
+      "originalGroups": [
+        {
+          "index": 188,
+          "reference": {
+            "book": "JER",
+            "start": [
+              31,
+              13
+            ],
+            "end": [
+              31,
+              13
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:93",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 10298,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 10299,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 10300,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JER.31.24-26",
+      "topic": "comfort",
+      "reference": {
+        "book": "JER",
+        "start": [
+          31,
+          24
+        ],
+        "end": [
+          31,
+          26
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留犹大复兴与先知梦醒的语境。",
+      "originalGroupIndices": [
+        189
+      ],
+      "originalGroups": [
+        {
+          "index": 189,
+          "reference": {
+            "book": "JER",
+            "start": [
+              31,
+              25
+            ],
+            "end": [
+              31,
+              25
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:94",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 10308,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 10309,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MAT.11.28-30",
+      "topic": "comfort",
+      "reference": {
+        "book": "MAT",
+        "start": [
+          11,
+          28
+        ],
+        "end": [
+          11,
+          30
+        ]
+      },
+      "decision": "approved",
+      "reason": "跨主题复用忧虑主题已审安息教导。",
+      "originalGroupIndices": [
+        195
+      ],
+      "originalGroups": [
+        {
+          "index": 195,
+          "reference": {
+            "book": "MAT",
+            "start": [
+              11,
+              28
+            ],
+            "end": [
+              11,
+              28
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:108",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 12601,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 12602,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MIC.7.7-9",
+      "topic": "comfort",
+      "reference": {
+        "book": "MIC",
+        "start": [
+          7,
+          7
+        ],
+        "end": [
+          7,
+          9
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留等候、跌倒后兴起及悔罪盼望的完整诗段。",
+      "originalGroupIndices": [
+        196
+      ],
+      "originalGroups": [
+        {
+          "index": 196,
+          "reference": {
+            "book": "MIC",
+            "start": [
+              7,
+              7
+            ],
+            "end": [
+              7,
+              9
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p481:5",
+              "reviewFile": "nave-a2-part2",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 12134,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 12135,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.9.7-10",
+      "topic": "comfort",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          9,
+          7
+        ],
+        "end": [
+          9,
+          10
+        ]
+      },
+      "decision": "approved",
+      "reason": "跨主题复用逆境主题已审公义与避难诗段。",
+      "originalGroupIndices": [
+        197,
+        198
+      ],
+      "originalGroups": [
+        {
+          "index": 197,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              9,
+              9
+            ],
+            "end": [
+              9,
+              9
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:19",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 198,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              9,
+              10
+            ],
+            "end": [
+              9,
+              10
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:20",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7555,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7556,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.23.1-6",
+      "topic": "comfort",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          23,
+          1
+        ],
+        "end": [
+          23,
+          6
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留牧者诗篇整体，不孤立幽谷意象。",
+      "originalGroupIndices": [
+        199
+      ],
+      "originalGroups": [
+        {
+          "index": 199,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              23,
+              4
+            ],
+            "end": [
+              23,
+              4
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:21",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7654,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 7655,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 7656,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.31.7-8",
+      "topic": "comfort",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          31,
+          7
+        ],
+        "end": [
+          31,
+          8
+        ]
+      },
+      "decision": "approved",
+      "reason": "跨主题复用逆境主题已审慈爱与获救诗段。",
+      "originalGroupIndices": [
+        200
+      ],
+      "originalGroups": [
+        {
+          "index": 200,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              31,
+              7
+            ],
+            "end": [
+              31,
+              7
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:25",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7702,
+            "rowIndices": [
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.69.32-34",
+      "topic": "comfort",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          69,
+          32
+        ],
+        "end": [
+          69,
+          34
+        ]
+      },
+      "decision": "approved",
+      "reason": "跨主题复用逆境主题已审穷乏者蒙垂听诗段。",
+      "originalGroupIndices": [
+        201
+      ],
+      "originalGroups": [
+        {
+          "index": 201,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              69,
+              33
+            ],
+            "end": [
+              69,
+              33
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:46",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7991,
+            "rowIndices": [
+              2
+            ]
+          },
+          {
+            "cardId": 7992,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 7993,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.73.25-26",
+      "topic": "comfort",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          73,
+          25
+        ],
+        "end": [
+          73,
+          26
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留对神的渴慕及肉体衰残中的信靠。",
+      "originalGroupIndices": [
+        202
+      ],
+      "originalGroups": [
+        {
+          "index": 202,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              73,
+              26
+            ],
+            "end": [
+              73,
+              26
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:48",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8022,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.78.37-39",
+      "topic": "comfort",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          78,
+          37
+        ],
+        "end": [
+          78,
+          39
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留以色列不忠与神怜悯人的有限性的历史诗歌。",
+      "originalGroupIndices": [
+        203,
+        204
+      ],
+      "originalGroups": [
+        {
+          "index": 203,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              78,
+              38
+            ],
+            "end": [
+              78,
+              38
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p481:0",
+              "reviewFile": "nave-a2-part2",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 204,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              78,
+              39
+            ],
+            "end": [
+              78,
+              39
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p481:1",
+              "reviewFile": "nave-a2-part2",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8063,
+            "rowIndices": [
+              2
+            ]
+          },
+          {
+            "cardId": 8064,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.94.17-19",
+      "topic": "comfort",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          94,
+          17
+        ],
+        "end": [
+          94,
+          19
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留失脚、忧虑及慈爱扶助的完整诗段。",
+      "originalGroupIndices": [
+        205
+      ],
+      "originalGroups": [
+        {
+          "index": 205,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              94,
+              17
+            ],
+            "end": [
+              94,
+              19
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:49",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8188,
+            "rowIndices": [
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.103.13-14",
+      "topic": "comfort",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          103,
+          13
+        ],
+        "end": [
+          103,
+          14
+        ]
+      },
+      "decision": "approved",
+      "reason": "完整保留父亲怜恤与人的有限性对照。",
+      "originalGroupIndices": [
+        206,
+        207
+      ],
+      "originalGroups": [
+        {
+          "index": 206,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              103,
+              13
+            ],
+            "end": [
+              103,
+              13
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:50",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 207,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              103,
+              14
+            ],
+            "end": [
+              103,
+              14
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:51",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8238,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.119.49-52",
+      "topic": "comfort",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          119,
+          49
+        ],
+        "end": [
+          119,
+          52
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留应许、患难、持守及记念神话语所得安慰。",
+      "originalGroupIndices": [
+        208,
+        209
+      ],
+      "originalGroups": [
+        {
+          "index": 208,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              119,
+              50
+            ],
+            "end": [
+              119,
+              50
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:53",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 209,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              119,
+              52
+            ],
+            "end": [
+              119,
+              52
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:54",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8376,
+            "rowIndices": [
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 8377,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.119.73-77",
+      "topic": "comfort",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          119,
+          73
+        ],
+        "end": [
+          119,
+          77
+        ]
+      },
+      "decision": "approved",
+      "reason": "跨主题复用灵性成长主题已审祈求悟性与慈悲诗段。",
+      "originalGroupIndices": [
+        210,
+        211
+      ],
+      "originalGroups": [
+        {
+          "index": 210,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              119,
+              76
+            ],
+            "end": [
+              119,
+              76
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:136",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 211,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              119,
+              77
+            ],
+            "end": [
+              119,
+              77
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:137",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8382,
+            "rowIndices": [
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 8383,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.145.14-14",
+      "topic": "comfort",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          145,
+          14
+        ],
+        "end": [
+          145,
+          14
+        ]
+      },
+      "decision": "approved",
+      "reason": "跨主题复用逆境主题已审扶持诗句。",
+      "originalGroupIndices": [
+        212
+      ],
+      "originalGroups": [
+        {
+          "index": 212,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              145,
+              14
+            ],
+            "end": [
+              145,
+              14
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:62",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8514,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.147.2-3",
+      "topic": "comfort",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          147,
+          2
+        ],
+        "end": [
+          147,
+          3
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留耶路撒冷重建与医治伤心者的诗歌语境。",
+      "originalGroupIndices": [
+        213
+      ],
+      "originalGroups": [
+        {
+          "index": 213,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              147,
+              3
+            ],
+            "end": [
+              147,
+              3
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:63",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8523,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEB.13.5-6",
+      "topic": "courage",
+      "reference": {
+        "book": "HEB",
+        "start": [
+          13,
+          5
+        ],
+        "end": [
+          13,
+          6
+        ]
+      },
+      "decision": "approved",
+      "reason": "跨主题复用忧虑主题已审知足与不惧怕的劝勉。",
+      "originalGroupIndices": [
+        214
+      ],
+      "originalGroups": [
+        {
+          "index": 214,
+          "reference": {
+            "book": "HEB",
+            "start": [
+              13,
+              6
+            ],
+            "end": [
+              13,
+              6
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-028:17",
+              "reviewFile": "clarke-03",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15772,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 15773,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MAT.10.27-31",
+      "topic": "courage",
+      "reference": {
+        "book": "MAT",
+        "start": [
+          10,
+          27
+        ],
+        "end": [
+          10,
+          31
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留门徒公开见证的处境及不要惧怕的理由。",
+      "originalGroupIndices": [
+        215
+      ],
+      "originalGroups": [
+        {
+          "index": 215,
+          "reference": {
+            "book": "MAT",
+            "start": [
+              10,
+              28
+            ],
+            "end": [
+              10,
+              28
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:50",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 12580,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 12581,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 12582,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.118.5-6",
+      "topic": "courage",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          118,
+          5
+        ],
+        "end": [
+          118,
+          6
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留急难中呼求与信靠的完整诗句。",
+      "originalGroupIndices": [
+        216
+      ],
+      "originalGroups": [
+        {
+          "index": 216,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              118,
+              6
+            ],
+            "end": [
+              118,
+              6
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-028:17",
+              "reviewFile": "clarke-03",
+              "referenceIndex": 1
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8351,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "1KI.19.4-8",
+      "topic": "discouragement",
+      "reference": {
+        "book": "1KI",
+        "start": [
+          19,
+          4
+        ],
+        "end": [
+          19,
+          8
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留以利亚绝望后的休息、饮食与照顾，不视为对所有人的治疗方案。",
+      "originalGroupIndices": [
+        217
+      ],
+      "originalGroups": [
+        {
+          "index": 217,
+          "reference": {
+            "book": "1KI",
+            "start": [
+              19,
+              4
+            ],
+            "end": [
+              19,
+              15
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:t-p1135.2:t-p1145:0",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 5176,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 5177,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 5178,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "1KI.19.9-14",
+      "topic": "discouragement",
+      "reference": {
+        "book": "1KI",
+        "start": [
+          19,
+          9
+        ],
+        "end": [
+          19,
+          14
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留以利亚倾诉孤独及听见微小声音的叙事。",
+      "originalGroupIndices": [
+        217
+      ],
+      "originalGroups": [
+        {
+          "index": 217,
+          "reference": {
+            "book": "1KI",
+            "start": [
+              19,
+              4
+            ],
+            "end": [
+              19,
+              15
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:t-p1135.2:t-p1145:0",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 5179,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 5180,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 5181,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 5182,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 5183,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "1KI.19.15-18",
+      "topic": "discouragement",
+      "reference": {
+        "book": "1KI",
+        "start": [
+          19,
+          15
+        ],
+        "end": [
+          19,
+          18
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留重新领受使命及并非孤身一人的历史结尾。",
+      "originalGroupIndices": [
+        217
+      ],
+      "originalGroups": [
+        {
+          "index": 217,
+          "reference": {
+            "book": "1KI",
+            "start": [
+              19,
+              4
+            ],
+            "end": [
+              19,
+              15
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:t-p1135.2:t-p1145:0",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 5184,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 5185,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "1PE.1.6-7",
+      "topic": "discouragement",
+      "reference": {
+        "book": "1PE",
+        "start": [
+          1,
+          6
+        ],
+        "end": [
+          1,
+          7
+        ]
+      },
+      "decision": "approved",
+      "reason": "跨主题复用逆境主题已审试炼与信心段落。",
+      "originalGroupIndices": [
+        218
+      ],
+      "originalGroups": [
+        {
+          "index": 218,
+          "reference": {
+            "book": "1PE",
+            "start": [
+              1,
+              6
+            ],
+            "end": [
+              1,
+              6
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:d-p1042.2:d-p1043:35",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15842,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 15843,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEB.12.12-13",
+      "topic": "discouragement",
+      "reference": {
+        "book": "HEB",
+        "start": [
+          12,
+          12
+        ],
+        "end": [
+          12,
+          13
+        ]
+      },
+      "decision": "approved",
+      "reason": "跨主题复用坚忍主题已审恢复力量的劝勉。",
+      "originalGroupIndices": [
+        219,
+        220
+      ],
+      "originalGroups": [
+        {
+          "index": 219,
+          "reference": {
+            "book": "HEB",
+            "start": [
+              12,
+              12
+            ],
+            "end": [
+              12,
+              12
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:d-p677.2:d-p696:3",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 220,
+          "reference": {
+            "book": "HEB",
+            "start": [
+              12,
+              13
+            ],
+            "end": [
+              12,
+              13
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:d-p677.2:d-p696:4",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15761,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ISA.35.3-4",
+      "topic": "discouragement",
+      "reference": {
+        "book": "ISA",
+        "start": [
+          35,
+          3
+        ],
+        "end": [
+          35,
+          4
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留相互鼓励及先知对拯救的盼望。",
+      "originalGroupIndices": [
+        221,
+        222
+      ],
+      "originalGroups": [
+        {
+          "index": 221,
+          "reference": {
+            "book": "ISA",
+            "start": [
+              35,
+              3
+            ],
+            "end": [
+              35,
+              3
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:d-p677.2:d-p696:0",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 222,
+          "reference": {
+            "book": "ISA",
+            "start": [
+              35,
+              4
+            ],
+            "end": [
+              35,
+              4
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:d-p677.2:d-p696:1",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 9393,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JON.2.1-10",
+      "topic": "discouragement",
+      "reference": {
+        "book": "JON",
+        "start": [
+          2,
+          1
+        ],
+        "end": [
+          2,
+          10
+        ]
+      },
+      "decision": "approved",
+      "reason": "跨主题复用完整约拿祷告，保留叙事结局。",
+      "originalGroupIndices": [
+        223
+      ],
+      "originalGroups": [
+        {
+          "index": 223,
+          "reference": {
+            "book": "JON",
+            "start": [
+              2,
+              2
+            ],
+            "end": [
+              2,
+              4
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:d-p677.2:d-p678:15",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 12061,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 12062,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 12063,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 12064,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "LAM.3.1-18",
+      "topic": "discouragement",
+      "reference": {
+        "book": "LAM",
+        "start": [
+          3,
+          1
+        ],
+        "end": [
+          3,
+          18
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留诗人的困苦与失望的完整哀诉，不作对个体苦难原因的普遍判断。",
+      "originalGroupIndices": [
+        224
+      ],
+      "originalGroups": [
+        {
+          "index": 224,
+          "reference": {
+            "book": "LAM",
+            "start": [
+              3,
+              1
+            ],
+            "end": [
+              3,
+              21
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:d-p677.2:d-p678:12",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 10749,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 10750,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 10751,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 10752,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 10753,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 10754,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "LAM.3.19-26",
+      "topic": "discouragement",
+      "reference": {
+        "book": "LAM",
+        "start": [
+          3,
+          19
+        ],
+        "end": [
+          3,
+          26
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留从忧闷转向盼望与慈爱的完整诗段。",
+      "originalGroupIndices": [
+        224
+      ],
+      "originalGroups": [
+        {
+          "index": 224,
+          "reference": {
+            "book": "LAM",
+            "start": [
+              3,
+              1
+            ],
+            "end": [
+              3,
+              21
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:d-p677.2:d-p678:12",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 10755,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 10756,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 10757,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "LUK.18.1-8",
+      "topic": "discouragement",
+      "reference": {
+        "book": "LUK",
+        "start": [
+          18,
+          1
+        ],
+        "end": [
+          18,
+          8
+        ]
+      },
+      "decision": "approved",
+      "reason": "完整保留不义官与寡妇的比喻及常常祷告不可灰心的主题。",
+      "originalGroupIndices": [
+        225
+      ],
+      "originalGroups": [
+        {
+          "index": 225,
+          "reference": {
+            "book": "LUK",
+            "start": [
+              18,
+              1
+            ],
+            "end": [
+              18,
+              8
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:d-p677.2:d-p696:2",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 13601,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 13602,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 13603,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,2712 @@
+{
+  "schemaVersion": 1,
+  "status": "reviewed_batch_not_runtime",
+  "sourceCommit": "6aac348d1b4b556c0cc776d7138513e248c47a64",
+  "bibleBlobSha": "1bcc9a9a6b76061ad5052bc5849900b8af442a4d",
+  "indexBase": 0,
+  "reviewScope": "第八批：忧虑、赎罪、失去亲人与安慰候选及相邻上下文",
+  "counts": {
+    "originalGroups": 45,
+    "overlapPairs": 0,
+    "approvedPassages": 38,
+    "reusedTopicRelations": 2
+  },
+  "entries": [
+    {
+      "id": "PSA.3.1-6",
+      "topic": "anxiety",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          3,
+          1
+        ],
+        "end": [
+          3,
+          6
+        ]
+      },
+      "decision": "reuse_approved",
+      "reason": "复用已批准的诗篇3篇段落，补充来源。",
+      "originalGroupIndices": [
+        114
+      ],
+      "originalGroups": [
+        {
+          "index": 114,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              3,
+              2
+            ],
+            "end": [
+              3,
+              2
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:30",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7519,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7520,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7521,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.34.4-5",
+      "topic": "anxiety",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          34,
+          4
+        ],
+        "end": [
+          34,
+          5
+        ]
+      },
+      "decision": "approved",
+      "reason": "寻求神、脱离恐惧与仰望的诗歌见证。",
+      "originalGroupIndices": [
+        115
+      ],
+      "originalGroups": [
+        {
+          "index": 115,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              34,
+              4
+            ],
+            "end": [
+              34,
+              4
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:26",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7727,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.37.5-6",
+      "topic": "anxiety",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          37,
+          5
+        ],
+        "end": [
+          37,
+          6
+        ]
+      },
+      "decision": "approved",
+      "reason": "交托与公义的完整语义，不作为计划必然成功保证。",
+      "originalGroupIndices": [
+        116
+      ],
+      "originalGroups": [
+        {
+          "index": 116,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              37,
+              5
+            ],
+            "end": [
+              37,
+              5
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:c-p239.4:c-p244:0",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7752,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.55.22-22",
+      "topic": "anxiety",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          55,
+          22
+        ],
+        "end": [
+          55,
+          22
+        ]
+      },
+      "decision": "approved",
+      "reason": "独立完整的卸下重担劝勉。",
+      "originalGroupIndices": [
+        119
+      ],
+      "originalGroups": [
+        {
+          "index": 119,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              55,
+              22
+            ],
+            "end": [
+              55,
+              22
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-022:6",
+              "reviewFile": "clarke-01",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:c-p239.4:c-p244:1",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p534:37",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7892,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.127.1-2",
+      "topic": "anxiety",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          127,
+          1
+        ],
+        "end": [
+          127,
+          2
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留劳碌与倚靠神的诗歌对照。",
+      "originalGroupIndices": [
+        122
+      ],
+      "originalGroups": [
+        {
+          "index": 122,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              127,
+              2
+            ],
+            "end": [
+              127,
+              2
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:c-p239.4:c-p240:1",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8429,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "1CO.15.3-4",
+      "topic": "atonement",
+      "reference": {
+        "book": "1CO",
+        "start": [
+          15,
+          3
+        ],
+        "end": [
+          15,
+          4
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留基督受死、埋葬与复活的福音核心。",
+      "originalGroupIndices": [
+        123
+      ],
+      "originalGroups": [
+        {
+          "index": 123,
+          "reference": {
+            "book": "1CO",
+            "start": [
+              15,
+              3
+            ],
+            "end": [
+              15,
+              3
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:s-p2726.5:s-p2730:16",
+              "reviewFile": "nave-a2-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15026,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "1PE.2.24-25",
+      "topic": "atonement",
+      "reference": {
+        "book": "1PE",
+        "start": [
+          2,
+          24
+        ],
+        "end": [
+          2,
+          25
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留担当罪与归向牧人的语境。",
+      "originalGroupIndices": [
+        124
+      ],
+      "originalGroups": [
+        {
+          "index": 124,
+          "reference": {
+            "book": "1PE",
+            "start": [
+              2,
+              24
+            ],
+            "end": [
+              2,
+              24
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:s-p2726.5:s-p2730:38",
+              "reviewFile": "nave-a2-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15867,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "1PE.3.18-18",
+      "topic": "atonement",
+      "reference": {
+        "book": "1PE",
+        "start": [
+          3,
+          18
+        ],
+        "end": [
+          3,
+          18
+        ]
+      },
+      "decision": "approved",
+      "reason": "完整基督代赎及复活的论述。",
+      "originalGroupIndices": [
+        125
+      ],
+      "originalGroups": [
+        {
+          "index": 125,
+          "reference": {
+            "book": "1PE",
+            "start": [
+              3,
+              18
+            ],
+            "end": [
+              3,
+              18
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:s-p2726.5:s-p2730:39",
+              "reviewFile": "nave-a2-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15877,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2CO.5.14-15",
+      "topic": "atonement",
+      "reference": {
+        "book": "2CO",
+        "start": [
+          5,
+          14
+        ],
+        "end": [
+          5,
+          15
+        ]
+      },
+      "decision": "approved",
+      "reason": "完整保留基督之死及信徒生活的意义。",
+      "originalGroupIndices": [
+        126,
+        127
+      ],
+      "originalGroups": [
+        {
+          "index": 126,
+          "reference": {
+            "book": "2CO",
+            "start": [
+              5,
+              14
+            ],
+            "end": [
+              5,
+              14
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:s-p2726.5:s-p2730:17",
+              "reviewFile": "nave-a2-part1",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 127,
+          "reference": {
+            "book": "2CO",
+            "start": [
+              5,
+              15
+            ],
+            "end": [
+              5,
+              15
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:s-p2726.5:s-p2730:18",
+              "reviewFile": "nave-a2-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15107,
+            "rowIndices": [
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ACT.2.22-24",
+      "topic": "atonement",
+      "reference": {
+        "book": "ACT",
+        "start": [
+          2,
+          22
+        ],
+        "end": [
+          2,
+          24
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留彼得讲道的历史听众及复活结论，不泛化责任。",
+      "originalGroupIndices": [
+        128
+      ],
+      "originalGroups": [
+        {
+          "index": 128,
+          "reference": {
+            "book": "ACT",
+            "start": [
+              2,
+              23
+            ],
+            "end": [
+              2,
+              23
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p517:85",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14170,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 14171,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ACT.3.13-16",
+      "topic": "atonement",
+      "reference": {
+        "book": "ACT",
+        "start": [
+          3,
+          13
+        ],
+        "end": [
+          3,
+          16
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留彼得对具体听众的讲道及医治见证，不泛化责任。",
+      "originalGroupIndices": [
+        129
+      ],
+      "originalGroups": [
+        {
+          "index": 129,
+          "reference": {
+            "book": "ACT",
+            "start": [
+              3,
+              13
+            ],
+            "end": [
+              3,
+              15
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p517:86",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14191,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 14192,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 14193,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "GAL.1.3-5",
+      "topic": "atonement",
+      "reference": {
+        "book": "GAL",
+        "start": [
+          1,
+          3
+        ],
+        "end": [
+          1,
+          5
+        ]
+      },
+      "decision": "approved",
+      "reason": "完整书信祝祷及基督舍己的意义。",
+      "originalGroupIndices": [
+        130
+      ],
+      "originalGroups": [
+        {
+          "index": 130,
+          "reference": {
+            "book": "GAL",
+            "start": [
+              1,
+              4
+            ],
+            "end": [
+              1,
+              4
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:s-p2726.5:s-p2730:19",
+              "reviewFile": "nave-a2-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15202,
+            "rowIndices": [
+              2
+            ]
+          },
+          {
+            "cardId": 15203,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEB.2.9-10",
+      "topic": "atonement",
+      "reference": {
+        "book": "HEB",
+        "start": [
+          2,
+          9
+        ],
+        "end": [
+          2,
+          10
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留受死、荣耀与救恩的关联。",
+      "originalGroupIndices": [
+        131,
+        132
+      ],
+      "originalGroups": [
+        {
+          "index": 131,
+          "reference": {
+            "book": "HEB",
+            "start": [
+              2,
+              9
+            ],
+            "end": [
+              2,
+              9
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:s-p2726.5:s-p2730:26",
+              "reviewFile": "nave-a2-part1",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 132,
+          "reference": {
+            "book": "HEB",
+            "start": [
+              2,
+              10
+            ],
+            "end": [
+              2,
+              10
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:s-p2726.5:s-p2730:27",
+              "reviewFile": "nave-a2-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15640,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 15641,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEB.2.14-15",
+      "topic": "atonement",
+      "reference": {
+        "book": "HEB",
+        "start": [
+          2,
+          14
+        ],
+        "end": [
+          2,
+          15
+        ]
+      },
+      "decision": "approved",
+      "reason": "完整道成肉身及释放惧怕死亡者的论述。",
+      "originalGroupIndices": [
+        133
+      ],
+      "originalGroups": [
+        {
+          "index": 133,
+          "reference": {
+            "book": "HEB",
+            "start": [
+              2,
+              14
+            ],
+            "end": [
+              2,
+              14
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:s-p2726.5:s-p2730:28",
+              "reviewFile": "nave-a2-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15644,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEB.9.27-28",
+      "topic": "atonement",
+      "reference": {
+        "book": "HEB",
+        "start": [
+          9,
+          27
+        ],
+        "end": [
+          9,
+          28
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留死亡、审判与基督一次献上的对照。",
+      "originalGroupIndices": [
+        134
+      ],
+      "originalGroups": [
+        {
+          "index": 134,
+          "reference": {
+            "book": "HEB",
+            "start": [
+              9,
+              28
+            ],
+            "end": [
+              9,
+              28
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:s-p2726.5:s-p2730:34",
+              "reviewFile": "nave-a2-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15713,
+            "rowIndices": [
+              2
+            ]
+          },
+          {
+            "cardId": 15714,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEB.10.9-10",
+      "topic": "atonement",
+      "reference": {
+        "book": "HEB",
+        "start": [
+          10,
+          9
+        ],
+        "end": [
+          10,
+          10
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留遵行神旨意及一次献上的语境。",
+      "originalGroupIndices": [
+        135
+      ],
+      "originalGroups": [
+        {
+          "index": 135,
+          "reference": {
+            "book": "HEB",
+            "start": [
+              10,
+              10
+            ],
+            "end": [
+              10,
+              10
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:s-p2726.5:s-p2730:35",
+              "reviewFile": "nave-a2-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15718,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 15719,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ISA.50.5-7",
+      "topic": "atonement",
+      "reference": {
+        "book": "ISA",
+        "start": [
+          50,
+          5
+        ],
+        "end": [
+          50,
+          7
+        ]
+      },
+      "decision": "approved",
+      "reason": "仆人顺服与受辱的诗歌；基督教传统的预表阅读，不作为忍受虐待指令。",
+      "originalGroupIndices": [
+        136
+      ],
+      "originalGroups": [
+        {
+          "index": 136,
+          "reference": {
+            "book": "ISA",
+            "start": [
+              50,
+              6
+            ],
+            "end": [
+              50,
+              6
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p517:9",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 9611,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 9612,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ISA.52.13-15",
+      "topic": "atonement",
+      "reference": {
+        "book": "ISA",
+        "start": [
+          52,
+          13
+        ],
+        "end": [
+          52,
+          15
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留仆人受辱与被高举的对照。",
+      "originalGroupIndices": [
+        137
+      ],
+      "originalGroups": [
+        {
+          "index": 137,
+          "reference": {
+            "book": "ISA",
+            "start": [
+              52,
+              14
+            ],
+            "end": [
+              52,
+              14
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p517:10",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 9639,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 9640,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ISA.53.1-6",
+      "topic": "atonement",
+      "reference": {
+        "book": "ISA",
+        "start": [
+          53,
+          1
+        ],
+        "end": [
+          53,
+          6
+        ]
+      },
+      "decision": "approved",
+      "reason": "完整受苦仆人段落及担当罪孽的结论。",
+      "originalGroupIndices": [
+        138
+      ],
+      "originalGroups": [
+        {
+          "index": 138,
+          "reference": {
+            "book": "ISA",
+            "start": [
+              53,
+              2
+            ],
+            "end": [
+              53,
+              5
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p517:11",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 9641,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 9642,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 9643,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 9644,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ISA.53.7-12",
+      "topic": "atonement",
+      "reference": {
+        "book": "ISA",
+        "start": [
+          53,
+          7
+        ],
+        "end": [
+          53,
+          12
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留受苦、赎罪祭、称义与代求的完整后段。",
+      "originalGroupIndices": [
+        139,
+        140
+      ],
+      "originalGroups": [
+        {
+          "index": 139,
+          "reference": {
+            "book": "ISA",
+            "start": [
+              53,
+              7
+            ],
+            "end": [
+              53,
+              10
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p517:12",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 140,
+          "reference": {
+            "book": "ISA",
+            "start": [
+              53,
+              11
+            ],
+            "end": [
+              53,
+              11
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:s-p2305.2:s-p2318:0",
+              "reviewFile": "nave-a3",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 9645,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 9646,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 9647,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 9648,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 9649,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ROM.4.24-25",
+      "topic": "atonement",
+      "reference": {
+        "book": "ROM",
+        "start": [
+          4,
+          24
+        ],
+        "end": [
+          4,
+          25
+        ]
+      },
+      "decision": "approved",
+      "reason": "补足信神使耶稣复活与称义的语境。",
+      "originalGroupIndices": [
+        141
+      ],
+      "originalGroups": [
+        {
+          "index": 141,
+          "reference": {
+            "book": "ROM",
+            "start": [
+              4,
+              25
+            ],
+            "end": [
+              4,
+              25
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:s-p2726.5:s-p2730:8",
+              "reviewFile": "nave-a2-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14699,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ROM.5.6-9",
+      "topic": "atonement",
+      "reference": {
+        "book": "ROM",
+        "start": [
+          5,
+          6
+        ],
+        "end": [
+          5,
+          9
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留基督为罪人死与称义的论述。",
+      "originalGroupIndices": [
+        142
+      ],
+      "originalGroups": [
+        {
+          "index": 142,
+          "reference": {
+            "book": "ROM",
+            "start": [
+              5,
+              6
+            ],
+            "end": [
+              5,
+              8
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:s-p2726.5:s-p2730:9",
+              "reviewFile": "nave-a2-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14701,
+            "rowIndices": [
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 14702,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2CH.35.24-25",
+      "topic": "bereavement",
+      "reference": {
+        "book": "2CH",
+        "start": [
+          35,
+          24
+        ],
+        "end": [
+          35,
+          25
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留约西亚去世及群体哀悼的历史记叙。",
+      "originalGroupIndices": [
+        146
+      ],
+      "originalGroups": [
+        {
+          "index": 146,
+          "reference": {
+            "book": "2CH",
+            "start": [
+              35,
+              25
+            ],
+            "end": [
+              35,
+              25
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:m-p1724.2:m-p1743:0",
+              "reviewFile": "nave-a3",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 6660,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 6661,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2SA.1.17-27",
+      "topic": "bereavement",
+      "reference": {
+        "book": "2SA",
+        "start": [
+          1,
+          17
+        ],
+        "end": [
+          1,
+          27
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留大卫完整哀歌及其历史语境。",
+      "originalGroupIndices": [
+        147
+      ],
+      "originalGroups": [
+        {
+          "index": 147,
+          "reference": {
+            "book": "2SA",
+            "start": [
+              1,
+              17
+            ],
+            "end": [
+              1,
+              27
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:m-p1724.2:m-p1740:0",
+              "reviewFile": "nave-a3",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 4387,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 4388,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 4389,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 4390,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 4391,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 4392,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 4393,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 4394,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2SA.3.32-34",
+      "topic": "bereavement",
+      "reference": {
+        "book": "2SA",
+        "start": [
+          3,
+          32
+        ],
+        "end": [
+          3,
+          34
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留押尼珥葬礼及完整哀歌。",
+      "originalGroupIndices": [
+        148,
+        149
+      ],
+      "originalGroups": [
+        {
+          "index": 148,
+          "reference": {
+            "book": "2SA",
+            "start": [
+              3,
+              33
+            ],
+            "end": [
+              3,
+              33
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:m-p1724.2:m-p1741:0",
+              "reviewFile": "nave-a3",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 149,
+          "reference": {
+            "book": "2SA",
+            "start": [
+              3,
+              34
+            ],
+            "end": [
+              3,
+              34
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:m-p1724.2:m-p1741:1",
+              "reviewFile": "nave-a3",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 4435,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 4436,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2SA.18.32-33",
+      "topic": "bereavement",
+      "reference": {
+        "book": "2SA",
+        "start": [
+          18,
+          32
+        ],
+        "end": [
+          18,
+          33
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留大卫得知丧子与悲痛的叙事。",
+      "originalGroupIndices": [
+        150
+      ],
+      "originalGroups": [
+        {
+          "index": 150,
+          "reference": {
+            "book": "2SA",
+            "start": [
+              18,
+              33
+            ],
+            "end": [
+              18,
+              33
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:b-p610.4:b-p622:0",
+              "reviewFile": "nave-a3",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:m-p1724.2:m-p1742:0",
+              "reviewFile": "nave-a3",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:s-p2305.2:s-p2315:0",
+              "reviewFile": "nave-a3",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 4681,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 4682,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "GEN.23.1-2",
+      "topic": "bereavement",
+      "reference": {
+        "book": "GEN",
+        "start": [
+          23,
+          1
+        ],
+        "end": [
+          23,
+          2
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留撒拉去世及亚伯拉罕哀哭。",
+      "originalGroupIndices": [
+        153
+      ],
+      "originalGroups": [
+        {
+          "index": 153,
+          "reference": {
+            "book": "GEN",
+            "start": [
+              23,
+              2
+            ],
+            "end": [
+              23,
+              2
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:b-p610.4:b-p615:0",
+              "reviewFile": "nave-a3",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:m-p1724.2:m-p1736:0",
+              "reviewFile": "nave-a3",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 283,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "GEN.37.33-35",
+      "topic": "bereavement",
+      "reference": {
+        "book": "GEN",
+        "start": [
+          37,
+          33
+        ],
+        "end": [
+          37,
+          35
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留雅各误信约瑟已死后的哀伤，不将拒绝安慰作为普遍要求。",
+      "originalGroupIndices": [
+        154,
+        155
+      ],
+      "originalGroups": [
+        {
+          "index": 154,
+          "reference": {
+            "book": "GEN",
+            "start": [
+              37,
+              34
+            ],
+            "end": [
+              37,
+              34
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:b-p610.4:b-p616:0",
+              "reviewFile": "nave-a3",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:s-p2305.2:s-p2320:0",
+              "reviewFile": "nave-a3",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 155,
+          "reference": {
+            "book": "GEN",
+            "start": [
+              37,
+              35
+            ],
+            "end": [
+              37,
+              35
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:b-p610.4:b-p616:1",
+              "reviewFile": "nave-a3",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:s-p2305.2:s-p2320:1",
+              "reviewFile": "nave-a3",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 563,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 564,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "GEN.50.4-5",
+      "topic": "bereavement",
+      "reference": {
+        "book": "GEN",
+        "start": [
+          50,
+          4
+        ],
+        "end": [
+          50,
+          5
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留哀悼后请求安葬父亲的完整话语。",
+      "originalGroupIndices": [
+        158
+      ],
+      "originalGroups": [
+        {
+          "index": 158,
+          "reference": {
+            "book": "GEN",
+            "start": [
+              50,
+              4
+            ],
+            "end": [
+              50,
+              4
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:b-p610.4:b-p617:1",
+              "reviewFile": "nave-a3",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 775,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 776,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JHN.11.19-27",
+      "topic": "bereavement",
+      "reference": {
+        "book": "JHN",
+        "start": [
+          11,
+          19
+        ],
+        "end": [
+          11,
+          27
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留马大与耶稣关于复活的对话。",
+      "originalGroupIndices": [
+        159
+      ],
+      "originalGroups": [
+        {
+          "index": 159,
+          "reference": {
+            "book": "JHN",
+            "start": [
+              11,
+              19
+            ],
+            "end": [
+              11,
+              40
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:s-p2305.2:s-p2316:0",
+              "reviewFile": "nave-a3",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 13957,
+            "rowIndices": [
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 13958,
+            "rowIndices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 13959,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JHN.11.28-36",
+      "topic": "bereavement",
+      "reference": {
+        "book": "JHN",
+        "start": [
+          11,
+          28
+        ],
+        "end": [
+          11,
+          36
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留马利亚的悲伤与耶稣共同哀哭的叙事。",
+      "originalGroupIndices": [
+        159
+      ],
+      "originalGroups": [
+        {
+          "index": 159,
+          "reference": {
+            "book": "JHN",
+            "start": [
+              11,
+              19
+            ],
+            "end": [
+              11,
+              40
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:s-p2305.2:s-p2316:0",
+              "reviewFile": "nave-a3",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 13960,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 13961,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 13962,
+            "rowIndices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JHN.11.37-40",
+      "topic": "bereavement",
+      "reference": {
+        "book": "JHN",
+        "start": [
+          11,
+          37
+        ],
+        "end": [
+          11,
+          40
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留众人疑问与坟墓前的对话；不将此事件当作普遍复生保证。",
+      "originalGroupIndices": [
+        159
+      ],
+      "originalGroups": [
+        {
+          "index": 159,
+          "reference": {
+            "book": "JHN",
+            "start": [
+              11,
+              19
+            ],
+            "end": [
+              11,
+              40
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:s-p2305.2:s-p2316:0",
+              "reviewFile": "nave-a3",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 13963,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 13964,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 13965,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JHN.20.11-18",
+      "topic": "bereavement",
+      "reference": {
+        "book": "JHN",
+        "start": [
+          20,
+          11
+        ],
+        "end": [
+          20,
+          18
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留抹大拉马利亚哀哭、认出复活的主及见证。",
+      "originalGroupIndices": [
+        160
+      ],
+      "originalGroups": [
+        {
+          "index": 160,
+          "reference": {
+            "book": "JHN",
+            "start": [
+              20,
+              11
+            ],
+            "end": [
+              20,
+              17
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:t-p1135.2:t-p1149:0",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14117,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 14118,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 14119,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 14120,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 14121,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 14122,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JOB.1.18-22",
+      "topic": "bereavement",
+      "reference": {
+        "book": "JOB",
+        "start": [
+          1,
+          18
+        ],
+        "end": [
+          1,
+          22
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留约伯丧子及哀悼的历史叙事。",
+      "originalGroupIndices": [
+        161
+      ],
+      "originalGroups": [
+        {
+          "index": 161,
+          "reference": {
+            "book": "JOB",
+            "start": [
+              1,
+              18
+            ],
+            "end": [
+              1,
+              21
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:b-p610.4:b-p623:2",
+              "reviewFile": "nave-a3",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7164,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 7165,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 7166,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7167,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "LUK.7.11-16",
+      "topic": "bereavement",
+      "reference": {
+        "book": "LUK",
+        "start": [
+          7,
+          11
+        ],
+        "end": [
+          7,
+          16
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留拿因寡妇及耶稣怜悯的完整神迹叙事。",
+      "originalGroupIndices": [
+        162
+      ],
+      "originalGroups": [
+        {
+          "index": 162,
+          "reference": {
+            "book": "LUK",
+            "start": [
+              7,
+              11
+            ],
+            "end": [
+              7,
+              15
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:w-p445.2:w-p460:0",
+              "reviewFile": "nave-a4-part2",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 13368,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 13369,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 13370,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "NUM.20.28-29",
+      "topic": "bereavement",
+      "reference": {
+        "book": "NUM",
+        "start": [
+          20,
+          28
+        ],
+        "end": [
+          20,
+          29
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留亚伦去世及群体哀悼。",
+      "originalGroupIndices": [
+        163
+      ],
+      "originalGroups": [
+        {
+          "index": 163,
+          "reference": {
+            "book": "NUM",
+            "start": [
+              20,
+              29
+            ],
+            "end": [
+              20,
+              29
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:m-p1724.2:m-p1738:0",
+              "reviewFile": "nave-a3",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 2212,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "RUT.1.2-6",
+      "topic": "bereavement",
+      "reference": {
+        "book": "RUT",
+        "start": [
+          1,
+          2
+        ],
+        "end": [
+          1,
+          6
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留拿俄米失去丈夫儿子及归回的叙事。",
+      "originalGroupIndices": [
+        164,
+        165
+      ],
+      "originalGroups": [
+        {
+          "index": 164,
+          "reference": {
+            "book": "RUT",
+            "start": [
+              1,
+              3
+            ],
+            "end": [
+              1,
+              3
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:b-p610.4:b-p619:0",
+              "reviewFile": "nave-a3",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:w-p445.2:w-p454:0",
+              "reviewFile": "nave-a4-part2",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 165,
+          "reference": {
+            "book": "RUT",
+            "start": [
+              1,
+              5
+            ],
+            "end": [
+              1,
+              5
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:b-p610.4:b-p619:1",
+              "reviewFile": "nave-a3",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 3828,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 3829,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 3830,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "RUT.1.19-22",
+      "topic": "bereavement",
+      "reference": {
+        "book": "RUT",
+        "start": [
+          1,
+          19
+        ],
+        "end": [
+          1,
+          22
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留拿俄米表达悲痛及归回的背景。",
+      "originalGroupIndices": [
+        166,
+        167
+      ],
+      "originalGroups": [
+        {
+          "index": 166,
+          "reference": {
+            "book": "RUT",
+            "start": [
+              1,
+              20
+            ],
+            "end": [
+              1,
+              20
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:b-p610.4:b-p619:2",
+              "reviewFile": "nave-a3",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 167,
+          "reference": {
+            "book": "RUT",
+            "start": [
+              1,
+              21
+            ],
+            "end": [
+              1,
+              21
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:b-p610.4:b-p619:3",
+              "reviewFile": "nave-a3",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 3838,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 3839,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 3840,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2CO.1.3-7",
+      "topic": "comfort",
+      "reference": {
+        "book": "2CO",
+        "start": [
+          1,
+          3
+        ],
+        "end": [
+          1,
+          7
+        ]
+      },
+      "decision": "reuse_approved",
+      "reason": "复用已批准的安慰主题经文，补充来源。",
+      "originalGroupIndices": [
+        171
+      ],
+      "originalGroups": [
+        {
+          "index": 171,
+          "reference": {
+            "book": "2CO",
+            "start": [
+              1,
+              7
+            ],
+            "end": [
+              1,
+              7
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:138",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15063,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15064,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15065,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2CO.7.5-7",
+      "topic": "comfort",
+      "reference": {
+        "book": "2CO",
+        "start": [
+          7,
+          5
+        ],
+        "end": [
+          7,
+          7
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留保罗的惧怕及借提多得到安慰的具体见证。",
+      "originalGroupIndices": [
+        172
+      ],
+      "originalGroups": [
+        {
+          "index": 172,
+          "reference": {
+            "book": "2CO",
+            "start": [
+              7,
+              6
+            ],
+            "end": [
+              7,
+              6
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-104:9",
+              "reviewFile": "clarke-01",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p534:142",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15122,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15123,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

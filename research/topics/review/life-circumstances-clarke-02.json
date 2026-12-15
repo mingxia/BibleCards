@@ -1,0 +1,1447 @@
+{
+  "counts": {
+    "paragraphs": 74,
+    "selected": 47,
+    "held": 27
+  },
+  "byTopic": {
+    "poverty": 15,
+    "anxiety": 1,
+    "old-age": 7,
+    "scripture": 1,
+    "injustice": 11,
+    "persecution": 3,
+    "loneliness": 2,
+    "orphans-widows": 7
+  },
+  "rows": [
+    {
+      "source": "clarke",
+      "node": "CL-004",
+      "paragraphIndex": 5,
+      "topic": "poverty",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Matthew 6:26",
+          "book": "MAT",
+          "chapter": 6,
+          "verses": [
+            26
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-004",
+      "paragraphIndex": 0,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Psalm 37:3",
+          "book": "PSA",
+          "chapter": 37,
+          "verses": [
+            3
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Requires review of covenant, historical setting, speaker, judgment or material guarantee."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-004",
+      "paragraphIndex": 1,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Psalm 111:5",
+          "book": "PSA",
+          "chapter": 111,
+          "verses": [
+            5
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Requires review of covenant, historical setting, speaker, judgment or material guarantee."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-004",
+      "paragraphIndex": 2,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Psalm 132:15",
+          "book": "PSA",
+          "chapter": 132,
+          "verses": [
+            15
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Requires review of covenant, historical setting, speaker, judgment or material guarantee."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-004",
+      "paragraphIndex": 3,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Psalm 147:14",
+          "book": "PSA",
+          "chapter": 147,
+          "verses": [
+            14
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Requires review of covenant, historical setting, speaker, judgment or material guarantee."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-004",
+      "paragraphIndex": 4,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Proverbs 13:25",
+          "book": "PRO",
+          "chapter": 13,
+          "verses": [
+            25
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Requires review of covenant, historical setting, speaker, judgment or material guarantee."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-004",
+      "paragraphIndex": 6,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Joel 2:26",
+          "book": "JOL",
+          "chapter": 2,
+          "verses": [
+            26
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Requires review of covenant, historical setting, speaker, judgment or material guarantee."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-004",
+      "paragraphIndex": 7,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Isaiah 65:13",
+          "book": "ISA",
+          "chapter": 65,
+          "verses": [
+            13
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Requires review of covenant, historical setting, speaker, judgment or material guarantee."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-005",
+      "paragraphIndex": 0,
+      "topic": "anxiety",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Matthew 6:25, 30, 31, 32",
+          "book": "MAT",
+          "chapter": 6,
+          "verses": [
+            25,
+            30,
+            31,
+            32
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-007",
+      "paragraphIndex": 3,
+      "topic": "old-age",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 34:12-14",
+          "book": "PSA",
+          "chapter": 34,
+          "verses": [
+            12,
+            13,
+            14
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-007",
+      "paragraphIndex": 5,
+      "topic": "old-age",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Proverbs 3:2, 16",
+          "book": "PRO",
+          "chapter": 3,
+          "verses": [
+            2,
+            16
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-007",
+      "paragraphIndex": 6,
+      "topic": "old-age",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Proverbs 9:11",
+          "book": "PRO",
+          "chapter": 9,
+          "verses": [
+            11
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-007",
+      "paragraphIndex": 0,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Deuteronomy 5:33",
+          "book": "DEU",
+          "chapter": 5,
+          "verses": [
+            33
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Requires review of covenant, historical setting, speaker, judgment or material guarantee."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-007",
+      "paragraphIndex": 1,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Deuteronomy 6:2",
+          "book": "DEU",
+          "chapter": 6,
+          "verses": [
+            2
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Requires review of covenant, historical setting, speaker, judgment or material guarantee."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-007",
+      "paragraphIndex": 2,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Job 5:26",
+          "book": "JOB",
+          "chapter": 5,
+          "verses": [
+            26
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Requires review of covenant, historical setting, speaker, judgment or material guarantee."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-007",
+      "paragraphIndex": 4,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Psalm 91:16",
+          "book": "PSA",
+          "chapter": 91,
+          "verses": [
+            16
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Requires review of covenant, historical setting, speaker, judgment or material guarantee."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-025",
+      "paragraphIndex": 0,
+      "topic": "old-age",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 71:9",
+          "book": "PSA",
+          "chapter": 71,
+          "verses": [
+            9
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-025",
+      "paragraphIndex": 1,
+      "topic": "old-age",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Isaiah 46:4",
+          "book": "ISA",
+          "chapter": 46,
+          "verses": [
+            4
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-025",
+      "paragraphIndex": 2,
+      "topic": "old-age",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Proverbs 16:31",
+          "book": "PRO",
+          "chapter": 16,
+          "verses": [
+            31
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-026",
+      "paragraphIndex": 3,
+      "topic": "poverty",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 146:7",
+          "book": "PSA",
+          "chapter": 146,
+          "verses": [
+            7
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-026",
+      "paragraphIndex": 4,
+      "topic": "poverty",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Isaiah 41:17",
+          "book": "ISA",
+          "chapter": 41,
+          "verses": [
+            17
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-026",
+      "paragraphIndex": 7,
+      "topic": "poverty",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 107:9",
+          "book": "PSA",
+          "chapter": 107,
+          "verses": [
+            9
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-026",
+      "paragraphIndex": 8,
+      "topic": "poverty",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Habakkuk 3:17, 18",
+          "book": "HAB",
+          "chapter": 3,
+          "verses": [
+            17,
+            18
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-026",
+      "paragraphIndex": 9,
+      "topic": "scripture",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Matthew 4:4",
+          "book": "MAT",
+          "chapter": 4,
+          "verses": [
+            4
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-026",
+      "paragraphIndex": 0,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Job 5:20, 22",
+          "book": "JOB",
+          "chapter": 5,
+          "verses": [
+            20,
+            22
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Requires review of covenant, historical setting, speaker, judgment or material guarantee."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-026",
+      "paragraphIndex": 1,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Psalm 33:18, 19",
+          "book": "PSA",
+          "chapter": 33,
+          "verses": [
+            18,
+            19
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Requires review of covenant, historical setting, speaker, judgment or material guarantee."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-026",
+      "paragraphIndex": 2,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Psalm 37:19",
+          "book": "PSA",
+          "chapter": 37,
+          "verses": [
+            19
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Requires review of covenant, historical setting, speaker, judgment or material guarantee."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-026",
+      "paragraphIndex": 5,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Ezekiel 36:29, 30",
+          "book": "EZK",
+          "chapter": 36,
+          "verses": [
+            29,
+            30
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Requires review of covenant, historical setting, speaker, judgment or material guarantee."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-026",
+      "paragraphIndex": 6,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Zechariah 10:1",
+          "book": "ZEC",
+          "chapter": 10,
+          "verses": [
+            1
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Requires review of covenant, historical setting, speaker, judgment or material guarantee."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-029",
+      "paragraphIndex": 0,
+      "topic": "injustice",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Exodus 22:26, 27",
+          "book": "EXO",
+          "chapter": 22,
+          "verses": [
+            26,
+            27
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-029",
+      "paragraphIndex": 1,
+      "topic": "injustice",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 12:5",
+          "book": "PSA",
+          "chapter": 12,
+          "verses": [
+            5
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-029",
+      "paragraphIndex": 2,
+      "topic": "injustice",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 35:10",
+          "book": "PSA",
+          "chapter": 35,
+          "verses": [
+            10
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-029",
+      "paragraphIndex": 3,
+      "topic": "injustice",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 72:4, 14",
+          "book": "PSA",
+          "chapter": 72,
+          "verses": [
+            4,
+            14
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-029",
+      "paragraphIndex": 4,
+      "topic": "injustice",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 109:31",
+          "book": "PSA",
+          "chapter": 109,
+          "verses": [
+            31
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-029",
+      "paragraphIndex": 5,
+      "topic": "injustice",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 146:7",
+          "book": "PSA",
+          "chapter": 146,
+          "verses": [
+            7
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-029",
+      "paragraphIndex": 6,
+      "topic": "injustice",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Ecclesiastes 5:8",
+          "book": "ECC",
+          "chapter": 5,
+          "verses": [
+            8
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-029",
+      "paragraphIndex": 7,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Isaiah 54:14",
+          "book": "ISA",
+          "chapter": 54,
+          "verses": [
+            14
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Requires review of covenant, historical setting, speaker, judgment or material guarantee."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-030",
+      "paragraphIndex": 2,
+      "topic": "injustice",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 37:6",
+          "book": "PSA",
+          "chapter": 37,
+          "verses": [
+            6
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-030",
+      "paragraphIndex": 3,
+      "topic": "injustice",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 31:20",
+          "book": "PSA",
+          "chapter": 31,
+          "verses": [
+            20
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-030",
+      "paragraphIndex": 4,
+      "topic": "injustice",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 57:3",
+          "book": "PSA",
+          "chapter": 57,
+          "verses": [
+            3
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-030",
+      "paragraphIndex": 0,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Job 5:21",
+          "book": "JOB",
+          "chapter": 5,
+          "verses": [
+            21
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Requires review of covenant, historical setting, speaker, judgment or material guarantee."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-030",
+      "paragraphIndex": 1,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Job 11:15",
+          "book": "JOB",
+          "chapter": 11,
+          "verses": [
+            15
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Requires review of covenant, historical setting, speaker, judgment or material guarantee."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-031",
+      "paragraphIndex": 1,
+      "topic": "persecution",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Matthew 5:11, 12",
+          "book": "MAT",
+          "chapter": 5,
+          "verses": [
+            11,
+            12
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-031",
+      "paragraphIndex": 2,
+      "topic": "persecution",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Hebrews 11:26",
+          "book": "HEB",
+          "chapter": 11,
+          "verses": [
+            26
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-031",
+      "paragraphIndex": 3,
+      "topic": "persecution",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "1Peter 4:14",
+          "book": "1PE",
+          "chapter": 4,
+          "verses": [
+            14
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-031",
+      "paragraphIndex": 0,
+      "topic": "injustice",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Isaiah 51:7, 8",
+          "book": "ISA",
+          "chapter": 51,
+          "verses": [
+            7,
+            8
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-033",
+      "paragraphIndex": 0,
+      "topic": "loneliness",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Deuteronomy 10:18",
+          "book": "DEU",
+          "chapter": 10,
+          "verses": [
+            18
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-033",
+      "paragraphIndex": 1,
+      "topic": "loneliness",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 146:9",
+          "book": "PSA",
+          "chapter": 146,
+          "verses": [
+            9
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-033",
+      "paragraphIndex": 2,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Ezekiel 11:16",
+          "book": "EZK",
+          "chapter": 11,
+          "verses": [
+            16
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Requires review of covenant, historical setting, speaker, judgment or material guarantee."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-034",
+      "paragraphIndex": 0,
+      "topic": "poverty",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 9:18",
+          "book": "PSA",
+          "chapter": 9,
+          "verses": [
+            18
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-034",
+      "paragraphIndex": 1,
+      "topic": "poverty",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 68:10",
+          "book": "PSA",
+          "chapter": 68,
+          "verses": [
+            10
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-034",
+      "paragraphIndex": 2,
+      "topic": "poverty",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 69:33",
+          "book": "PSA",
+          "chapter": 69,
+          "verses": [
+            33
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-034",
+      "paragraphIndex": 5,
+      "topic": "poverty",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 72:2, 12, 13",
+          "book": "PSA",
+          "chapter": 72,
+          "verses": [
+            2,
+            12,
+            13
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-034",
+      "paragraphIndex": 6,
+      "topic": "poverty",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 102:17",
+          "book": "PSA",
+          "chapter": 102,
+          "verses": [
+            17
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-034",
+      "paragraphIndex": 7,
+      "topic": "poverty",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 107:41",
+          "book": "PSA",
+          "chapter": 107,
+          "verses": [
+            41
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-034",
+      "paragraphIndex": 8,
+      "topic": "poverty",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 113:7",
+          "book": "PSA",
+          "chapter": 113,
+          "verses": [
+            7
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-034",
+      "paragraphIndex": 9,
+      "topic": "poverty",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Jeremiah 20:13",
+          "book": "JER",
+          "chapter": 20,
+          "verses": [
+            13
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-034",
+      "paragraphIndex": 12,
+      "topic": "poverty",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "James 1:9",
+          "book": "JAS",
+          "chapter": 1,
+          "verses": [
+            9
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-034",
+      "paragraphIndex": 13,
+      "topic": "poverty",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "James 2:5",
+          "book": "JAS",
+          "chapter": 2,
+          "verses": [
+            5
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-034",
+      "paragraphIndex": 3,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Psalm 132:15",
+          "book": "PSA",
+          "chapter": 132,
+          "verses": [
+            15
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Requires review of covenant, historical setting, speaker, judgment or material guarantee."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-034",
+      "paragraphIndex": 4,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Isaiah 14:30",
+          "book": "ISA",
+          "chapter": 14,
+          "verses": [
+            30
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Requires review of covenant, historical setting, speaker, judgment or material guarantee."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-034",
+      "paragraphIndex": 10,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Job 5:15, 16",
+          "book": "JOB",
+          "chapter": 5,
+          "verses": [
+            15,
+            16
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Requires review of covenant, historical setting, speaker, judgment or material guarantee."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-034",
+      "paragraphIndex": 11,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Job 36:15",
+          "book": "JOB",
+          "chapter": 36,
+          "verses": [
+            15
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Requires review of covenant, historical setting, speaker, judgment or material guarantee."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-034",
+      "paragraphIndex": 14,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Luke 16:25",
+          "book": "LUK",
+          "chapter": 16,
+          "verses": [
+            25
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Requires review of covenant, historical setting, speaker, judgment or material guarantee."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-035",
+      "paragraphIndex": 1,
+      "topic": "orphans-widows",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Deuteronomy 10:18",
+          "book": "DEU",
+          "chapter": 10,
+          "verses": [
+            18
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-035",
+      "paragraphIndex": 2,
+      "topic": "orphans-widows",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 10:14, 18",
+          "book": "PSA",
+          "chapter": 10,
+          "verses": [
+            14,
+            18
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-035",
+      "paragraphIndex": 3,
+      "topic": "orphans-widows",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 68:5",
+          "book": "PSA",
+          "chapter": 68,
+          "verses": [
+            5
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-035",
+      "paragraphIndex": 4,
+      "topic": "orphans-widows",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 146:9",
+          "book": "PSA",
+          "chapter": 146,
+          "verses": [
+            9
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-035",
+      "paragraphIndex": 5,
+      "topic": "orphans-widows",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Proverbs 15:25",
+          "book": "PRO",
+          "chapter": 15,
+          "verses": [
+            25
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-035",
+      "paragraphIndex": 6,
+      "topic": "orphans-widows",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Proverbs 23:10, 11",
+          "book": "PRO",
+          "chapter": 23,
+          "verses": [
+            10,
+            11
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-035",
+      "paragraphIndex": 8,
+      "topic": "orphans-widows",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Hosea 14:3",
+          "book": "HOS",
+          "chapter": 14,
+          "verses": [
+            3
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-035",
+      "paragraphIndex": 0,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Exodus 22:22-24",
+          "book": "EXO",
+          "chapter": 22,
+          "verses": [
+            22,
+            23,
+            24
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Requires review of covenant, historical setting, speaker, judgment or material guarantee."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-035",
+      "paragraphIndex": 7,
+      "topic": null,
+      "status": "hold_for_context",
+      "references": [
+        {
+          "raw": "Jeremiah 49:11",
+          "book": "JER",
+          "chapter": 49,
+          "verses": [
+            11
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "Requires review of covenant, historical setting, speaker, judgment or material guarantee."
+    },
+    {
+      "source": "clarke",
+      "node": "CL-069",
+      "paragraphIndex": 0,
+      "topic": "old-age",
+      "status": "selected_pending_chinese_context_and_mapping",
+      "references": [
+        {
+          "raw": "Psalm 92:14",
+          "book": "PSA",
+          "chapter": 92,
+          "verses": [
+            14
+          ],
+          "missing": []
+        }
+      ],
+      "reason": "The quoted passage supports the proposed theme; full context and Chinese mapping remain pending."
+    }
+  ],
+  "limitations": "Quoted passages only; no final approval. Wisdom sayings not unconditional longevity promises; preserve noncontiguous references. Check full Chinese context and duplicate references before runtime."
+}

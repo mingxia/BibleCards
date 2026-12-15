@@ -1,0 +1,2787 @@
+{
+  "schemaVersion": 1,
+  "status": "reviewed_batch_not_runtime",
+  "sourceCommit": "6aac348d1b4b556c0cc776d7138513e248c47a64",
+  "bibleBlobSha": "1bcc9a9a6b76061ad5052bc5849900b8af442a4d",
+  "indexBase": 0,
+  "reviewScope": "第十批：灰心、疑惑及仇敌候选226–275与相邻上下文",
+  "counts": {
+    "originalGroups": 50,
+    "overlapPairs": 0,
+    "approvedPassages": 36,
+    "reusedTopicRelations": 0
+  },
+  "entries": [
+    {
+      "id": "MIC.7.1-9",
+      "topic": "discouragement",
+      "reference": {
+        "book": "MIC",
+        "start": [
+          7,
+          1
+        ],
+        "end": [
+          7,
+          9
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留社会败坏的哀叹、等候与悔罪盼望，不抽离第七节。",
+      "originalGroupIndices": [
+        226
+      ],
+      "originalGroups": [
+        {
+          "index": 226,
+          "reference": {
+            "book": "MIC",
+            "start": [
+              7,
+              1
+            ],
+            "end": [
+              7,
+              7
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:d-p677.2:d-p678:16",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 12131,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 12132,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 12133,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 12134,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 12135,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PRO.13.12-12",
+      "topic": "discouragement",
+      "reference": {
+        "book": "PRO",
+        "start": [
+          13,
+          12
+        ],
+        "end": [
+          13,
+          12
+        ]
+      },
+      "decision": "approved",
+      "reason": "独立智慧格言，保留盼望迟延与实现的对照。",
+      "originalGroupIndices": [
+        227
+      ],
+      "originalGroups": [
+        {
+          "index": 227,
+          "reference": {
+            "book": "PRO",
+            "start": [
+              13,
+              12
+            ],
+            "end": [
+              13,
+              12
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:d-p677.2:d-p678:7",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p517:56",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8650,
+            "rowIndices": [
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PRO.24.10-10",
+      "topic": "discouragement",
+      "reference": {
+        "book": "PRO",
+        "start": [
+          24,
+          10
+        ],
+        "end": [
+          24,
+          10
+        ]
+      },
+      "decision": "approved",
+      "reason": "独立患难格言，保留原意，不作为责备受苦者的通用判断。",
+      "originalGroupIndices": [
+        228
+      ],
+      "originalGroups": [
+        {
+          "index": 228,
+          "reference": {
+            "book": "PRO",
+            "start": [
+              24,
+              10
+            ],
+            "end": [
+              24,
+              10
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:d-p1042.2:d-p1043:13",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p539:4",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8752,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.31.21-24",
+      "topic": "discouragement",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          31,
+          21
+        ],
+        "end": [
+          31,
+          24
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留被隔绝的感受、蒙垂听与坚固心志的劝勉。",
+      "originalGroupIndices": [
+        229
+      ],
+      "originalGroups": [
+        {
+          "index": 229,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              31,
+              22
+            ],
+            "end": [
+              31,
+              22
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:d-p677.2:d-p678:5",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7709,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7710,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.42.1-11",
+      "topic": "discouragement",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          42,
+          1
+        ],
+        "end": [
+          42,
+          11
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留整首诗的两次自问与仰望，避免只留下自我劝勉。",
+      "originalGroupIndices": [
+        230,
+        231
+      ],
+      "originalGroups": [
+        {
+          "index": 230,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              42,
+              5
+            ],
+            "end": [
+              42,
+              5
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:34",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 231,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              42,
+              11
+            ],
+            "end": [
+              42,
+              11
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-021:5",
+              "reviewFile": "clarke-03",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7800,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 7801,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 7802,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 7803,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7804,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 7805,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7806,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.73.23-28",
+      "topic": "discouragement",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          73,
+          23
+        ],
+        "end": [
+          73,
+          28
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留衰残与神同在、亲近神的完整对照。",
+      "originalGroupIndices": [
+        232
+      ],
+      "originalGroups": [
+        {
+          "index": 232,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              73,
+              26
+            ],
+            "end": [
+              73,
+              26
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-022:14",
+              "reviewFile": "clarke-01",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8021,
+            "rowIndices": [
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 8022,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 8023,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.77.1-12",
+      "topic": "discouragement",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          77,
+          1
+        ],
+        "end": [
+          77,
+          12
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留呼求、质疑与回忆神作为的转折。",
+      "originalGroupIndices": [
+        233
+      ],
+      "originalGroups": [
+        {
+          "index": 233,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              77,
+              7
+            ],
+            "end": [
+              77,
+              9
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:d-p677.2:d-p678:6",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8043,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 8044,
+            "rowIndices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 8045,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 8046,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 8047,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.112.4-8",
+      "topic": "discouragement",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          112,
+          4
+        ],
+        "end": [
+          112,
+          8
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留黑暗中有光及面对凶讯的坚定，不解释为免除患难。",
+      "originalGroupIndices": [
+        234
+      ],
+      "originalGroups": [
+        {
+          "index": 234,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              112,
+              4
+            ],
+            "end": [
+              112,
+              4
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-022:11",
+              "reviewFile": "clarke-01",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8324,
+            "rowIndices": [
+              2
+            ]
+          },
+          {
+            "cardId": 8325,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 8326,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.136.23-26",
+      "topic": "discouragement",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          136,
+          23
+        ],
+        "end": [
+          136,
+          26
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留卑微、救拔与称谢的诗篇结尾。",
+      "originalGroupIndices": [
+        235
+      ],
+      "originalGroups": [
+        {
+          "index": 235,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              136,
+              23
+            ],
+            "end": [
+              136,
+              23
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-022:12",
+              "reviewFile": "clarke-01",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8467,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 8468,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.138.1-3",
+      "topic": "discouragement",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          138,
+          1
+        ],
+        "end": [
+          138,
+          3
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留称谢、呼求及内心得力的完整诗段。",
+      "originalGroupIndices": [
+        236
+      ],
+      "originalGroups": [
+        {
+          "index": 236,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              138,
+              3
+            ],
+            "end": [
+              138,
+              3
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:58",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8472,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.146.5-10",
+      "topic": "discouragement",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          146,
+          5
+        ],
+        "end": [
+          146,
+          10
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留创造主、公义与扶起受压者的赞美。",
+      "originalGroupIndices": [
+        237
+      ],
+      "originalGroups": [
+        {
+          "index": 237,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              146,
+              8
+            ],
+            "end": [
+              146,
+              8
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-021:9",
+              "reviewFile": "clarke-03",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8519,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 8520,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 8521,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ISA.40.27-31",
+      "topic": "doubt",
+      "reference": {
+        "book": "ISA",
+        "start": [
+          40,
+          27
+        ],
+        "end": [
+          40,
+          31
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留以色列疑问与创造主赐力量的回应。",
+      "originalGroupIndices": [
+        238,
+        239
+      ],
+      "originalGroups": [
+        {
+          "index": 238,
+          "reference": {
+            "book": "ISA",
+            "start": [
+              40,
+              27
+            ],
+            "end": [
+              40,
+              27
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:d-p1042.2:d-p1043:14",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 239,
+          "reference": {
+            "book": "ISA",
+            "start": [
+              40,
+              28
+            ],
+            "end": [
+              40,
+              28
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:d-p1042.2:d-p1043:15",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 9470,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 9471,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 9472,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ISA.49.13-16",
+      "topic": "doubt",
+      "reference": {
+        "book": "ISA",
+        "start": [
+          49,
+          13
+        ],
+        "end": [
+          49,
+          16
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用安慰主题中锡安被遗忘的疑问及神的回应。",
+      "originalGroupIndices": [
+        240,
+        241
+      ],
+      "originalGroups": [
+        {
+          "index": 240,
+          "reference": {
+            "book": "ISA",
+            "start": [
+              49,
+              14
+            ],
+            "end": [
+              49,
+              14
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:d-p1042.2:d-p1043:16",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 241,
+          "reference": {
+            "book": "ISA",
+            "start": [
+              49,
+              15
+            ],
+            "end": [
+              49,
+              15
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:d-p1042.2:d-p1043:17",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 9598,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 9599,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ISA.50.1-3",
+      "topic": "doubt",
+      "reference": {
+        "book": "ISA",
+        "start": [
+          50,
+          1
+        ],
+        "end": [
+          50,
+          3
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留被掳背景、罪责与救赎能力的先知论述。",
+      "originalGroupIndices": [
+        242
+      ],
+      "originalGroups": [
+        {
+          "index": 242,
+          "reference": {
+            "book": "ISA",
+            "start": [
+              50,
+              2
+            ],
+            "end": [
+              50,
+              2
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:d-p1042.2:d-p1043:18",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 9608,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 9609,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 9610,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JHN.14.8-11",
+      "topic": "doubt",
+      "reference": {
+        "book": "JHN",
+        "start": [
+          14,
+          8
+        ],
+        "end": [
+          14,
+          11
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留腓力请求与耶稣关于父的回答。",
+      "originalGroupIndices": [
+        243
+      ],
+      "originalGroups": [
+        {
+          "index": 243,
+          "reference": {
+            "book": "JHN",
+            "start": [
+              14,
+              8
+            ],
+            "end": [
+              14,
+              11
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:d-p1042.2:d-p1044:43",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14015,
+            "rowIndices": [
+              2
+            ]
+          },
+          {
+            "cardId": 14016,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 14017,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "LUK.8.22-25",
+      "topic": "doubt",
+      "reference": {
+        "book": "LUK",
+        "start": [
+          8,
+          22
+        ],
+        "end": [
+          8,
+          25
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留风暴、求救、平静及信心之问。",
+      "originalGroupIndices": [
+        244
+      ],
+      "originalGroups": [
+        {
+          "index": 244,
+          "reference": {
+            "book": "LUK",
+            "start": [
+              8,
+              25
+            ],
+            "end": [
+              8,
+              25
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:d-p1042.2:d-p1043:33",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 13398,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 13399,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 13400,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MAT.8.23-27",
+      "topic": "doubt",
+      "reference": {
+        "book": "MAT",
+        "start": [
+          8,
+          23
+        ],
+        "end": [
+          8,
+          27
+        ]
+      },
+      "decision": "approved",
+      "reason": "合并同一风暴叙事中的重复候选。",
+      "originalGroupIndices": [
+        245,
+        246
+      ],
+      "originalGroups": [
+        {
+          "index": 245,
+          "reference": {
+            "book": "MAT",
+            "start": [
+              8,
+              23
+            ],
+            "end": [
+              8,
+              27
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:d-p1042.2:d-p1044:34",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 246,
+          "reference": {
+            "book": "MAT",
+            "start": [
+              8,
+              26
+            ],
+            "end": [
+              8,
+              26
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:d-p1042.2:d-p1043:27",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 12546,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 12547,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MAT.11.2-6",
+      "topic": "doubt",
+      "reference": {
+        "book": "MAT",
+        "start": [
+          11,
+          2
+        ],
+        "end": [
+          11,
+          6
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留施洗约翰的疑问及耶稣以所行之事回应。",
+      "originalGroupIndices": [
+        247,
+        248
+      ],
+      "originalGroups": [
+        {
+          "index": 247,
+          "reference": {
+            "book": "MAT",
+            "start": [
+              11,
+              2
+            ],
+            "end": [
+              11,
+              2
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:d-p1042.2:d-p1044:35",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 248,
+          "reference": {
+            "book": "MAT",
+            "start": [
+              11,
+              3
+            ],
+            "end": [
+              11,
+              3
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:d-p1042.2:d-p1044:36",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 12589,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 12590,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MAT.14.25-33",
+      "topic": "doubt",
+      "reference": {
+        "book": "MAT",
+        "start": [
+          14,
+          25
+        ],
+        "end": [
+          14,
+          33
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留彼得的请求、恐惧、获救及门徒回应。",
+      "originalGroupIndices": [
+        249,
+        250
+      ],
+      "originalGroups": [
+        {
+          "index": 249,
+          "reference": {
+            "book": "MAT",
+            "start": [
+              14,
+              29
+            ],
+            "end": [
+              14,
+              31
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:d-p1042.2:d-p1044:37",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 250,
+          "reference": {
+            "book": "MAT",
+            "start": [
+              14,
+              31
+            ],
+            "end": [
+              14,
+              31
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:d-p1042.2:d-p1043:28",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 12661,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 12662,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 12663,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MAT.17.14-21",
+      "topic": "doubt",
+      "reference": {
+        "book": "MAT",
+        "start": [
+          17,
+          14
+        ],
+        "end": [
+          17,
+          21
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留门徒不能医治及信心教导的叙事，不转为医疗承诺；沿用本地译本节号。",
+      "originalGroupIndices": [
+        251
+      ],
+      "originalGroups": [
+        {
+          "index": 251,
+          "reference": {
+            "book": "MAT",
+            "start": [
+              17,
+              14
+            ],
+            "end": [
+              17,
+              21
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:d-p1042.2:d-p1044:38",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 12698,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 12699,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 12700,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 12701,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 12702,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MAT.28.16-20",
+      "topic": "doubt",
+      "reference": {
+        "book": "MAT",
+        "start": [
+          28,
+          16
+        ],
+        "end": [
+          28,
+          20
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留复活显现中疑惑及随后差遣的完整结尾。",
+      "originalGroupIndices": [
+        252
+      ],
+      "originalGroups": [
+        {
+          "index": 252,
+          "reference": {
+            "book": "MAT",
+            "start": [
+              28,
+              17
+            ],
+            "end": [
+              28,
+              17
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:d-p1042.2:d-p1044:39",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 12920,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 12921,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MRK.4.35-41",
+      "topic": "doubt",
+      "reference": {
+        "book": "MRK",
+        "start": [
+          4,
+          35
+        ],
+        "end": [
+          4,
+          41
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留马可独立平行叙事，包括门徒以为不被顾念的疑问。",
+      "originalGroupIndices": [
+        253,
+        254
+      ],
+      "originalGroups": [
+        {
+          "index": 253,
+          "reference": {
+            "book": "MRK",
+            "start": [
+              4,
+              38
+            ],
+            "end": [
+              4,
+              38
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:d-p1042.2:d-p1043:30",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 254,
+          "reference": {
+            "book": "MRK",
+            "start": [
+              4,
+              40
+            ],
+            "end": [
+              4,
+              40
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:d-p1042.2:d-p1043:31",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 12984,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 12985,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 12986,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MRK.9.14-29",
+      "topic": "doubt",
+      "reference": {
+        "book": "MRK",
+        "start": [
+          9,
+          14
+        ],
+        "end": [
+          9,
+          29
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留父亲信心不足的求助及叙事全段，不泛化为医疗保证。",
+      "originalGroupIndices": [
+        255
+      ],
+      "originalGroups": [
+        {
+          "index": 255,
+          "reference": {
+            "book": "MRK",
+            "start": [
+              9,
+              14
+            ],
+            "end": [
+              9,
+              29
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:d-p1042.2:d-p1044:40",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 13066,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 13067,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 13068,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 13069,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 13070,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 13071,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 13072,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MRK.16.9-14",
+      "topic": "doubt",
+      "reference": {
+        "book": "MRK",
+        "start": [
+          16,
+          9
+        ],
+        "end": [
+          16,
+          14
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留复活见证与门徒不信；此段属马可长结尾，沿用本地译本并注明文本传统。",
+      "originalGroupIndices": [
+        256,
+        257
+      ],
+      "originalGroups": [
+        {
+          "index": 256,
+          "reference": {
+            "book": "MRK",
+            "start": [
+              16,
+              10
+            ],
+            "end": [
+              16,
+              10
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:d-p1042.2:d-p1044:41",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 257,
+          "reference": {
+            "book": "MRK",
+            "start": [
+              16,
+              11
+            ],
+            "end": [
+              16,
+              11
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:d-p1042.2:d-p1044:42",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 13214,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 13215,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 13216,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.22.1-5",
+      "topic": "doubt",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          22,
+          1
+        ],
+        "end": [
+          22,
+          5
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留哀求与祖先蒙拯救的对照。",
+      "originalGroupIndices": [
+        258
+      ],
+      "originalGroups": [
+        {
+          "index": 258,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              22,
+              2
+            ],
+            "end": [
+              22,
+              2
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:d-p1042.2:d-p1043:5",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7641,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7642,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.31.21-24",
+      "topic": "doubt",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          31,
+          21
+        ],
+        "end": [
+          31,
+          24
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用灰心主题的被隔绝感受与信靠回应。",
+      "originalGroupIndices": [
+        259
+      ],
+      "originalGroups": [
+        {
+          "index": 259,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              31,
+              22
+            ],
+            "end": [
+              31,
+              22
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:d-p1042.2:d-p1043:6",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7709,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7710,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.42.1-11",
+      "topic": "doubt",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          42,
+          1
+        ],
+        "end": [
+          42,
+          11
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用灰心主题整首诗，保留疑问与仰望。",
+      "originalGroupIndices": [
+        260,
+        261
+      ],
+      "originalGroups": [
+        {
+          "index": 260,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              42,
+              5
+            ],
+            "end": [
+              42,
+              5
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:d-p1042.2:d-p1043:7",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 261,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              42,
+              6
+            ],
+            "end": [
+              42,
+              6
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:d-p1042.2:d-p1043:8",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7800,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 7801,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 7802,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 7803,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7804,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 7805,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7806,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.73.13-28",
+      "topic": "doubt",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          73,
+          13
+        ],
+        "end": [
+          73,
+          28
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留对公义的疑问、进入圣所后的转折与亲近神的结尾。",
+      "originalGroupIndices": [
+        262
+      ],
+      "originalGroups": [
+        {
+          "index": 262,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              73,
+              13
+            ],
+            "end": [
+              73,
+              17
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:d-p1042.2:d-p1043:10",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8017,
+            "rowIndices": [
+              3
+            ]
+          },
+          {
+            "cardId": 8018,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 8019,
+            "rowIndices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 8020,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 8021,
+            "rowIndices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 8022,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 8023,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.77.1-12",
+      "topic": "doubt",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          77,
+          1
+        ],
+        "end": [
+          77,
+          12
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用灰心主题的呼求、质疑和追忆。",
+      "originalGroupIndices": [
+        263,
+        264
+      ],
+      "originalGroups": [
+        {
+          "index": 263,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              77,
+              3
+            ],
+            "end": [
+              77,
+              3
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:d-p1042.2:d-p1043:11",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 264,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              77,
+              7
+            ],
+            "end": [
+              77,
+              9
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:d-p1042.2:d-p1043:12",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8043,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 8044,
+            "rowIndices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 8045,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 8046,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 8047,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "EXO.23.4-5",
+      "topic": "enemies",
+      "reference": {
+        "book": "EXO",
+        "start": [
+          23,
+          4
+        ],
+        "end": [
+          23,
+          5
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留两条主动帮助仇敌的相邻律例。",
+      "originalGroupIndices": [
+        265
+      ],
+      "originalGroups": [
+        {
+          "index": 265,
+          "reference": {
+            "book": "EXO",
+            "start": [
+              23,
+              5
+            ],
+            "end": [
+              23,
+              5
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:e-p607.2:e-p608:0",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 1135,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JOB.31.29-30",
+      "topic": "enemies",
+      "reference": {
+        "book": "JOB",
+        "start": [
+          31,
+          29
+        ],
+        "end": [
+          31,
+          30
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留约伯自辩中不因仇敌遭灾而欢喜、不咒诅的完整意思。",
+      "originalGroupIndices": [
+        266,
+        267
+      ],
+      "originalGroups": [
+        {
+          "index": 266,
+          "reference": {
+            "book": "JOB",
+            "start": [
+              31,
+              29
+            ],
+            "end": [
+              31,
+              29
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:e-p607.2:e-p608:1",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 267,
+          "reference": {
+            "book": "JOB",
+            "start": [
+              31,
+              30
+            ],
+            "end": [
+              31,
+              30
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:e-p607.2:e-p608:2",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7402,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "LUK.6.27-36",
+      "topic": "enemies",
+      "reference": {
+        "book": "LUK",
+        "start": [
+          6,
+          27
+        ],
+        "end": [
+          6,
+          36
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留爱仇敌与慈悲的完整教导，不视为必须留在危险中的命令。",
+      "originalGroupIndices": [
+        268
+      ],
+      "originalGroups": [
+        {
+          "index": 268,
+          "reference": {
+            "book": "LUK",
+            "start": [
+              6,
+              27
+            ],
+            "end": [
+              6,
+              36
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:e-p607.2:e-p608:9",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 13349,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 13350,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 13351,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 13352,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 13353,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MAT.5.43-48",
+      "topic": "enemies",
+      "reference": {
+        "book": "MAT",
+        "start": [
+          5,
+          43
+        ],
+        "end": [
+          5,
+          48
+        ]
+      },
+      "decision": "approved",
+      "reason": "合并爱仇敌与为逼迫者祷告的重叠引用，保留天父慈爱的依据。",
+      "originalGroupIndices": [
+        269,
+        270
+      ],
+      "originalGroups": [
+        {
+          "index": 269,
+          "reference": {
+            "book": "MAT",
+            "start": [
+              5,
+              43
+            ],
+            "end": [
+              5,
+              48
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:e-p607.2:e-p608:8",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 270,
+          "reference": {
+            "book": "MAT",
+            "start": [
+              5,
+              44
+            ],
+            "end": [
+              5,
+              44
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:47",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 12501,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 12502,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PRO.16.7-7",
+      "topic": "enemies",
+      "reference": {
+        "book": "PRO",
+        "start": [
+          16,
+          7
+        ],
+        "end": [
+          16,
+          7
+        ]
+      },
+      "decision": "approved",
+      "reason": "独立智慧格言，不解读为所有关系必然和解的保证。",
+      "originalGroupIndices": [
+        271
+      ],
+      "originalGroups": [
+        {
+          "index": 271,
+          "reference": {
+            "book": "PRO",
+            "start": [
+              16,
+              7
+            ],
+            "end": [
+              16,
+              7
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-028:11",
+              "reviewFile": "clarke-03",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8675,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PRO.24.17-18",
+      "topic": "enemies",
+      "reference": {
+        "book": "PRO",
+        "start": [
+          24,
+          17
+        ],
+        "end": [
+          24,
+          18
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留不因仇敌跌倒而欢喜及其理由。",
+      "originalGroupIndices": [
+        272,
+        273
+      ],
+      "originalGroups": [
+        {
+          "index": 272,
+          "reference": {
+            "book": "PRO",
+            "start": [
+              24,
+              17
+            ],
+            "end": [
+              24,
+              17
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:e-p607.2:e-p608:4",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 273,
+          "reference": {
+            "book": "PRO",
+            "start": [
+              24,
+              18
+            ],
+            "end": [
+              24,
+              18
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:e-p607.2:e-p608:5",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8756,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PRO.25.21-22",
+      "topic": "enemies",
+      "reference": {
+        "book": "PRO",
+        "start": [
+          25,
+          21
+        ],
+        "end": [
+          25,
+          22
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留给仇敌食物饮水及格言的完整结尾。",
+      "originalGroupIndices": [
+        274,
+        275
+      ],
+      "originalGroups": [
+        {
+          "index": 274,
+          "reference": {
+            "book": "PRO",
+            "start": [
+              25,
+              21
+            ],
+            "end": [
+              25,
+              21
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:e-p607.2:e-p608:6",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 275,
+          "reference": {
+            "book": "PRO",
+            "start": [
+              25,
+              22
+            ],
+            "end": [
+              25,
+              22
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:e-p607.2:e-p608:7",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8771,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,2504 @@
+{
+  "schemaVersion": 1,
+  "status": "reviewed_batch_not_runtime",
+  "sourceCommit": "6aac348d1b4b556c0cc776d7138513e248c47a64",
+  "bibleBlobSha": "1bcc9a9a6b76061ad5052bc5849900b8af442a4d",
+  "indexBase": 0,
+  "reviewScope": "第六批：患难与逆境候选及相邻上下文；复用已批准的跨主题经文",
+  "counts": {
+    "originalGroups": 45,
+    "overlapPairs": 0,
+    "approvedPassages": 36
+  },
+  "entries": [
+    {
+      "id": "1PE.1.6-7",
+      "topic": "adversity",
+      "reference": {
+        "book": "1PE",
+        "start": [
+          1,
+          6
+        ],
+        "end": [
+          1,
+          7
+        ]
+      },
+      "decision": "approved",
+      "reason": "试炼与信心的完整因果关系，保留末世盼望语境。",
+      "originalGroupIndices": [
+        0
+      ],
+      "originalGroups": [
+        {
+          "index": 0,
+          "reference": {
+            "book": "1PE",
+            "start": [
+              1,
+              6
+            ],
+            "end": [
+              1,
+              6
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p485:5",
+              "reviewFile": "nave-a2-part2",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15842,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 15843,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "1PE.5.10-11",
+      "topic": "adversity",
+      "reference": {
+        "book": "1PE",
+        "start": [
+          5,
+          10
+        ],
+        "end": [
+          5,
+          11
+        ]
+      },
+      "decision": "approved",
+      "reason": "受苦之后的坚固与颂赞，保留基督及永远荣耀的前提。",
+      "originalGroupIndices": [
+        1
+      ],
+      "originalGroups": [
+        {
+          "index": 1,
+          "reference": {
+            "book": "1PE",
+            "start": [
+              5,
+              10
+            ],
+            "end": [
+              5,
+              10
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:s-p2726.5:s-p2727:17",
+              "reviewFile": "nave-a2-part1",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p485:6",
+              "reviewFile": "nave-a2-part2",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p537:59",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15895,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2CO.1.3-7",
+      "topic": "adversity",
+      "reference": {
+        "book": "2CO",
+        "start": [
+          1,
+          3
+        ],
+        "end": [
+          1,
+          7
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用安慰主题的完整经文，新增逆境关联。",
+      "originalGroupIndices": [
+        2,
+        3
+      ],
+      "originalGroups": [
+        {
+          "index": 2,
+          "reference": {
+            "book": "2CO",
+            "start": [
+              1,
+              5
+            ],
+            "end": [
+              1,
+              5
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-022:27",
+              "reviewFile": "clarke-01",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "reference": {
+            "book": "2CO",
+            "start": [
+              1,
+              7
+            ],
+            "end": [
+              1,
+              7
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:s-p2726.5:s-p2727:5",
+              "reviewFile": "nave-a2-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15063,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15064,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15065,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2CO.1.8-11",
+      "topic": "adversity",
+      "reference": {
+        "book": "2CO",
+        "start": [
+          1,
+          8
+        ],
+        "end": [
+          1,
+          11
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留亚细亚患难、复活信心、获救及代祷的使徒见证。",
+      "originalGroupIndices": [
+        4,
+        5
+      ],
+      "originalGroups": [
+        {
+          "index": 4,
+          "reference": {
+            "book": "2CO",
+            "start": [
+              1,
+              8
+            ],
+            "end": [
+              1,
+              8
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p517:79",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "reference": {
+            "book": "2CO",
+            "start": [
+              1,
+              9
+            ],
+            "end": [
+              1,
+              9
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p517:80",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15066,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15067,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2CO.6.3-10",
+      "topic": "adversity",
+      "reference": {
+        "book": "2CO",
+        "start": [
+          6,
+          3
+        ],
+        "end": [
+          6,
+          10
+        ]
+      },
+      "decision": "approved",
+      "reason": "补足使徒职分的前提，完整保留患难中的事奉与对照。",
+      "originalGroupIndices": [
+        13
+      ],
+      "originalGroups": [
+        {
+          "index": 13,
+          "reference": {
+            "book": "2CO",
+            "start": [
+              6,
+              4
+            ],
+            "end": [
+              6,
+              10
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p517:84",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15112,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 15113,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 15114,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2CO.12.7-10",
+      "topic": "adversity",
+      "reference": {
+        "book": "2CO",
+        "start": [
+          12,
+          7
+        ],
+        "end": [
+          12,
+          10
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留肉体的刺、祈求与恩典的回答，不把苦难当作必然医治。",
+      "originalGroupIndices": [
+        14,
+        15
+      ],
+      "originalGroups": [
+        {
+          "index": 14,
+          "reference": {
+            "book": "2CO",
+            "start": [
+              12,
+              9
+            ],
+            "end": [
+              12,
+              9
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:143",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p567:19",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 15,
+          "reference": {
+            "book": "2CO",
+            "start": [
+              12,
+              10
+            ],
+            "end": [
+              12,
+              10
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:85",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15181,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15182,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 15183,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2TI.4.16-18",
+      "topic": "adversity",
+      "reference": {
+        "book": "2TI",
+        "start": [
+          4,
+          16
+        ],
+        "end": [
+          4,
+          18
+        ]
+      },
+      "decision": "approved",
+      "reason": "完整保留被离弃、主的扶持及天国盼望。",
+      "originalGroupIndices": [
+        16,
+        17
+      ],
+      "originalGroups": [
+        {
+          "index": 16,
+          "reference": {
+            "book": "2TI",
+            "start": [
+              4,
+              16
+            ],
+            "end": [
+              4,
+              16
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:104",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 17,
+          "reference": {
+            "book": "2TI",
+            "start": [
+              4,
+              17
+            ],
+            "end": [
+              4,
+              17
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:105",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15591,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15592,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ACT.14.21-23",
+      "topic": "adversity",
+      "reference": {
+        "book": "ACT",
+        "start": [
+          14,
+          21
+        ],
+        "end": [
+          14,
+          23
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留坚固门徒的事奉背景及交托主的结尾。",
+      "originalGroupIndices": [
+        18
+      ],
+      "originalGroups": [
+        {
+          "index": 18,
+          "reference": {
+            "book": "ACT",
+            "start": [
+              14,
+              22
+            ],
+            "end": [
+              14,
+              22
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p483:1",
+              "reviewFile": "nave-a2-part2",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14396,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 14397,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ACT.27.21-26",
+      "topic": "adversity",
+      "reference": {
+        "book": "ACT",
+        "start": [
+          27,
+          21
+        ],
+        "end": [
+          27,
+          26
+        ]
+      },
+      "decision": "approved",
+      "reason": "保罗船难中的具体应许及背景，不作为所有旅途的安全保证。",
+      "originalGroupIndices": [
+        19
+      ],
+      "originalGroups": [
+        {
+          "index": 19,
+          "reference": {
+            "book": "ACT",
+            "start": [
+              27,
+              22
+            ],
+            "end": [
+              27,
+              25
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:t-p1135.2:t-p1150:0",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14618,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 14619,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 14620,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ACT.27.30-36",
+      "topic": "adversity",
+      "reference": {
+        "book": "ACT",
+        "start": [
+          27,
+          30
+        ],
+        "end": [
+          27,
+          36
+        ]
+      },
+      "decision": "approved",
+      "reason": "完整呈现船难中采取实际措施、进食与鼓励的历史叙事。",
+      "originalGroupIndices": [
+        20
+      ],
+      "originalGroups": [
+        {
+          "index": 20,
+          "reference": {
+            "book": "ACT",
+            "start": [
+              27,
+              30
+            ],
+            "end": [
+              27,
+              36
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:t-p1135.2:t-p1150:1",
+              "reviewFile": "nave-a1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14622,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 14623,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 14624,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ECC.7.13-14",
+      "topic": "adversity",
+      "reference": {
+        "book": "ECC",
+        "start": [
+          7,
+          13
+        ],
+        "end": [
+          7,
+          14
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留智慧文学对亨通与患难的反思。",
+      "originalGroupIndices": [
+        21
+      ],
+      "originalGroups": [
+        {
+          "index": 21,
+          "reference": {
+            "book": "ECC",
+            "start": [
+              7,
+              14
+            ],
+            "end": [
+              7,
+              14
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p537:20",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8892,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 8893,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "GEN.45.4-8",
+      "topic": "adversity",
+      "reference": {
+        "book": "GEN",
+        "start": [
+          45,
+          4
+        ],
+        "end": [
+          45,
+          8
+        ]
+      },
+      "decision": "approved",
+      "reason": "约瑟揭示身份及保全生命的历史解释，不为伤害行为辩护。",
+      "originalGroupIndices": [
+        22,
+        23,
+        24
+      ],
+      "originalGroups": [
+        {
+          "index": 22,
+          "reference": {
+            "book": "GEN",
+            "start": [
+              45,
+              5
+            ],
+            "end": [
+              45,
+              5
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p527:0",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 23,
+          "reference": {
+            "book": "GEN",
+            "start": [
+              45,
+              7
+            ],
+            "end": [
+              45,
+              7
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p527:1",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 24,
+          "reference": {
+            "book": "GEN",
+            "start": [
+              45,
+              8
+            ],
+            "end": [
+              45,
+              8
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p527:2",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 691,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 692,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 693,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "GEN.50.19-21",
+      "topic": "adversity",
+      "reference": {
+        "book": "GEN",
+        "start": [
+          50,
+          19
+        ],
+        "end": [
+          50,
+          21
+        ]
+      },
+      "decision": "approved",
+      "reason": "补足约瑟拒绝报复与实际照顾家人的上下文。",
+      "originalGroupIndices": [
+        25
+      ],
+      "originalGroups": [
+        {
+          "index": 25,
+          "reference": {
+            "book": "GEN",
+            "start": [
+              50,
+              20
+            ],
+            "end": [
+              50,
+              20
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p480:0",
+              "reviewFile": "nave-a2-part2",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 783,
+            "rowIndices": [
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 784,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ISA.25.4-4",
+      "topic": "adversity",
+      "reference": {
+        "book": "ISA",
+        "start": [
+          25,
+          4
+        ],
+        "end": [
+          25,
+          4
+        ]
+      },
+      "decision": "approved",
+      "reason": "独立完整的保障意象，保留强暴者欺压的背景。",
+      "originalGroupIndices": [
+        26
+      ],
+      "originalGroups": [
+        {
+          "index": 26,
+          "reference": {
+            "book": "ISA",
+            "start": [
+              25,
+              4
+            ],
+            "end": [
+              25,
+              4
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:69",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 9271,
+            "rowIndices": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ISA.41.8-10",
+      "topic": "adversity",
+      "reference": {
+        "book": "ISA",
+        "start": [
+          41,
+          8
+        ],
+        "end": [
+          41,
+          10
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留向以色列所说的历史语境及扶持的应许。",
+      "originalGroupIndices": [
+        27
+      ],
+      "originalGroups": [
+        {
+          "index": 27,
+          "reference": {
+            "book": "ISA",
+            "start": [
+              41,
+              10
+            ],
+            "end": [
+              41,
+              10
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:75",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 9477,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 9478,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ISA.41.13-14",
+      "topic": "adversity",
+      "reference": {
+        "book": "ISA",
+        "start": [
+          41,
+          13
+        ],
+        "end": [
+          41,
+          14
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留对雅各以色列的称呼与救赎语境。",
+      "originalGroupIndices": [
+        28
+      ],
+      "originalGroups": [
+        {
+          "index": 28,
+          "reference": {
+            "book": "ISA",
+            "start": [
+              41,
+              13
+            ],
+            "end": [
+              41,
+              13
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:76",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 9480,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 9481,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ISA.43.1-3",
+      "topic": "adversity",
+      "reference": {
+        "book": "ISA",
+        "start": [
+          43,
+          1
+        ],
+        "end": [
+          43,
+          3
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留以色列的救赎语境，不作身体免遭伤害的普遍保证。",
+      "originalGroupIndices": [
+        29
+      ],
+      "originalGroups": [
+        {
+          "index": 29,
+          "reference": {
+            "book": "ISA",
+            "start": [
+              43,
+              2
+            ],
+            "end": [
+              43,
+              2
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:80",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 9505,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 9506,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 9507,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ISA.50.10-10",
+      "topic": "adversity",
+      "reference": {
+        "book": "ISA",
+        "start": [
+          50,
+          10
+        ],
+        "end": [
+          50,
+          10
+        ]
+      },
+      "decision": "approved",
+      "reason": "独立的黑暗中倚靠神的劝勉。",
+      "originalGroupIndices": [
+        30
+      ],
+      "originalGroups": [
+        {
+          "index": 30,
+          "reference": {
+            "book": "ISA",
+            "start": [
+              50,
+              10
+            ],
+            "end": [
+              50,
+              10
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-022:19",
+              "reviewFile": "clarke-01",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 9614,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JER.16.19-21",
+      "topic": "adversity",
+      "reference": {
+        "book": "JER",
+        "start": [
+          16,
+          19
+        ],
+        "end": [
+          16,
+          21
+        ]
+      },
+      "decision": "approved",
+      "reason": "补齐避难所、列国弃绝偶像及认识神的先知语境。",
+      "originalGroupIndices": [
+        31
+      ],
+      "originalGroups": [
+        {
+          "index": 31,
+          "reference": {
+            "book": "JER",
+            "start": [
+              16,
+              19
+            ],
+            "end": [
+              16,
+              19
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-022:21",
+              "reviewFile": "clarke-01",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 10071,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 10072,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JHN.9.1-3",
+      "topic": "adversity",
+      "reference": {
+        "book": "JHN",
+        "start": [
+          9,
+          1
+        ],
+        "end": [
+          9,
+          3
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留问答，明确经文拒绝将先天失明归咎于本人或父母犯罪。",
+      "originalGroupIndices": [
+        32,
+        33
+      ],
+      "originalGroups": [
+        {
+          "index": 32,
+          "reference": {
+            "book": "JHN",
+            "start": [
+              9,
+              2
+            ],
+            "end": [
+              9,
+              2
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p537:39",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 33,
+          "reference": {
+            "book": "JHN",
+            "start": [
+              9,
+              3
+            ],
+            "end": [
+              9,
+              3
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p537:40",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 13916,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 13917,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JHN.16.19-22",
+      "topic": "adversity",
+      "reference": {
+        "book": "JHN",
+        "start": [
+          16,
+          19
+        ],
+        "end": [
+          16,
+          22
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留耶稣将再见门徒的特定语境，不承诺一切忧愁即时转变。",
+      "originalGroupIndices": [
+        34
+      ],
+      "originalGroups": [
+        {
+          "index": 34,
+          "reference": {
+            "book": "JHN",
+            "start": [
+              16,
+              20
+            ],
+            "end": [
+              16,
+              20
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p485:4",
+              "reviewFile": "nave-a2-part2",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14049,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 14050,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 14051,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JHN.16.32-33",
+      "topic": "adversity",
+      "reference": {
+        "book": "JHN",
+        "start": [
+          16,
+          32
+        ],
+        "end": [
+          16,
+          33
+        ]
+      },
+      "decision": "approved",
+      "reason": "补足门徒分散及父同在的前提。",
+      "originalGroupIndices": [
+        35
+      ],
+      "originalGroups": [
+        {
+          "index": 35,
+          "reference": {
+            "book": "JHN",
+            "start": [
+              16,
+              33
+            ],
+            "end": [
+              16,
+              33
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-022:26",
+              "reviewFile": "clarke-01",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p483:0",
+              "reviewFile": "nave-a2-part2",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p517:78",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p534:129",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14056,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 14057,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JOB.1.20-22",
+      "topic": "adversity",
+      "reference": {
+        "book": "JOB",
+        "start": [
+          1,
+          20
+        ],
+        "end": [
+          1,
+          22
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留约伯真实哀悼及敬拜的叙事，不将其变为对丧亲者的要求。",
+      "originalGroupIndices": [
+        36,
+        37
+      ],
+      "originalGroups": [
+        {
+          "index": 36,
+          "reference": {
+            "book": "JOB",
+            "start": [
+              1,
+              21
+            ],
+            "end": [
+              1,
+              21
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p540:12",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p568:11",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 37,
+          "reference": {
+            "book": "JOB",
+            "start": [
+              1,
+              22
+            ],
+            "end": [
+              1,
+              22
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p568:12",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7166,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7167,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JOB.2.9-10",
+      "topic": "adversity",
+      "reference": {
+        "book": "JOB",
+        "start": [
+          2,
+          9
+        ],
+        "end": [
+          2,
+          10
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留妻子与约伯的对话，作为历史叙事而非责备受苦者。",
+      "originalGroupIndices": [
+        38
+      ],
+      "originalGroups": [
+        {
+          "index": 38,
+          "reference": {
+            "book": "JOB",
+            "start": [
+              2,
+              10
+            ],
+            "end": [
+              2,
+              10
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p568:13",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7172,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JOB.14.1-2",
+      "topic": "adversity",
+      "reference": {
+        "book": "JOB",
+        "start": [
+          14,
+          1
+        ],
+        "end": [
+          14,
+          2
+        ]
+      },
+      "decision": "approved",
+      "reason": "完整的人生短暂与患难的诗句。",
+      "originalGroupIndices": [
+        39
+      ],
+      "originalGroups": [
+        {
+          "index": 39,
+          "reference": {
+            "book": "JOB",
+            "start": [
+              14,
+              1
+            ],
+            "end": [
+              14,
+              1
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p473:2",
+              "reviewFile": "nave-a2-part2",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p517:13",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7263,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JOB.23.8-12",
+      "topic": "adversity",
+      "reference": {
+        "book": "JOB",
+        "start": [
+          23,
+          8
+        ],
+        "end": [
+          23,
+          12
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留寻找神、信靠及持守其道的上下文。",
+      "originalGroupIndices": [
+        40
+      ],
+      "originalGroups": [
+        {
+          "index": 40,
+          "reference": {
+            "book": "JOB",
+            "start": [
+              23,
+              10
+            ],
+            "end": [
+              23,
+              10
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p517:18",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7341,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 7342,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JON.2.1-10",
+      "topic": "adversity",
+      "reference": {
+        "book": "JON",
+        "start": [
+          2,
+          1
+        ],
+        "end": [
+          2,
+          10
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用祷告主题的完整约拿祷告及叙事结局。",
+      "originalGroupIndices": [
+        41
+      ],
+      "originalGroups": [
+        {
+          "index": 41,
+          "reference": {
+            "book": "JON",
+            "start": [
+              2,
+              3
+            ],
+            "end": [
+              2,
+              3
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p478:3",
+              "reviewFile": "nave-a2-part2",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 12061,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 12062,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 12063,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 12064,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "LAM.3.31-36",
+      "topic": "adversity",
+      "reference": {
+        "book": "LAM",
+        "start": [
+          3,
+          31
+        ],
+        "end": [
+          3,
+          36
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用安慰主题完整怜悯段落，包含对屈枉人的否定。",
+      "originalGroupIndices": [
+        42
+      ],
+      "originalGroups": [
+        {
+          "index": 42,
+          "reference": {
+            "book": "LAM",
+            "start": [
+              3,
+              31
+            ],
+            "end": [
+              3,
+              33
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-022:20",
+              "reviewFile": "clarke-01",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 10759,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 10760,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "NAM.1.7-7",
+      "topic": "adversity",
+      "reference": {
+        "book": "NAM",
+        "start": [
+          1,
+          7
+        ],
+        "end": [
+          1,
+          7
+        ]
+      },
+      "decision": "approved",
+      "reason": "完整独立的患难保障诗句，原章为对尼尼微的审判。",
+      "originalGroupIndices": [
+        43
+      ],
+      "originalGroups": [
+        {
+          "index": 43,
+          "reference": {
+            "book": "NAM",
+            "start": [
+              1,
+              7
+            ],
+            "end": [
+              1,
+              7
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-022:24",
+              "reviewFile": "clarke-01",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p534:103",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 12146,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PHP.1.12-14",
+      "topic": "adversity",
+      "reference": {
+        "book": "PHP",
+        "start": [
+          1,
+          12
+        ],
+        "end": [
+          1,
+          14
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留保罗被囚与福音兴旺的具体见证。",
+      "originalGroupIndices": [
+        44
+      ],
+      "originalGroups": [
+        {
+          "index": 44,
+          "reference": {
+            "book": "PHP",
+            "start": [
+              1,
+              12
+            ],
+            "end": [
+              1,
+              14
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p523:39",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15345,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15346,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PHP.1.19-21",
+      "topic": "adversity",
+      "reference": {
+        "book": "PHP",
+        "start": [
+          1,
+          19
+        ],
+        "end": [
+          1,
+          21
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留生死皆以基督显大为中心的见证，不作获释保证。",
+      "originalGroupIndices": [
+        45
+      ],
+      "originalGroups": [
+        {
+          "index": 45,
+          "reference": {
+            "book": "PHP",
+            "start": [
+              1,
+              19
+            ],
+            "end": [
+              1,
+              19
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p523:40",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15348,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 15349,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PRO.24.15-16",
+      "topic": "adversity",
+      "reference": {
+        "book": "PRO",
+        "start": [
+          24,
+          15
+        ],
+        "end": [
+          24,
+          16
+        ]
+      },
+      "decision": "approved",
+      "reason": "补足对恶人的警告，避免把跌倒泛化为个人成功保证。",
+      "originalGroupIndices": [
+        46
+      ],
+      "originalGroups": [
+        {
+          "index": 46,
+          "reference": {
+            "book": "PRO",
+            "start": [
+              24,
+              16
+            ],
+            "end": [
+              24,
+              16
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-021:14",
+              "reviewFile": "clarke-03",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8755,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.9.7-10",
+      "topic": "adversity",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          9,
+          7
+        ],
+        "end": [
+          9,
+          10
+        ]
+      },
+      "decision": "approved",
+      "reason": "公义审判与受欺压者蒙保护的完整诗段。",
+      "originalGroupIndices": [
+        47
+      ],
+      "originalGroups": [
+        {
+          "index": 47,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              9,
+              9
+            ],
+            "end": [
+              9,
+              9
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-022:0",
+              "reviewFile": "clarke-01",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7555,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7556,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.18.1-6",
+      "topic": "adversity",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          18,
+          1
+        ],
+        "end": [
+          18,
+          6
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留赞美、危难及蒙垂听的连续诗段。",
+      "originalGroupIndices": [
+        48,
+        49
+      ],
+      "originalGroups": [
+        {
+          "index": 48,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              18,
+              2
+            ],
+            "end": [
+              18,
+              2
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-022:4",
+              "reviewFile": "clarke-01",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 49,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              18,
+              4
+            ],
+            "end": [
+              18,
+              6
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p517:25",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p524:24",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7606,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7607,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 7608,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7609,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.18.27-28",
+      "topic": "adversity",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          18,
+          27
+        ],
+        "end": [
+          18,
+          28
+        ]
+      },
+      "decision": "approved",
+      "reason": "拯救困苦与照明黑暗的诗句，保留诗人的见证语境。",
+      "originalGroupIndices": [
+        50
+      ],
+      "originalGroups": [
+        {
+          "index": 50,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              18,
+              27
+            ],
+            "end": [
+              18,
+              28
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-021:8",
+              "reviewFile": "clarke-03",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7616,
+            "rowIndices": [
+              2
+            ]
+          },
+          {
+            "cardId": 7617,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.22.11-24",
+      "topic": "adversity",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          22,
+          11
+        ],
+        "end": [
+          22,
+          24
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用忧伤主题已批准段落，保留祈求到赞美及垂听的转折。",
+      "originalGroupIndices": [
+        51
+      ],
+      "originalGroups": [
+        {
+          "index": 51,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              22,
+              24
+            ],
+            "end": [
+              22,
+              24
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-022:1",
+              "reviewFile": "clarke-01",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7644,
+            "rowIndices": [
+              2
+            ]
+          },
+          {
+            "cardId": 7645,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7646,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7647,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 7648,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 7649,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7650,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

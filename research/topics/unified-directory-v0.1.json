@@ -1,0 +1,3188 @@
+{
+  "status": "provisional editorial directory; not runtime",
+  "referencePolicy": "Stable topic IDs independent of language. Future approved references use book/chapter/verse ranges, never card indexes.",
+  "counts": {
+    "topics": 108,
+    "naveUnique": 106,
+    "clarkeUnique": 178,
+    "dual": 69,
+    "pending": 5
+  },
+  "topics": [
+    {
+      "id": "adversity",
+      "category": "life-circumstances",
+      "label": {
+        "zh": "患难与逆境"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "a-p468.12",
+          "proposal": "患难与逆境",
+          "action": "subset",
+          "status": "pending_context"
+        },
+        {
+          "source": "nave",
+          "id": "s-p2726.5",
+          "proposal": "苦难",
+          "action": "reselect",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-020",
+          "proposal": "患难与逆境",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-021",
+          "proposal": "患难与逆境",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-022",
+          "proposal": "患难与逆境",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-073",
+          "proposal": "患难与逆境",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-037",
+          "proposal": "患难与逆境",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "bereavement",
+      "category": "life-circumstances",
+      "label": {
+        "zh": "失去亲人"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "b-p610.4",
+          "proposal": "失去亲人",
+          "action": "reselect",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "anxiety",
+      "category": "life-circumstances",
+      "label": {
+        "zh": "忧虑"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "c-p239.4",
+          "proposal": "忧虑",
+          "action": "subset",
+          "status": "pending_context"
+        },
+        {
+          "source": "nave",
+          "id": "t-p1135.2",
+          "proposal": "忧虑与困难",
+          "action": "merge_candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "discouragement",
+      "category": "life-circumstances",
+      "label": {
+        "zh": "灰心"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "d-p677.2",
+          "proposal": "灰心",
+          "action": "subset",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "illness",
+      "category": "life-circumstances",
+      "label": {
+        "zh": "疾病中的陪伴"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "d-p836.2",
+          "proposal": "疾病中的陪伴",
+          "action": "reselect",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-008",
+          "proposal": "疾病中的陪伴",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-023",
+          "proposal": "疾病中的陪伴",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-024",
+          "proposal": "疾病中的陪伴",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "doubt",
+      "category": "life-circumstances",
+      "label": {
+        "zh": "疑惑"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "d-p1042.2",
+          "proposal": "疑惑",
+          "action": "subset",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "enemies",
+      "category": "life-circumstances",
+      "label": {
+        "zh": "与敌对者相处"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "e-p607.2",
+          "proposal": "与敌对者相处",
+          "action": "merge_candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-027",
+          "proposal": "与敌对者相处",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-028",
+          "proposal": "与敌对者相处",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "work",
+      "category": "life-circumstances",
+      "label": {
+        "zh": "劳作"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "l-p10.2",
+          "proposal": "劳作",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "sorrow",
+      "category": "life-circumstances",
+      "label": {
+        "zh": "忧伤"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "m-p1724.2",
+          "proposal": "哀伤",
+          "action": "merge_candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "nave",
+          "id": "s-p2305.2",
+          "proposal": "忧伤",
+          "action": "reselect",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "old-age",
+      "category": "life-circumstances",
+      "label": {
+        "zh": "年老与长寿"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "o-p295.2",
+          "proposal": "年老",
+          "action": "reselect",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-025",
+          "proposal": "年老与长寿",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-069",
+          "proposal": "年老与长寿",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "nave",
+          "id": "l-p599.2",
+          "proposal": "年老与长寿",
+          "action": "merge_candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-007",
+          "proposal": "年老与长寿",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "injustice",
+      "category": "life-circumstances",
+      "label": {
+        "zh": "遭受不公"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "o-p392.2",
+          "proposal": "遭受不公",
+          "action": "subset",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-029",
+          "proposal": "遭受不公",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-030",
+          "proposal": "遭受不公",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-031",
+          "proposal": "遭受不公",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "orphans-widows",
+      "category": "life-circumstances",
+      "label": {
+        "zh": "孤儿与寡妇"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "o-p426.3",
+          "proposal": "孤儿与寡妇",
+          "action": "merge_candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "nave",
+          "id": "w-p445.2",
+          "proposal": "孤儿与寡妇",
+          "action": "merge_candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-035",
+          "proposal": "孤儿与寡妇",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "persecution",
+      "category": "life-circumstances",
+      "label": {
+        "zh": "因信仰受逼迫"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "p-p516.2",
+          "proposal": "因信仰受逼迫",
+          "action": "subset",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-190",
+          "proposal": "因信仰受逼迫",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "poverty",
+      "category": "life-circumstances",
+      "label": {
+        "zh": "贫困与缺乏"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "p-p1057.2",
+          "proposal": "贫困与缺乏",
+          "action": "subset",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-034",
+          "proposal": "贫困与缺乏",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-004",
+          "proposal": "贫困与缺乏",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-005",
+          "proposal": "贫困与缺乏",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-026",
+          "proposal": "贫困与缺乏",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "loneliness",
+      "category": "life-circumstances",
+      "label": {
+        "zh": "孤独与漂泊"
+      },
+      "sources": [
+        {
+          "source": "clarke",
+          "id": "CL-033",
+          "proposal": "孤独与漂泊",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "comfort",
+      "category": "life-circumstances",
+      "label": {
+        "zh": "安慰"
+      },
+      "sources": [
+        {
+          "source": "clarke",
+          "id": "CL-098",
+          "proposal": "安慰",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-104",
+          "proposal": "安慰",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "brotherly-love",
+      "category": "relationships",
+      "label": {
+        "zh": "亲情与弟兄相爱"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "b-p1458.2",
+          "proposal": "亲情与弟兄相爱",
+          "action": "merge",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "children",
+      "category": "relationships",
+      "label": {
+        "zh": "子女"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "c-p670.2",
+          "proposal": "子女",
+          "action": "reselect",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-015",
+          "proposal": "子女",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-017",
+          "proposal": "子女",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-159",
+          "proposal": "子女（管教语境待审）",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-158",
+          "proposal": "子女",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "family",
+      "category": "relationships",
+      "label": {
+        "zh": "家庭"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "f-p270.2",
+          "proposal": "家庭",
+          "action": "reselect",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-018",
+          "proposal": "家庭",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "friendship",
+      "category": "relationships",
+      "label": {
+        "zh": "友谊"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "f-p898.2",
+          "proposal": "友谊",
+          "action": "merge",
+          "status": "pending_context"
+        },
+        {
+          "source": "nave",
+          "id": "f-p911.2",
+          "proposal": "友谊",
+          "action": "reselect",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-153",
+          "proposal": "友谊",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-154",
+          "proposal": "友谊",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "hospitality",
+      "category": "relationships",
+      "label": {
+        "zh": "接待与关怀"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "h-p1071.2",
+          "proposal": "接待与关怀",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-170",
+          "proposal": "接待与关怀",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "marriage",
+      "category": "relationships",
+      "label": {
+        "zh": "夫妻相处"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "h-p1219.2",
+          "proposal": "夫妻相处",
+          "action": "merge",
+          "status": "pending_context"
+        },
+        {
+          "source": "nave",
+          "id": "m-p330.2",
+          "proposal": "夫妻相处",
+          "action": "reselect",
+          "status": "pending_context"
+        },
+        {
+          "source": "nave",
+          "id": "w-p462.2",
+          "proposal": "夫妻相处",
+          "action": "merge",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-160",
+          "proposal": "夫妻相处（历史性别角色待审）",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "love",
+      "category": "relationships",
+      "label": {
+        "zh": "爱"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "l-p679.2",
+          "proposal": "爱",
+          "action": "reselect",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "parents",
+      "category": "relationships",
+      "label": {
+        "zh": "父母与亲情"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "m-p1694.4",
+          "proposal": "父母与亲情",
+          "action": "merge_candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "nave",
+          "id": "p-p99.2",
+          "proposal": "父母与亲情",
+          "action": "reselect",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-157",
+          "proposal": "父母与亲情",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "neighbor-love",
+      "category": "relationships",
+      "label": {
+        "zh": "爱邻舍"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "n-p213.2",
+          "proposal": "爱邻舍",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "forgiveness",
+      "category": "relationships",
+      "label": {
+        "zh": "饶恕与和解"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "r-p732.2",
+          "proposal": "饶恕与和解",
+          "action": "merge",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-174",
+          "proposal": "饶恕与和解",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "nave",
+          "id": "f-p783.1",
+          "proposal": "饶恕与赦免",
+          "action": "split",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "reconciliation",
+      "category": "relationships",
+      "label": {
+        "zh": "冲突与和解"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "s-p2664.2",
+          "proposal": "冲突与和解",
+          "action": "subset",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-167",
+          "proposal": "冲突与和解",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-173",
+          "proposal": "冲突与和解",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "unity",
+      "category": "relationships",
+      "label": {
+        "zh": "爱与合一"
+      },
+      "sources": [
+        {
+          "source": "clarke",
+          "id": "CL-166",
+          "proposal": "爱与合一",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-168",
+          "proposal": "爱与合一",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-199",
+          "proposal": "爱与合一（教会语境）",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-047",
+          "proposal": "爱与合一",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "anger",
+      "category": "virtues",
+      "label": {
+        "zh": "愤怒与克制"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "a-p1324.9",
+          "proposal": "愤怒与克制",
+          "action": "subset",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "kindness",
+      "category": "virtues",
+      "label": {
+        "zh": "恩慈"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "c-p571.2",
+          "proposal": "恩慈与宽容",
+          "action": "merge",
+          "status": "pending_context"
+        },
+        {
+          "source": "nave",
+          "id": "k-p82.2",
+          "proposal": "恩慈",
+          "action": "reselect",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-169",
+          "proposal": "恩慈与慷慨",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "contentment",
+      "category": "virtues",
+      "label": {
+        "zh": "知足"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "c-p1617.2",
+          "proposal": "知足",
+          "action": "reselect",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-183",
+          "proposal": "知足",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "courage",
+      "category": "virtues",
+      "label": {
+        "zh": "勇气"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "c-p1890.2",
+          "proposal": "勇气",
+          "action": "reselect",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-067",
+          "proposal": "勇气",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "diligence",
+      "category": "virtues",
+      "label": {
+        "zh": "勤勉"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "d-p743.2",
+          "proposal": "勤勉",
+          "action": "reselect",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-176",
+          "proposal": "勤勉",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "envy",
+      "category": "virtues",
+      "label": {
+        "zh": "嫉妒与知足"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "e-p660.2",
+          "proposal": "嫉妒与知足",
+          "action": "subset",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "faithfulness",
+      "category": "virtues",
+      "label": {
+        "zh": "忠信"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "f-p137.2",
+          "proposal": "忠信",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-161",
+          "proposal": "忠信",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-164",
+          "proposal": "忠信（事奉语境）",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-177",
+          "proposal": "忠信",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "integrity",
+      "category": "virtues",
+      "label": {
+        "zh": "诚实与正直"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "h-p965.2",
+          "proposal": "诚实与正直",
+          "action": "merge",
+          "status": "pending_context"
+        },
+        {
+          "source": "nave",
+          "id": "i-p458.2",
+          "proposal": "诚实与正直",
+          "action": "merge",
+          "status": "pending_context"
+        },
+        {
+          "source": "nave",
+          "id": "s-p1949.2",
+          "proposal": "诚实与正直",
+          "action": "merge",
+          "status": "pending_context"
+        },
+        {
+          "source": "nave",
+          "id": "t-p1189.2",
+          "proposal": "真理与诚实（分流待审）",
+          "action": "subset",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-127",
+          "proposal": "诚实与正直",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-179",
+          "proposal": "诚实与正直、公义",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-180",
+          "proposal": "真理与诚实",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-181",
+          "proposal": "诚实与正直",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "humility",
+      "category": "virtues",
+      "label": {
+        "zh": "谦卑"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "h-p1171.2",
+          "proposal": "谦卑",
+          "action": "reselect",
+          "status": "pending_context"
+        },
+        {
+          "source": "nave",
+          "id": "p-p1554.8",
+          "proposal": "骄傲与谦卑",
+          "action": "subset",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-188",
+          "proposal": "谦卑",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "justice",
+      "category": "virtues",
+      "label": {
+        "zh": "公义"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "j-p2226.2",
+          "proposal": "公义",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-179",
+          "proposal": "诚实与正直、公义",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "nave",
+          "id": "r-p903.2",
+          "proposal": "义与公义",
+          "action": "split",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "gentleness",
+      "category": "virtues",
+      "label": {
+        "zh": "温柔"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "m-p568.2",
+          "proposal": "温柔",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-071",
+          "proposal": "温柔",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-187",
+          "proposal": "温柔",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "mercy",
+      "category": "virtues",
+      "label": {
+        "zh": "怜悯"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "m-p670.3",
+          "proposal": "怜悯",
+          "action": "reselect",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-172",
+          "proposal": "怜悯",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "patience",
+      "category": "virtues",
+      "label": {
+        "zh": "忍耐"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "p-p215.3",
+          "proposal": "忍耐",
+          "action": "reselect",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-130",
+          "proposal": "忍耐与信靠",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-192",
+          "proposal": "忍耐（顺服语境待审）",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "perseverance",
+      "category": "virtues",
+      "label": {
+        "zh": "坚忍"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "p-p553.2",
+          "proposal": "坚忍",
+          "action": "reselect",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-072",
+          "proposal": "坚忍",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-193",
+          "proposal": "坚忍",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-194",
+          "proposal": "坚忍",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "purity",
+      "category": "virtues",
+      "label": {
+        "zh": "清心"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "p-p2183.2",
+          "proposal": "清心",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-175",
+          "proposal": "清心（贞洁语境待审）",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-198",
+          "proposal": "清心（末世语境待审）",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "selflessness",
+      "category": "virtues",
+      "label": {
+        "zh": "无私与关怀"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "s-p724.2",
+          "proposal": "无私与关怀",
+          "action": "merge",
+          "status": "pending_context"
+        },
+        {
+          "source": "nave",
+          "id": "u-p97.2",
+          "proposal": "无私与关怀",
+          "action": "merge",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "temperance",
+      "category": "virtues",
+      "label": {
+        "zh": "节制"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "t-p306.2",
+          "proposal": "节制",
+          "action": "reselect",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-178",
+          "proposal": "节制",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "wisdom",
+      "category": "virtues",
+      "label": {
+        "zh": "智慧"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "w-p608.2",
+          "proposal": "智慧",
+          "action": "reselect",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-055",
+          "proposal": "智慧",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-056",
+          "proposal": "智慧",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-138",
+          "proposal": "智慧",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-139",
+          "proposal": "智慧",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "speech",
+      "category": "virtues",
+      "label": {
+        "zh": "言语与智慧"
+      },
+      "sources": [
+        {
+          "source": "clarke",
+          "id": "CL-059",
+          "proposal": "言语与智慧",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-150",
+          "proposal": "言语与智慧",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-151",
+          "proposal": "言语与智慧",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "assurance",
+      "category": "faith",
+      "label": {
+        "zh": "信仰的确据"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "a-p2206.3",
+          "proposal": "信仰的确据",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "atonement",
+      "category": "faith",
+      "label": {
+        "zh": "赎罪"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "a-p2297.2",
+          "proposal": "赎罪",
+          "action": "subset",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-044",
+          "proposal": "赎罪与赦免",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "faith",
+      "category": "faith",
+      "label": {
+        "zh": "信心"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "f-p10.2",
+          "proposal": "信心",
+          "action": "reselect",
+          "status": "pending_context"
+        },
+        {
+          "source": "nave",
+          "id": "u-p7.2",
+          "proposal": "不信与信心",
+          "action": "subset",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-053",
+          "proposal": "信心",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-119",
+          "proposal": "信心",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "divine-forgiveness",
+      "category": "faith",
+      "label": {
+        "zh": "赦免"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "f-p783.1",
+          "proposal": "饶恕与赦免",
+          "action": "split",
+          "status": "pending_context"
+        },
+        {
+          "source": "nave",
+          "id": "s-p1839.2",
+          "proposal": "罪与赦免",
+          "action": "subset",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-040",
+          "proposal": "赦免",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-041",
+          "proposal": "赦免",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-042",
+          "proposal": "赦免",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-044",
+          "proposal": "赎罪与赦免",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "knowing-god",
+      "category": "faith",
+      "label": {
+        "zh": "认识神"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "g-p624.2",
+          "proposal": "认识神",
+          "action": "split",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-075",
+          "proposal": "认识神",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-140",
+          "proposal": "认识神与基督",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-076",
+          "proposal": "认识神",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-077",
+          "proposal": "认识神",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "gospel",
+      "category": "faith",
+      "label": {
+        "zh": "福音"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "g-p1000.4",
+          "proposal": "福音",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-195",
+          "proposal": "福音（教会语境）",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "grace",
+      "category": "faith",
+      "label": {
+        "zh": "恩典"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "g-p1169.5",
+          "proposal": "恩典",
+          "action": "reselect",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-086",
+          "proposal": "恩典",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-051",
+          "proposal": "恩典",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-060",
+          "proposal": "恩典",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-137",
+          "proposal": "恩典",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "holiness",
+      "category": "faith",
+      "label": {
+        "zh": "圣洁"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "h-p848.2",
+          "proposal": "圣洁",
+          "action": "subset",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-198",
+          "proposal": "圣洁与义",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "holy-spirit",
+      "category": "faith",
+      "label": {
+        "zh": "圣灵"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "h-p858.2",
+          "proposal": "圣灵",
+          "action": "subset",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-093",
+          "proposal": "圣灵",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-094",
+          "proposal": "圣灵",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "jesus-christ",
+      "category": "faith",
+      "label": {
+        "zh": "耶稣基督"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "j-p734.2",
+          "proposal": "耶稣基督",
+          "action": "split",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-085",
+          "proposal": "耶稣基督",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "justification",
+      "category": "faith",
+      "label": {
+        "zh": "称义"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "j-p2231.2",
+          "proposal": "称义",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "nave",
+          "id": "r-p903.2",
+          "proposal": "义与公义",
+          "action": "split",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-039",
+          "proposal": "称义",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-198",
+          "proposal": "圣洁与义",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "obedience",
+      "category": "faith",
+      "label": {
+        "zh": "顺服神"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "o-p88.2",
+          "proposal": "顺服神",
+          "action": "subset",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-125",
+          "proposal": "顺服神",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-126",
+          "proposal": "顺服基督",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "redemption",
+      "category": "faith",
+      "label": {
+        "zh": "救赎"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "r-p306.2",
+          "proposal": "救赎",
+          "action": "subset",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-087",
+          "proposal": "救赎",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-097",
+          "proposal": "救赎（圣灵语境）",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "rebirth",
+      "category": "faith",
+      "label": {
+        "zh": "重生"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "r-p348.3",
+          "proposal": "重生",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "repentance",
+      "category": "faith",
+      "label": {
+        "zh": "悔改"
+      },
+      "sources": [
+        {
+          "source": "clarke",
+          "id": "CL-123",
+          "proposal": "悔改",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "nave",
+          "id": "r-p483.2",
+          "proposal": "悔改",
+          "action": "subset",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-052",
+          "proposal": "悔改",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-121",
+          "proposal": "悔改",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-043",
+          "proposal": "悔改",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-189",
+          "proposal": "悔改与忧伤",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "resurrection",
+      "category": "faith",
+      "label": {
+        "zh": "复活"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "r-p672.3",
+          "proposal": "复活",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-110",
+          "proposal": "复活",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "salvation",
+      "category": "faith",
+      "label": {
+        "zh": "救恩"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "s-p125.2",
+          "proposal": "救恩",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-108",
+          "proposal": "救恩",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "sanctification",
+      "category": "faith",
+      "label": {
+        "zh": "成圣"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "s-p222.6",
+          "proposal": "成圣",
+          "action": "subset",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-050",
+          "proposal": "成圣",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-184",
+          "proposal": "罪与成圣",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "sin",
+      "category": "faith",
+      "label": {
+        "zh": "罪"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "s-p1839.2",
+          "proposal": "罪与赦免",
+          "action": "subset",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-184",
+          "proposal": "罪与成圣",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "scripture",
+      "category": "faith",
+      "label": {
+        "zh": "神的话语"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "w-p851.2",
+          "proposal": "神的话语",
+          "action": "subset",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-142",
+          "proposal": "神的话语",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-143",
+          "proposal": "神的话语",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-144",
+          "proposal": "神的话语",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "peace-with-god",
+      "category": "faith",
+      "label": {
+        "zh": "与神和好"
+      },
+      "sources": [
+        {
+          "source": "clarke",
+          "id": "CL-045",
+          "proposal": "与神和好",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "children-of-god",
+      "category": "faith",
+      "label": {
+        "zh": "神的儿女"
+      },
+      "sources": [
+        {
+          "source": "clarke",
+          "id": "CL-046",
+          "proposal": "神的儿女",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-096",
+          "proposal": "神的儿女",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "love-of-god",
+      "category": "faith",
+      "label": {
+        "zh": "神的爱"
+      },
+      "sources": [
+        {
+          "source": "clarke",
+          "id": "CL-079",
+          "proposal": "神的爱",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "love-of-christ",
+      "category": "faith",
+      "label": {
+        "zh": "基督的爱"
+      },
+      "sources": [
+        {
+          "source": "clarke",
+          "id": "CL-090",
+          "proposal": "基督的爱",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "mercy-of-god",
+      "category": "faith",
+      "label": {
+        "zh": "神的怜悯"
+      },
+      "sources": [
+        {
+          "source": "clarke",
+          "id": "CL-080",
+          "proposal": "神的怜悯",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "promises",
+      "category": "faith",
+      "label": {
+        "zh": "神的应许"
+      },
+      "sources": [
+        {
+          "source": "clarke",
+          "id": "CL-001",
+          "proposal": "神的应许",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-083",
+          "proposal": "神的应许",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-207",
+          "proposal": "神的应许",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "second-coming",
+      "category": "faith",
+      "label": {
+        "zh": "基督再来"
+      },
+      "sources": [
+        {
+          "source": "clarke",
+          "id": "CL-206",
+          "proposal": "基督再来",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "confession",
+      "category": "spiritual-life",
+      "label": {
+        "zh": "认罪"
+      },
+      "sources": [
+        {
+          "source": "clarke",
+          "id": "CL-124",
+          "proposal": "认罪",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "nave",
+          "id": "c-p1458.2",
+          "proposal": "认罪与承认基督",
+          "action": "split",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "confessing-christ",
+      "category": "spiritual-life",
+      "label": {
+        "zh": "承认基督"
+      },
+      "sources": [
+        {
+          "source": "clarke",
+          "id": "CL-120",
+          "proposal": "承认基督",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "nave",
+          "id": "c-p1458.2",
+          "proposal": "认罪与承认基督",
+          "action": "split",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "fasting",
+      "category": "spiritual-life",
+      "label": {
+        "zh": "禁食与祷告"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "f-p329.3",
+          "proposal": "禁食与祷告",
+          "action": "subset",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-146",
+          "proposal": "禁食与祷告",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-147",
+          "proposal": "禁食与祷告",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "fear-of-god",
+      "category": "spiritual-life",
+      "label": {
+        "zh": "敬畏神"
+      },
+      "sources": [
+        {
+          "source": "clarke",
+          "id": "CL-054",
+          "proposal": "敬畏神",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-131",
+          "proposal": "敬畏神",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "nave",
+          "id": "f-p411.2",
+          "proposal": "敬畏神",
+          "action": "merge_candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "nave",
+          "id": "r-p754.2",
+          "proposal": "敬畏神",
+          "action": "merge_candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "praise",
+      "category": "spiritual-life",
+      "label": {
+        "zh": "赞美与荣耀神"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "g-p498.2",
+          "proposal": "赞美与荣耀神",
+          "action": "merge_candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "nave",
+          "id": "p-p1266.2",
+          "proposal": "赞美",
+          "action": "reselect",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-132",
+          "proposal": "荣耀神",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-136",
+          "proposal": "赞美",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "intercession",
+      "category": "spiritual-life",
+      "label": {
+        "zh": "代祷"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "i-p496.2",
+          "proposal": "代祷",
+          "action": "reselect",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "meditation",
+      "category": "spiritual-life",
+      "label": {
+        "zh": "默想"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "m-p559.2",
+          "proposal": "默想",
+          "action": "reselect",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-145",
+          "proposal": "默想",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "prayer",
+      "category": "spiritual-life",
+      "label": {
+        "zh": "祷告"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "p-p1283.24",
+          "proposal": "祷告",
+          "action": "reselect",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-049",
+          "proposal": "祷告",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-095",
+          "proposal": "祷告",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-133",
+          "proposal": "祷告",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-135",
+          "proposal": "祷告",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "discipleship",
+      "category": "spiritual-life",
+      "label": {
+        "zh": "舍己与跟随基督"
+      },
+      "sources": [
+        {
+          "source": "clarke",
+          "id": "CL-141",
+          "proposal": "学习基督",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "nave",
+          "id": "s-p678.2",
+          "proposal": "舍己与跟随基督",
+          "action": "subset",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "temptation",
+      "category": "spiritual-life",
+      "label": {
+        "zh": "面对试探"
+      },
+      "sources": [
+        {
+          "source": "clarke",
+          "id": "CL-062",
+          "proposal": "胜过罪与试探",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "nave",
+          "id": "t-p482.2",
+          "proposal": "面对试探",
+          "action": "subset",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-063",
+          "proposal": "面对试探",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-064",
+          "proposal": "面对试探",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-065",
+          "proposal": "面对试探",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-066",
+          "proposal": "面对试探",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "gratitude",
+      "category": "spiritual-life",
+      "label": {
+        "zh": "感恩"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "t-p563.2",
+          "proposal": "感恩",
+          "action": "reselect",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "waiting",
+      "category": "spiritual-life",
+      "label": {
+        "zh": "等候神"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "w-p9.2",
+          "proposal": "等候神",
+          "action": "reselect",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-130",
+          "proposal": "等候神",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "watchfulness",
+      "category": "spiritual-life",
+      "label": {
+        "zh": "警醒"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "w-p212.2",
+          "proposal": "警醒",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-152",
+          "proposal": "警醒",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "worship",
+      "category": "spiritual-life",
+      "label": {
+        "zh": "敬拜"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "w-p966.2",
+          "proposal": "敬拜",
+          "action": "subset",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-061",
+          "proposal": "敬拜（礼仪语境）",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-171",
+          "proposal": "敬拜（事奉语境）",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "drawing-near",
+      "category": "spiritual-life",
+      "label": {
+        "zh": "亲近神"
+      },
+      "sources": [
+        {
+          "source": "clarke",
+          "id": "CL-048",
+          "proposal": "亲近神",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "seeking-god",
+      "category": "spiritual-life",
+      "label": {
+        "zh": "寻求神"
+      },
+      "sources": [
+        {
+          "source": "clarke",
+          "id": "CL-134",
+          "proposal": "寻求神",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "spiritual-growth",
+      "category": "spiritual-life",
+      "label": {
+        "zh": "属灵成长"
+      },
+      "sources": [
+        {
+          "source": "clarke",
+          "id": "CL-068",
+          "proposal": "属灵成长",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-070",
+          "proposal": "属灵成长",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-185",
+          "proposal": "属灵成长",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "presence-of-god",
+      "category": "spiritual-life",
+      "label": {
+        "zh": "神的同在"
+      },
+      "sources": [
+        {
+          "source": "clarke",
+          "id": "CL-117",
+          "proposal": "与神同在",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-078",
+          "proposal": "神的同在",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-084",
+          "proposal": "神的同在",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-092",
+          "proposal": "基督的同在",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "guidance",
+      "category": "spiritual-life",
+      "label": {
+        "zh": "神的引导"
+      },
+      "sources": [
+        {
+          "source": "clarke",
+          "id": "CL-011",
+          "proposal": "神的引导",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-057",
+          "proposal": "神的引导",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-058",
+          "proposal": "神的引导",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "protection",
+      "category": "spiritual-life",
+      "label": {
+        "zh": "神的保护"
+      },
+      "sources": [
+        {
+          "source": "clarke",
+          "id": "CL-009",
+          "proposal": "神的保护",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "help-of-god",
+      "category": "spiritual-life",
+      "label": {
+        "zh": "神的帮助"
+      },
+      "sources": [
+        {
+          "source": "clarke",
+          "id": "CL-082",
+          "proposal": "神的帮助",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-091",
+          "proposal": "神的帮助",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-081",
+          "proposal": "神的帮助",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "christ-intercession",
+      "category": "spiritual-life",
+      "label": {
+        "zh": "基督的代求"
+      },
+      "sources": [
+        {
+          "source": "clarke",
+          "id": "CL-089",
+          "proposal": "基督的代求",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "loving-god",
+      "category": "spiritual-life",
+      "label": {
+        "zh": "爱神"
+      },
+      "sources": [
+        {
+          "source": "clarke",
+          "id": "CL-128",
+          "proposal": "爱神",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "loving-christ",
+      "category": "spiritual-life",
+      "label": {
+        "zh": "爱基督"
+      },
+      "sources": [
+        {
+          "source": "clarke",
+          "id": "CL-129",
+          "proposal": "爱基督",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "blessing",
+      "category": "life-hope",
+      "label": {
+        "zh": "祝福"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "b-p997.3",
+          "proposal": "祝福",
+          "action": "reselect",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-002",
+          "proposal": "祝福",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-016",
+          "proposal": "祝福",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-013",
+          "proposal": "祝福（语境待审）",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-014",
+          "proposal": "祝福（语境待审）",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "death",
+      "category": "life-hope",
+      "label": {
+        "zh": "面对死亡"
+      },
+      "sources": [
+        {
+          "source": "clarke",
+          "id": "CL-038",
+          "proposal": "面对死亡",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-107",
+          "proposal": "面对死亡",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "nave",
+          "id": "d-p315.2",
+          "proposal": "面对死亡",
+          "action": "subset",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "gifts",
+      "category": "life-hope",
+      "label": {
+        "zh": "神的恩赐"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "g-p395.2",
+          "proposal": "神的恩赐",
+          "action": "subset",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "joy",
+      "category": "life-hope",
+      "label": {
+        "zh": "喜乐"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "h-p222.2",
+          "proposal": "喜乐",
+          "action": "merge_candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "nave",
+          "id": "j-p1996.2",
+          "proposal": "喜乐",
+          "action": "reselect",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-099",
+          "proposal": "喜乐",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-106",
+          "proposal": "喜乐",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-113",
+          "proposal": "喜乐（天家语境）",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "heaven",
+      "category": "life-hope",
+      "label": {
+        "zh": "天国与天家"
+      },
+      "sources": [
+        {
+          "source": "clarke",
+          "id": "CL-112",
+          "proposal": "天国与天家",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "nave",
+          "id": "h-p535.2",
+          "proposal": "天国与天家",
+          "action": "subset",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-111",
+          "proposal": "天家",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-114",
+          "proposal": "天家",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-115",
+          "proposal": "天国",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-116",
+          "proposal": "天家",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "hope",
+      "category": "life-hope",
+      "label": {
+        "zh": "盼望"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "h-p992.2",
+          "proposal": "盼望",
+          "action": "reselect",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-105",
+          "proposal": "盼望",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "eternal-life",
+      "category": "life-hope",
+      "label": {
+        "zh": "永生"
+      },
+      "sources": [
+        {
+          "source": "clarke",
+          "id": "CL-109",
+          "proposal": "永生",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "nave",
+          "id": "i-p131.3",
+          "proposal": "永生",
+          "action": "merge_candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "nave",
+          "id": "l-p481.2",
+          "proposal": "生命与永生",
+          "action": "split",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-118",
+          "proposal": "永生",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "life",
+      "category": "life-hope",
+      "label": {
+        "zh": "生命"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "l-p481.2",
+          "proposal": "生命与永生",
+          "action": "split",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-088",
+          "proposal": "生命",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "peace",
+      "category": "life-hope",
+      "label": {
+        "zh": "平安"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "p-p374.2",
+          "proposal": "平安",
+          "action": "reselect",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-010",
+          "proposal": "平安",
+          "action": "candidate",
+          "status": "pending_context"
+        },
+        {
+          "source": "clarke",
+          "id": "CL-103",
+          "proposal": "平安",
+          "action": "candidate",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    },
+    {
+      "id": "rest",
+      "category": "life-hope",
+      "label": {
+        "zh": "安息"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "r-p658.2",
+          "proposal": "安息",
+          "action": "reselect",
+          "status": "pending_context"
+        }
+      ],
+      "status": "candidate_pending_context"
+    }
+  ],
+  "pending": [
+    {
+      "source": "clarke",
+      "id": "CL-006",
+      "reason": "requires editorial routing"
+    },
+    {
+      "source": "clarke",
+      "id": "CL-102",
+      "reason": "requires editorial routing"
+    },
+    {
+      "source": "clarke",
+      "id": "CL-200",
+      "reason": "requires editorial routing"
+    },
+    {
+      "source": "clarke",
+      "id": "CL-036",
+      "proposal": "未育与盼望（待审）",
+      "reason": "requires editorial routing"
+    },
+    {
+      "source": "clarke",
+      "id": "CL-012",
+      "proposal": "尊荣（语境待审）",
+      "reason": "requires editorial routing"
+    }
+  ],
+  "unusedTopicIds": []
+}

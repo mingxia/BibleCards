@@ -1,0 +1,1732 @@
+{
+  "schemaVersion": 1,
+  "status": "reviewed_batch_not_runtime",
+  "sourceCommit": "6aac348d1b4b556c0cc776d7138513e248c47a64",
+  "bibleBlobSha": "1bcc9a9a6b76061ad5052bc5849900b8af442a4d",
+  "indexBase": 0,
+  "reviewScope": "第五批：14条Clarke非连续引用及相关全局候选的中文上下文审核",
+  "counts": {
+    "pendingReferences": 14,
+    "originalGroups": 15,
+    "overlapPairs": 0,
+    "approvedPassages": 21,
+    "reusedTopicRelations": 3,
+    "uniqueNewPassages": 18
+  },
+  "entries": [
+    {
+      "id": "PSA.37.23-24",
+      "topic": "adversity",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          37,
+          23
+        ],
+        "end": [
+          37,
+          24
+        ]
+      },
+      "decision": "approved",
+      "reason": "义人脚步及跌倒后蒙扶持，完整诗句。",
+      "pendingReferenceIndex": 0,
+      "pendingSource": {
+        "topic": "adversity",
+        "provenance": {
+          "id": "clarke:CL-022:3",
+          "reviewFile": "clarke-01",
+          "referenceIndex": 0
+        },
+        "reference": {
+          "raw": "Psalm 37:24, 39",
+          "book": "PSA",
+          "chapter": 37,
+          "verses": [
+            24,
+            39
+          ],
+          "missing": []
+        }
+      },
+      "originalGroupIndices": [
+        58,
+        59
+      ],
+      "originalGroups": [
+        {
+          "index": 58,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              37,
+              23
+            ],
+            "end": [
+              37,
+              23
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:29",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 59,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              37,
+              24
+            ],
+            "end": [
+              37,
+              24
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:30",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7762,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.37.39-40",
+      "topic": "adversity",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          37,
+          39
+        ],
+        "end": [
+          37,
+          40
+        ]
+      },
+      "decision": "approved",
+      "reason": "患难中的避难与拯救，完整诗段。",
+      "pendingReferenceIndex": 0,
+      "pendingSource": {
+        "topic": "adversity",
+        "provenance": {
+          "id": "clarke:CL-022:3",
+          "reviewFile": "clarke-01",
+          "referenceIndex": 0
+        },
+        "reference": {
+          "raw": "Psalm 37:24, 39",
+          "book": "PSA",
+          "chapter": 37,
+          "verses": [
+            24,
+            39
+          ],
+          "missing": []
+        }
+      },
+      "originalGroupIndices": [],
+      "originalGroups": [],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7770,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.27.10-10",
+      "topic": "loneliness",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          27,
+          10
+        ],
+        "end": [
+          27,
+          10
+        ]
+      },
+      "decision": "approved",
+      "reason": "父母离弃与神收留的独立对照。",
+      "pendingReferenceIndex": 1,
+      "pendingSource": {
+        "topic": "loneliness",
+        "provenance": {
+          "id": "clarke:CL-022:2",
+          "reviewFile": "clarke-01",
+          "referenceIndex": 0
+        },
+        "reference": {
+          "raw": "Psalm 27:10, 14",
+          "book": "PSA",
+          "chapter": 27,
+          "verses": [
+            10,
+            14
+          ],
+          "missing": []
+        }
+      },
+      "originalGroupIndices": [
+        449
+      ],
+      "originalGroups": [
+        {
+          "index": 449,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              27,
+              10
+            ],
+            "end": [
+              27,
+              10
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p426.3:o-p427:21",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7681,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.27.13-14",
+      "topic": "loneliness",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          27,
+          13
+        ],
+        "end": [
+          27,
+          14
+        ]
+      },
+      "decision": "approved",
+      "reason": "补足等候与壮胆的信心前提。",
+      "pendingReferenceIndex": 1,
+      "pendingSource": {
+        "topic": "loneliness",
+        "provenance": {
+          "id": "clarke:CL-022:2",
+          "reviewFile": "clarke-01",
+          "referenceIndex": 0
+        },
+        "reference": {
+          "raw": "Psalm 27:10, 14",
+          "book": "PSA",
+          "chapter": 27,
+          "verses": [
+            10,
+            14
+          ],
+          "missing": []
+        }
+      },
+      "originalGroupIndices": [],
+      "originalGroups": [],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7683,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JHN.14.15-18",
+      "topic": "comfort",
+      "reference": {
+        "book": "JHN",
+        "start": [
+          14,
+          15
+        ],
+        "end": [
+          14,
+          18
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留爱与遵守命令的前提、圣灵同在及不被撇弃。",
+      "pendingReferenceIndex": 2,
+      "pendingSource": {
+        "topic": "comfort",
+        "provenance": {
+          "id": "clarke:CL-098:0",
+          "reviewFile": "clarke-01",
+          "referenceIndex": 0
+        },
+        "reference": {
+          "raw": "John 14:16, 18",
+          "book": "JHN",
+          "chapter": 14,
+          "verses": [
+            16,
+            18
+          ],
+          "missing": []
+        }
+      },
+      "originalGroupIndices": [
+        190
+      ],
+      "originalGroups": [
+        {
+          "index": 190,
+          "reference": {
+            "book": "JHN",
+            "start": [
+              14,
+              18
+            ],
+            "end": [
+              14,
+              18
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-104:1",
+              "reviewFile": "clarke-01",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p534:123",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14019,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 14020,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MAT.6.25-34",
+      "topic": "anxiety",
+      "reference": {
+        "book": "MAT",
+        "start": [
+          6,
+          25
+        ],
+        "end": [
+          6,
+          34
+        ]
+      },
+      "decision": "reuse_approved",
+      "reason": "复用第一轮已批准的完整教导，不新增重复关系。",
+      "pendingReferenceIndex": 3,
+      "pendingSource": {
+        "topic": "anxiety",
+        "provenance": {
+          "id": "clarke:CL-005:0",
+          "reviewFile": "clarke-02",
+          "referenceIndex": 0
+        },
+        "reference": {
+          "raw": "Matthew 6:25, 30, 31, 32",
+          "book": "MAT",
+          "chapter": 6,
+          "verses": [
+            25,
+            30,
+            31,
+            32
+          ],
+          "missing": []
+        }
+      },
+      "originalGroupIndices": [],
+      "originalGroups": [],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 12517,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 12518,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 12519,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 12520,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 12521,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PRO.3.1-2",
+      "topic": "old-age",
+      "reference": {
+        "book": "PRO",
+        "start": [
+          3,
+          1
+        ],
+        "end": [
+          3,
+          2
+        ]
+      },
+      "decision": "approved",
+      "reason": "长寿与谨守诫命的智慧文学教导，不作为保证寿命的应许。",
+      "pendingReferenceIndex": 4,
+      "pendingSource": {
+        "topic": "old-age",
+        "provenance": {
+          "id": "clarke:CL-007:5",
+          "reviewFile": "clarke-02",
+          "referenceIndex": 0
+        },
+        "reference": {
+          "raw": "Proverbs 3:2, 16",
+          "book": "PRO",
+          "chapter": 3,
+          "verses": [
+            2,
+            16
+          ],
+          "missing": []
+        }
+      },
+      "originalGroupIndices": [],
+      "originalGroups": [],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8559,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PRO.3.13-18",
+      "topic": "old-age",
+      "reference": {
+        "book": "PRO",
+        "start": [
+          3,
+          13
+        ],
+        "end": [
+          3,
+          18
+        ]
+      },
+      "decision": "approved",
+      "reason": "补足智慧的主语及长寿、平安的完整论述；年老主题次级关联。",
+      "pendingReferenceIndex": 4,
+      "pendingSource": {
+        "topic": "old-age",
+        "provenance": {
+          "id": "clarke:CL-007:5",
+          "reviewFile": "clarke-02",
+          "referenceIndex": 0
+        },
+        "reference": {
+          "raw": "Proverbs 3:2, 16",
+          "book": "PRO",
+          "chapter": 3,
+          "verses": [
+            2,
+            16
+          ],
+          "missing": []
+        }
+      },
+      "originalGroupIndices": [],
+      "originalGroups": [],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8564,
+            "rowIndices": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "cardId": 8565,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.72.1-4",
+      "topic": "injustice",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          72,
+          1
+        ],
+        "end": [
+          72,
+          4
+        ]
+      },
+      "decision": "approved",
+      "reason": "王的公义审判及保护弱者的祈愿，补足主语。",
+      "pendingReferenceIndex": 5,
+      "pendingSource": {
+        "topic": "injustice",
+        "provenance": {
+          "id": "clarke:CL-029:3",
+          "reviewFile": "clarke-02",
+          "referenceIndex": 0
+        },
+        "reference": {
+          "raw": "Psalm 72:4, 14",
+          "book": "PSA",
+          "chapter": 72,
+          "verses": [
+            4,
+            14
+          ],
+          "missing": []
+        }
+      },
+      "originalGroupIndices": [
+        387
+      ],
+      "originalGroups": [
+        {
+          "index": 387,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              72,
+              4
+            ],
+            "end": [
+              72,
+              4
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p392.2:o-p395:1",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8006,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 8007,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.72.12-14",
+      "topic": "injustice",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          72,
+          12
+        ],
+        "end": [
+          72,
+          14
+        ]
+      },
+      "decision": "approved",
+      "reason": "王搭救贫困者脱离欺压，完整诗段。",
+      "pendingReferenceIndex": 5,
+      "pendingSource": {
+        "topic": "injustice",
+        "provenance": {
+          "id": "clarke:CL-029:3",
+          "reviewFile": "clarke-02",
+          "referenceIndex": 0
+        },
+        "reference": {
+          "raw": "Psalm 72:4, 14",
+          "book": "PSA",
+          "chapter": 72,
+          "verses": [
+            4,
+            14
+          ],
+          "missing": []
+        }
+      },
+      "originalGroupIndices": [
+        388
+      ],
+      "originalGroups": [
+        {
+          "index": 388,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              72,
+              14
+            ],
+            "end": [
+              72,
+              14
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p392.2:o-p395:2",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8010,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.72.1-4",
+      "topic": "poverty",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          72,
+          1
+        ],
+        "end": [
+          72,
+          4
+        ]
+      },
+      "decision": "approved",
+      "reason": "公义王权保护困苦人；与不公主题共享。",
+      "pendingReferenceIndex": 6,
+      "pendingSource": {
+        "topic": "poverty",
+        "provenance": {
+          "id": "clarke:CL-034:5",
+          "reviewFile": "clarke-02",
+          "referenceIndex": 0
+        },
+        "reference": {
+          "raw": "Psalm 72:2, 12, 13",
+          "book": "PSA",
+          "chapter": 72,
+          "verses": [
+            2,
+            12,
+            13
+          ],
+          "missing": []
+        }
+      },
+      "originalGroupIndices": [],
+      "originalGroups": [],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8006,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 8007,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.72.12-14",
+      "topic": "poverty",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          72,
+          12
+        ],
+        "end": [
+          72,
+          14
+        ]
+      },
+      "decision": "approved",
+      "reason": "怜恤贫困者及拯救性命；与不公主题共享。",
+      "pendingReferenceIndex": 6,
+      "pendingSource": {
+        "topic": "poverty",
+        "provenance": {
+          "id": "clarke:CL-034:5",
+          "reviewFile": "clarke-02",
+          "referenceIndex": 0
+        },
+        "reference": {
+          "raw": "Psalm 72:2, 12, 13",
+          "book": "PSA",
+          "chapter": 72,
+          "verses": [
+            2,
+            12,
+            13
+          ],
+          "missing": []
+        }
+      },
+      "originalGroupIndices": [
+        760
+      ],
+      "originalGroups": [
+        {
+          "index": 760,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              72,
+              12
+            ],
+            "end": [
+              72,
+              14
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1078:19",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8010,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.10.14-14",
+      "topic": "orphans-widows",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          10,
+          14
+        ],
+        "end": [
+          10,
+          14
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留神看见奸恶及帮助孤儿的完整经节。",
+      "pendingReferenceIndex": 7,
+      "pendingSource": {
+        "topic": "orphans-widows",
+        "provenance": {
+          "id": "clarke:CL-035:2",
+          "reviewFile": "clarke-02",
+          "referenceIndex": 0
+        },
+        "reference": {
+          "raw": "Psalm 10:14, 18",
+          "book": "PSA",
+          "chapter": 10,
+          "verses": [
+            14,
+            18
+          ],
+          "missing": []
+        }
+      },
+      "originalGroupIndices": [
+        544
+      ],
+      "originalGroups": [
+        {
+          "index": 544,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              10,
+              14
+            ],
+            "end": [
+              10,
+              14
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p426.3:o-p427:18",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7569,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.10.17-18",
+      "topic": "orphans-widows",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          10,
+          17
+        ],
+        "end": [
+          10,
+          18
+        ]
+      },
+      "decision": "approved",
+      "reason": "祷告蒙垂听及为孤儿伸冤，完整句子。",
+      "pendingReferenceIndex": 7,
+      "pendingSource": {
+        "topic": "orphans-widows",
+        "provenance": {
+          "id": "clarke:CL-035:2",
+          "reviewFile": "clarke-02",
+          "referenceIndex": 0
+        },
+        "reference": {
+          "raw": "Psalm 10:14, 18",
+          "book": "PSA",
+          "chapter": 10,
+          "verses": [
+            14,
+            18
+          ],
+          "missing": []
+        }
+      },
+      "originalGroupIndices": [],
+      "originalGroups": [],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7571,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.37.32-33",
+      "topic": "enemies",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          37,
+          32
+        ],
+        "end": [
+          37,
+          33
+        ]
+      },
+      "decision": "approved",
+      "reason": "恶人窥探与神不撇弃的对照，诗歌语境。",
+      "pendingReferenceIndex": 8,
+      "pendingSource": {
+        "topic": "enemies",
+        "provenance": {
+          "id": "clarke:CL-028:5",
+          "reviewFile": "clarke-03",
+          "referenceIndex": 0
+        },
+        "reference": {
+          "raw": "Psalm 37:32, 33, 40",
+          "book": "PSA",
+          "chapter": 37,
+          "verses": [
+            32,
+            33,
+            40
+          ],
+          "missing": []
+        }
+      },
+      "originalGroupIndices": [],
+      "originalGroups": [],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7766,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.37.39-40",
+      "topic": "enemies",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          37,
+          39
+        ],
+        "end": [
+          37,
+          40
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用同一经文实体，新增敌人主题关联。",
+      "pendingReferenceIndex": 8,
+      "pendingSource": {
+        "topic": "enemies",
+        "provenance": {
+          "id": "clarke:CL-028:5",
+          "reviewFile": "clarke-03",
+          "referenceIndex": 0
+        },
+        "reference": {
+          "raw": "Psalm 37:32, 33, 40",
+          "book": "PSA",
+          "chapter": 37,
+          "verses": [
+            32,
+            33,
+            40
+          ],
+          "missing": []
+        }
+      },
+      "originalGroupIndices": [],
+      "originalGroups": [],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7770,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JAS.1.2-4",
+      "topic": "perseverance",
+      "reference": {
+        "book": "JAS",
+        "start": [
+          1,
+          2
+        ],
+        "end": [
+          1,
+          4
+        ]
+      },
+      "decision": "approved",
+      "reason": "试炼、信心与忍耐的完整递进。",
+      "pendingReferenceIndex": 9,
+      "pendingSource": {
+        "topic": "perseverance",
+        "provenance": {
+          "id": "clarke:CL-073:16",
+          "reviewFile": "clarke-03",
+          "referenceIndex": 0
+        },
+        "reference": {
+          "raw": "James 1:3, 12",
+          "book": "JAS",
+          "chapter": 1,
+          "verses": [
+            3,
+            12
+          ],
+          "missing": []
+        }
+      },
+      "originalGroupIndices": [
+        723
+      ],
+      "originalGroups": [
+        {
+          "index": 723,
+          "reference": {
+            "book": "JAS",
+            "start": [
+              1,
+              2
+            ],
+            "end": [
+              1,
+              4
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p523:42",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15785,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JAS.1.12-12",
+      "topic": "perseverance",
+      "reference": {
+        "book": "JAS",
+        "start": [
+          1,
+          12
+        ],
+        "end": [
+          1,
+          12
+        ]
+      },
+      "decision": "approved",
+      "reason": "独立福语，保留爱主的前提。",
+      "pendingReferenceIndex": 9,
+      "pendingSource": {
+        "topic": "perseverance",
+        "provenance": {
+          "id": "clarke:CL-073:16",
+          "reviewFile": "clarke-03",
+          "referenceIndex": 0
+        },
+        "reference": {
+          "raw": "James 1:3, 12",
+          "book": "JAS",
+          "chapter": 1,
+          "verses": [
+            3,
+            12
+          ],
+          "missing": []
+        }
+      },
+      "originalGroupIndices": [
+        724
+      ],
+      "originalGroups": [
+        {
+          "index": 724,
+          "reference": {
+            "book": "JAS",
+            "start": [
+              1,
+              12
+            ],
+            "end": [
+              1,
+              12
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p523:43",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p534:163",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15789,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.119.65-72",
+      "topic": "spiritual-growth",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          119,
+          65
+        ],
+        "end": [
+          119,
+          72
+        ]
+      },
+      "decision": "approved",
+      "reason": "完整八节诗段，保留学习律例与受苦的个人见证。",
+      "pendingReferenceIndex": 10,
+      "pendingSource": {
+        "topic": "spiritual-growth",
+        "provenance": {
+          "id": "clarke:CL-073:5",
+          "reviewFile": "clarke-03",
+          "referenceIndex": 0
+        },
+        "reference": {
+          "raw": "Psalm 119:67, 71, 75",
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            67,
+            71,
+            75
+          ],
+          "missing": []
+        }
+      },
+      "originalGroupIndices": [
+        930,
+        931
+      ],
+      "originalGroups": [
+        {
+          "index": 930,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              119,
+              67
+            ],
+            "end": [
+              119,
+              67
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p524:28",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 931,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              119,
+              71
+            ],
+            "end": [
+              119,
+              71
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p524:29",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p537:19",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8380,
+            "rowIndices": [
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 8381,
+            "rowIndices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 8382,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.119.73-77",
+      "topic": "spiritual-growth",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          119,
+          73
+        ],
+        "end": [
+          119,
+          77
+        ]
+      },
+      "decision": "approved",
+      "reason": "补足求悟性、盼望与慈爱安慰，避免孤立受苦句。",
+      "pendingReferenceIndex": 10,
+      "pendingSource": {
+        "topic": "spiritual-growth",
+        "provenance": {
+          "id": "clarke:CL-073:5",
+          "reviewFile": "clarke-03",
+          "referenceIndex": 0
+        },
+        "reference": {
+          "raw": "Psalm 119:67, 71, 75",
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            67,
+            71,
+            75
+          ],
+          "missing": []
+        }
+      },
+      "originalGroupIndices": [],
+      "originalGroups": [],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8382,
+            "rowIndices": [
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 8383,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEB.12.5-11",
+      "topic": "spiritual-growth",
+      "reference": {
+        "book": "HEB",
+        "start": [
+          12,
+          5
+        ],
+        "end": [
+          12,
+          11
+        ]
+      },
+      "decision": "reuse_approved",
+      "reason": "复用第四轮已批准的完整管教论述，不重复主题关联。",
+      "pendingReferenceIndex": 11,
+      "pendingSource": {
+        "topic": "spiritual-growth",
+        "provenance": {
+          "id": "clarke:CL-073:17",
+          "reviewFile": "clarke-03",
+          "referenceIndex": 0
+        },
+        "reference": {
+          "raw": "Hebrews 12:6, 7, 10, 11",
+          "book": "HEB",
+          "chapter": 12,
+          "verses": [
+            6,
+            7,
+            10,
+            11
+          ],
+          "missing": []
+        }
+      },
+      "originalGroupIndices": [],
+      "originalGroups": [],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15757,
+            "rowIndices": [
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 15758,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15759,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15760,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ROM.8.15-25",
+      "topic": "persecution",
+      "reference": {
+        "book": "ROM",
+        "start": [
+          8,
+          15
+        ],
+        "end": [
+          8,
+          25
+        ]
+      },
+      "decision": "reuse_approved",
+      "reason": "复用第三轮已批准的儿女身份与苦难盼望段落。",
+      "pendingReferenceIndex": 12,
+      "pendingSource": {
+        "topic": "persecution",
+        "provenance": {
+          "id": "clarke:CL-190:4",
+          "reviewFile": "clarke-03",
+          "referenceIndex": 0
+        },
+        "reference": {
+          "raw": "Romans 8:17, 35-37",
+          "book": "ROM",
+          "chapter": 8,
+          "verses": [
+            17,
+            35,
+            36,
+            37
+          ],
+          "missing": []
+        }
+      },
+      "originalGroupIndices": [],
+      "originalGroups": [],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14740,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 14741,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 14742,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 14743,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 14744,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 14745,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ROM.8.35-39",
+      "topic": "persecution",
+      "reference": {
+        "book": "ROM",
+        "start": [
+          8,
+          35
+        ],
+        "end": [
+          8,
+          39
+        ]
+      },
+      "decision": "approved",
+      "reason": "补足不与基督之爱隔绝的完整结论。",
+      "pendingReferenceIndex": 12,
+      "pendingSource": {
+        "topic": "persecution",
+        "provenance": {
+          "id": "clarke:CL-190:4",
+          "reviewFile": "clarke-03",
+          "referenceIndex": 0
+        },
+        "reference": {
+          "raw": "Romans 8:17, 35-37",
+          "book": "ROM",
+          "chapter": 8,
+          "verses": [
+            17,
+            35,
+            36,
+            37
+          ],
+          "missing": []
+        }
+      },
+      "originalGroupIndices": [],
+      "originalGroups": [],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14751,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 14752,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 14753,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "1PE.3.13-17",
+      "topic": "persecution",
+      "reference": {
+        "book": "1PE",
+        "start": [
+          3,
+          13
+        ],
+        "end": [
+          3,
+          17
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留行善、为义受苦、温柔回应及良心的完整劝勉。",
+      "pendingReferenceIndex": 13,
+      "pendingSource": {
+        "topic": "persecution",
+        "provenance": {
+          "id": "clarke:CL-190:6",
+          "reviewFile": "clarke-03",
+          "referenceIndex": 0
+        },
+        "reference": {
+          "raw": "1Peter 3:14, 17",
+          "book": "1PE",
+          "chapter": 3,
+          "verses": [
+            14,
+            17
+          ],
+          "missing": []
+        }
+      },
+      "originalGroupIndices": [
+        560,
+        561,
+        562
+      ],
+      "originalGroups": [
+        {
+          "index": 560,
+          "reference": {
+            "book": "1PE",
+            "start": [
+              3,
+              14
+            ],
+            "end": [
+              3,
+              14
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:115",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 561,
+          "reference": {
+            "book": "1PE",
+            "start": [
+              3,
+              16
+            ],
+            "end": [
+              3,
+              16
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:116",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 562,
+          "reference": {
+            "book": "1PE",
+            "start": [
+              3,
+              17
+            ],
+            "end": [
+              3,
+              17
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:117",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15875,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 15876,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,3236 @@
+{
+  "schemaVersion": 1,
+  "status": "reviewed_batch_not_runtime",
+  "sourceCommit": "6aac348d1b4b556c0cc776d7138513e248c47a64",
+  "bibleBlobSha": "1bcc9a9a6b76061ad5052bc5849900b8af442a4d",
+  "indexBase": 0,
+  "reviewScope": "第十三批：不公正收尾、正直、代祷、公义59组尚未审核候选（384–444，跳过387–388）",
+  "counts": {
+    "originalGroups": 59,
+    "overlapPairs": 0,
+    "approvedPassages": 48,
+    "reusedTopicRelations": 0
+  },
+  "entries": [
+    {
+      "id": "PSA.37.12-17",
+      "topic": "injustice",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          37,
+          12
+        ],
+        "end": [
+          37,
+          17
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留恶人谋害困苦者与神扶持义人的对照。",
+      "originalGroupIndices": [
+        384
+      ],
+      "originalGroups": [
+        {
+          "index": 384,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              37,
+              14
+            ],
+            "end": [
+              37,
+              14
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1099:9",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7756,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7757,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7758,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.57.1-11",
+      "topic": "injustice",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          57,
+          1
+        ],
+        "end": [
+          57,
+          11
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用仇敌主题整首投靠与赞美诗。",
+      "originalGroupIndices": [
+        385
+      ],
+      "originalGroups": [
+        {
+          "index": 385,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              57,
+              3
+            ],
+            "end": [
+              57,
+              3
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-030:4",
+              "reviewFile": "clarke-02",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7900,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7901,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 7902,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 7903,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 7904,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 7905,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 7906,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.62.9-12",
+      "topic": "injustice",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          62,
+          9
+        ],
+        "end": [
+          62,
+          12
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留不倚仗身份、抢夺或财宝及神公义的依据。",
+      "originalGroupIndices": [
+        386
+      ],
+      "originalGroups": [
+        {
+          "index": 386,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              62,
+              10
+            ],
+            "end": [
+              62,
+              10
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p392.2:o-p403:10",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7935,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7936,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.74.18-23",
+      "topic": "injustice",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          74,
+          18
+        ],
+        "end": [
+          74,
+          23
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留集体受难中求神顾念盟约与保护受压者的祈求。",
+      "originalGroupIndices": [
+        389
+      ],
+      "originalGroups": [
+        {
+          "index": 389,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              74,
+              21
+            ],
+            "end": [
+              74,
+              21
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p392.2:o-p403:11",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8031,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 8032,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 8033,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.94.3-10",
+      "topic": "injustice",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          94,
+          3
+        ],
+        "end": [
+          94,
+          10
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留对欺压寡妇孤儿寄居者的哀诉与神看见的回应。",
+      "originalGroupIndices": [
+        390
+      ],
+      "originalGroups": [
+        {
+          "index": 390,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              94,
+              6
+            ],
+            "end": [
+              94,
+              6
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p426.3:o-p427:24",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:w-p445.2:w-p452:17",
+              "reviewFile": "nave-a4-part2",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8182,
+            "rowIndices": [
+              2
+            ]
+          },
+          {
+            "cardId": 8183,
+            "rowIndices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 8184,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.109.30-31",
+      "topic": "injustice",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          109,
+          30
+        ],
+        "end": [
+          109,
+          31
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留为穷乏人获救而称谢的诗篇结尾。",
+      "originalGroupIndices": [
+        391
+      ],
+      "originalGroups": [
+        {
+          "index": 391,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              109,
+              31
+            ],
+            "end": [
+              109,
+              31
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-029:4",
+              "reviewFile": "clarke-02",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8314,
+            "rowIndices": [
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.119.132-136",
+      "topic": "injustice",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          119,
+          132
+        ],
+        "end": [
+          119,
+          136
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留求脱离欺压与遵行训词的连续祈求。",
+      "originalGroupIndices": [
+        392
+      ],
+      "originalGroups": [
+        {
+          "index": 392,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              119,
+              134
+            ],
+            "end": [
+              119,
+              134
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p392.2:o-p403:12",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8398,
+            "rowIndices": [
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 8399,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.146.5-10",
+      "topic": "injustice",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          146,
+          5
+        ],
+        "end": [
+          146,
+          10
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用灰心和盼望主题中创造主为受屈者伸冤的诗段。",
+      "originalGroupIndices": [
+        393
+      ],
+      "originalGroups": [
+        {
+          "index": 393,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              146,
+              7
+            ],
+            "end": [
+              146,
+              7
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-029:5",
+              "reviewFile": "clarke-02",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8519,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 8520,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 8521,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PRO.19.1-1",
+      "topic": "integrity",
+      "reference": {
+        "book": "PRO",
+        "start": [
+          19,
+          1
+        ],
+        "end": [
+          19,
+          1
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留纯正品格胜于财富的独立格言。",
+      "originalGroupIndices": [
+        394
+      ],
+      "originalGroups": [
+        {
+          "index": 394,
+          "reference": {
+            "book": "PRO",
+            "start": [
+              19,
+              1
+            ],
+            "end": [
+              19,
+              1
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1068:24",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8697,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PRO.28.6-6",
+      "topic": "integrity",
+      "reference": {
+        "book": "PRO",
+        "start": [
+          28,
+          6
+        ],
+        "end": [
+          28,
+          6
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留贫富与行为纯正的对照格言。",
+      "originalGroupIndices": [
+        395
+      ],
+      "originalGroups": [
+        {
+          "index": 395,
+          "reference": {
+            "book": "PRO",
+            "start": [
+              28,
+              6
+            ],
+            "end": [
+              28,
+              6
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1068:34",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8792,
+            "rowIndices": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ACT.4.29-31",
+      "topic": "intercession",
+      "reference": {
+        "book": "ACT",
+        "start": [
+          4,
+          29
+        ],
+        "end": [
+          4,
+          31
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留教会面对恐吓时共同祈求及其叙事回应，29至30节为合并文本行。",
+      "originalGroupIndices": [
+        396,
+        397
+      ],
+      "originalGroups": [
+        {
+          "index": 396,
+          "reference": {
+            "book": "ACT",
+            "start": [
+              4,
+              29
+            ],
+            "end": [
+              4,
+              29
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:205",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 397,
+          "reference": {
+            "book": "ACT",
+            "start": [
+              4,
+              30
+            ],
+            "end": [
+              4,
+              30
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:206",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14211,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 14212,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JHN.11.1-5",
+      "topic": "intercession",
+      "reference": {
+        "book": "JHN",
+        "start": [
+          11,
+          1
+        ],
+        "end": [
+          11,
+          5
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留姊妹为患病兄弟向耶稣求助的具体叙事，不泛化为疾病结局保证。",
+      "originalGroupIndices": [
+        398
+      ],
+      "originalGroups": [
+        {
+          "index": 398,
+          "reference": {
+            "book": "JHN",
+            "start": [
+              11,
+              3
+            ],
+            "end": [
+              11,
+              3
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:204",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 13951,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 13952,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MAT.15.21-28",
+      "topic": "intercession",
+      "reference": {
+        "book": "MAT",
+        "start": [
+          15,
+          21
+        ],
+        "end": [
+          15,
+          28
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留迦南妇人为女儿求助的完整对话与历史叙事。",
+      "originalGroupIndices": [
+        399
+      ],
+      "originalGroups": [
+        {
+          "index": 399,
+          "reference": {
+            "book": "MAT",
+            "start": [
+              15,
+              22
+            ],
+            "end": [
+              15,
+              28
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:194",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 12672,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 12673,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 12674,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.20.1-5",
+      "topic": "intercession",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          20,
+          1
+        ],
+        "end": [
+          20,
+          5
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留群体为受膏者祈求的完整诗段，不泛化为所有愿望必实现。",
+      "originalGroupIndices": [
+        400,
+        401
+      ],
+      "originalGroups": [
+        {
+          "index": 400,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              20,
+              1
+            ],
+            "end": [
+              20,
+              1
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:50",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 401,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              20,
+              2
+            ],
+            "end": [
+              20,
+              2
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:51",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7631,
+            "rowIndices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 7632,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.25.22-22",
+      "topic": "intercession",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          25,
+          22
+        ],
+        "end": [
+          25,
+          22
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留从个人祈祷转向全以色列的独立结尾。",
+      "originalGroupIndices": [
+        402
+      ],
+      "originalGroups": [
+        {
+          "index": 402,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              25,
+              22
+            ],
+            "end": [
+              25,
+              22
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:55",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7669,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.79.8-11",
+      "topic": "intercession",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          79,
+          8
+        ],
+        "end": [
+          79,
+          11
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留群体认罪、求救及为被囚者代求的历史哀歌。",
+      "originalGroupIndices": [
+        403,
+        404
+      ],
+      "originalGroups": [
+        {
+          "index": 403,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              79,
+              9
+            ],
+            "end": [
+              79,
+              9
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:112",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 404,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              79,
+              11
+            ],
+            "end": [
+              79,
+              11
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:113",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8079,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 8080,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 8081,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "1TI.5.17-18",
+      "topic": "justice",
+      "reference": {
+        "book": "1TI",
+        "start": [
+          5,
+          17
+        ],
+        "end": [
+          5,
+          18
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留教会长老劳苦与工价原则的具体语境。",
+      "originalGroupIndices": [
+        405
+      ],
+      "originalGroups": [
+        {
+          "index": 405,
+          "reference": {
+            "book": "1TI",
+            "start": [
+              5,
+              18
+            ],
+            "end": [
+              5,
+              18
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:l-p10.2:l-p11:19",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15542,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "AMO.4.1-3",
+      "topic": "justice",
+      "reference": {
+        "book": "AMO",
+        "start": [
+          4,
+          1
+        ],
+        "end": [
+          4,
+          3
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留撒马利亚富裕阶层欺压穷人与先知警告。",
+      "originalGroupIndices": [
+        406
+      ],
+      "originalGroups": [
+        {
+          "index": 406,
+          "reference": {
+            "book": "AMO",
+            "start": [
+              4,
+              1
+            ],
+            "end": [
+              4,
+              1
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p392.2:o-p396:5",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 11972,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 11973,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "DEU.23.15-16",
+      "topic": "justice",
+      "reference": {
+        "book": "DEU",
+        "start": [
+          23,
+          15
+        ],
+        "end": [
+          23,
+          16
+        ]
+      },
+      "decision": "approved",
+      "reason": "合并保护逃亡奴仆、准许择居及禁止欺压的完整律例。",
+      "originalGroupIndices": [
+        407,
+        408
+      ],
+      "originalGroups": [
+        {
+          "index": 407,
+          "reference": {
+            "book": "DEU",
+            "start": [
+              23,
+              15
+            ],
+            "end": [
+              23,
+              15
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p392.2:o-p403:1",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 408,
+          "reference": {
+            "book": "DEU",
+            "start": [
+              23,
+              16
+            ],
+            "end": [
+              23,
+              16
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p392.2:o-p403:2",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 2848,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "DEU.24.14-15",
+      "topic": "justice",
+      "reference": {
+        "book": "DEU",
+        "start": [
+          24,
+          14
+        ],
+        "end": [
+          24,
+          15
+        ]
+      },
+      "decision": "approved",
+      "reason": "合并禁止欺负雇工与按时付薪的完整律例。",
+      "originalGroupIndices": [
+        409,
+        410
+      ],
+      "originalGroups": [
+        {
+          "index": 409,
+          "reference": {
+            "book": "DEU",
+            "start": [
+              24,
+              14
+            ],
+            "end": [
+              24,
+              14
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:l-p10.2:l-p11:5",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:o-p392.2:o-p403:3",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 410,
+          "reference": {
+            "book": "DEU",
+            "start": [
+              24,
+              15
+            ],
+            "end": [
+              24,
+              15
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:l-p10.2:l-p11:6",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:o-p392.2:o-p403:4",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 2862,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ECC.5.8-9",
+      "topic": "justice",
+      "reference": {
+        "book": "ECC",
+        "start": [
+          5,
+          8
+        ],
+        "end": [
+          5,
+          9
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用不公正主题对权力层级及公平的观察。",
+      "originalGroupIndices": [
+        411
+      ],
+      "originalGroups": [
+        {
+          "index": 411,
+          "reference": {
+            "book": "ECC",
+            "start": [
+              5,
+              8
+            ],
+            "end": [
+              5,
+              8
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p392.2:o-p396:1",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8873,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "EXO.22.21-24",
+      "topic": "justice",
+      "reference": {
+        "book": "EXO",
+        "start": [
+          22,
+          21
+        ],
+        "end": [
+          22,
+          24
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留禁止欺压寄居者、孤儿寡妇及古代盟约警告。",
+      "originalGroupIndices": [
+        412
+      ],
+      "originalGroups": [
+        {
+          "index": 412,
+          "reference": {
+            "book": "EXO",
+            "start": [
+              22,
+              21
+            ],
+            "end": [
+              22,
+              24
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p392.2:o-p403:0",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 1126,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 1127,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "EXO.23.1-3",
+      "topic": "justice",
+      "reference": {
+        "book": "EXO",
+        "start": [
+          23,
+          1
+        ],
+        "end": [
+          23,
+          3
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留禁止假见证、随众行恶及偏袒的司法律例。",
+      "originalGroupIndices": [
+        413
+      ],
+      "originalGroups": [
+        {
+          "index": 413,
+          "reference": {
+            "book": "EXO",
+            "start": [
+              23,
+              3
+            ],
+            "end": [
+              23,
+              3
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1068:0",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 1134,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "EXO.23.6-9",
+      "topic": "justice",
+      "reference": {
+        "book": "EXO",
+        "start": [
+          23,
+          6
+        ],
+        "end": [
+          23,
+          9
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留禁止枉法、虚假、受贿与欺压寄居者的律例。",
+      "originalGroupIndices": [
+        414
+      ],
+      "originalGroups": [
+        {
+          "index": 414,
+          "reference": {
+            "book": "EXO",
+            "start": [
+              23,
+              6
+            ],
+            "end": [
+              23,
+              6
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1068:1",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 1136,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 1137,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "EZK.22.6-8",
+      "topic": "justice",
+      "reference": {
+        "book": "EZK",
+        "start": [
+          22,
+          6
+        ],
+        "end": [
+          22,
+          8
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用不公正主题首领滥权及亏负弱势者的段落。",
+      "originalGroupIndices": [
+        415
+      ],
+      "originalGroups": [
+        {
+          "index": 415,
+          "reference": {
+            "book": "EZK",
+            "start": [
+              22,
+              7
+            ],
+            "end": [
+              22,
+              7
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p392.2:o-p396:4",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 11115,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "EZK.45.8-10",
+      "topic": "justice",
+      "reference": {
+        "book": "EZK",
+        "start": [
+          45,
+          8
+        ],
+        "end": [
+          45,
+          10
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留王权不得勒索及使用公平度量衡的要求。",
+      "originalGroupIndices": [
+        416
+      ],
+      "originalGroups": [
+        {
+          "index": 416,
+          "reference": {
+            "book": "EZK",
+            "start": [
+              45,
+              9
+            ],
+            "end": [
+              45,
+              9
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p392.2:o-p403:28",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 11497,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 11498,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 11499,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ISA.1.15-18",
+      "topic": "justice",
+      "reference": {
+        "book": "ISA",
+        "start": [
+          1,
+          15
+        ],
+        "end": [
+          1,
+          18
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留停止恶行、救助受压者及悔改的先知呼吁。",
+      "originalGroupIndices": [
+        417
+      ],
+      "originalGroups": [
+        {
+          "index": 417,
+          "reference": {
+            "book": "ISA",
+            "start": [
+              1,
+              17
+            ],
+            "end": [
+              1,
+              17
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1069:25",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:o-p392.2:o-p403:21",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 9014,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 9015,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 9016,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ISA.11.1-5",
+      "topic": "justice",
+      "reference": {
+        "book": "ISA",
+        "start": [
+          11,
+          1
+        ],
+        "end": [
+          11,
+          5
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留耶西后裔、公义审判的先知异象。",
+      "originalGroupIndices": [
+        418
+      ],
+      "originalGroups": [
+        {
+          "index": 418,
+          "reference": {
+            "book": "ISA",
+            "start": [
+              11,
+              4
+            ],
+            "end": [
+              11,
+              4
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1078:37",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 9132,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 9133,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 9134,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ISA.33.14-16",
+      "topic": "justice",
+      "reference": {
+        "book": "ISA",
+        "start": [
+          33,
+          14
+        ],
+        "end": [
+          33,
+          16
+        ]
+      },
+      "decision": "approved",
+      "reason": "合并拒绝贿赂与欺压的正直行为及先知应许。",
+      "originalGroupIndices": [
+        419,
+        420
+      ],
+      "originalGroups": [
+        {
+          "index": 419,
+          "reference": {
+            "book": "ISA",
+            "start": [
+              33,
+              15
+            ],
+            "end": [
+              33,
+              15
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p392.2:o-p403:23",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 420,
+          "reference": {
+            "book": "ISA",
+            "start": [
+              33,
+              16
+            ],
+            "end": [
+              33,
+              16
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p392.2:o-p403:24",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 9374,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 9375,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ISA.58.5-7",
+      "topic": "justice",
+      "reference": {
+        "book": "ISA",
+        "start": [
+          58,
+          5
+        ],
+        "end": [
+          58,
+          7
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留真正禁食与解放受压者、照顾饥饿者的关系。",
+      "originalGroupIndices": [
+        421
+      ],
+      "originalGroups": [
+        {
+          "index": 421,
+          "reference": {
+            "book": "ISA",
+            "start": [
+              58,
+              6
+            ],
+            "end": [
+              58,
+              6
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p392.2:o-p403:25",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 9693,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 9694,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 9695,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JAS.5.4-6",
+      "topic": "justice",
+      "reference": {
+        "book": "JAS",
+        "start": [
+          5,
+          4
+        ],
+        "end": [
+          5,
+          6
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用不公正主题关于欠薪及义人遭害的责备。",
+      "originalGroupIndices": [
+        422
+      ],
+      "originalGroups": [
+        {
+          "index": 422,
+          "reference": {
+            "book": "JAS",
+            "start": [
+              5,
+              4
+            ],
+            "end": [
+              5,
+              4
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:l-p10.2:l-p11:20",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:p-p1057.2:p-p1069:68",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:o-p392.2:o-p396:8",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15830,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15831,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JER.21.11-12",
+      "topic": "justice",
+      "reference": {
+        "book": "JER",
+        "start": [
+          21,
+          11
+        ],
+        "end": [
+          21,
+          12
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留向犹大王家施行公平的历史性劝告。",
+      "originalGroupIndices": [
+        423
+      ],
+      "originalGroups": [
+        {
+          "index": 423,
+          "reference": {
+            "book": "JER",
+            "start": [
+              21,
+              12
+            ],
+            "end": [
+              21,
+              12
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p392.2:o-p403:26",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 10137,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JER.22.13-17",
+      "topic": "justice",
+      "reference": {
+        "book": "JER",
+        "start": [
+          22,
+          13
+        ],
+        "end": [
+          22,
+          17
+        ]
+      },
+      "decision": "approved",
+      "reason": "合并欠薪、为穷人伸冤与贪婪强暴的王权对照。",
+      "originalGroupIndices": [
+        424,
+        425,
+        426
+      ],
+      "originalGroups": [
+        {
+          "index": 424,
+          "reference": {
+            "book": "JER",
+            "start": [
+              22,
+              13
+            ],
+            "end": [
+              22,
+              13
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:l-p10.2:l-p11:9",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 425,
+          "reference": {
+            "book": "JER",
+            "start": [
+              22,
+              16
+            ],
+            "end": [
+              22,
+              16
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1068:44",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 426,
+          "reference": {
+            "book": "JER",
+            "start": [
+              22,
+              17
+            ],
+            "end": [
+              22,
+              17
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p392.2:o-p396:3",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 10147,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 10148,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 10149,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JOB.34.17-21",
+      "topic": "justice",
+      "reference": {
+        "book": "JOB",
+        "start": [
+          34,
+          17
+        ],
+        "end": [
+          34,
+          21
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留以利户关于神不徇情面的论述，注明说话者语境。",
+      "originalGroupIndices": [
+        427
+      ],
+      "originalGroups": [
+        {
+          "index": 427,
+          "reference": {
+            "book": "JOB",
+            "start": [
+              34,
+              19
+            ],
+            "end": [
+              34,
+              19
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1068:11",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:p-p1057.2:p-p1078:5",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7428,
+            "rowIndices": [
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 7429,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7430,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "LEV.19.13-16",
+      "topic": "justice",
+      "reference": {
+        "book": "LEV",
+        "start": [
+          19,
+          13
+        ],
+        "end": [
+          19,
+          16
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留雇工权益、保护残障者及不偏袒的司法律例。",
+      "originalGroupIndices": [
+        428,
+        429
+      ],
+      "originalGroups": [
+        {
+          "index": 428,
+          "reference": {
+            "book": "LEV",
+            "start": [
+              19,
+              13
+            ],
+            "end": [
+              19,
+              13
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:l-p10.2:l-p11:4",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 429,
+          "reference": {
+            "book": "LEV",
+            "start": [
+              19,
+              15
+            ],
+            "end": [
+              19,
+              15
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1068:2",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 1684,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 1685,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MAL.3.5-6",
+      "topic": "justice",
+      "reference": {
+        "book": "MAL",
+        "start": [
+          3,
+          5
+        ],
+        "end": [
+          3,
+          6
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用不公正主题关于欠薪和欺压弱势者的先知警告。",
+      "originalGroupIndices": [
+        430
+      ],
+      "originalGroups": [
+        {
+          "index": 430,
+          "reference": {
+            "book": "MAL",
+            "start": [
+              3,
+              5
+            ],
+            "end": [
+              3,
+              5
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p392.2:o-p396:7",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 12422,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 12423,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MIC.2.1-3",
+      "topic": "justice",
+      "reference": {
+        "book": "MIC",
+        "start": [
+          2,
+          1
+        ],
+        "end": [
+          2,
+          3
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用不公正主题对强占产业的完整责备。",
+      "originalGroupIndices": [
+        431
+      ],
+      "originalGroups": [
+        {
+          "index": 431,
+          "reference": {
+            "book": "MIC",
+            "start": [
+              2,
+              2
+            ],
+            "end": [
+              2,
+              2
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p392.2:o-p396:6",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 12087,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 12088,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "NUM.27.1-8",
+      "topic": "justice",
+      "reference": {
+        "book": "NUM",
+        "start": [
+          27,
+          1
+        ],
+        "end": [
+          27,
+          8
+        ]
+      },
+      "decision": "approved",
+      "reason": "补齐西罗非哈女儿提出继承请求与裁决、律例变化的叙事。",
+      "originalGroupIndices": [
+        432
+      ],
+      "originalGroups": [
+        {
+          "index": 432,
+          "reference": {
+            "book": "NUM",
+            "start": [
+              27,
+              1
+            ],
+            "end": [
+              27,
+              5
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p426.3:o-p433:0",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 2325,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 2326,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 2327,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 2328,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 2329,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PRO.3.29-32",
+      "topic": "justice",
+      "reference": {
+        "book": "PRO",
+        "start": [
+          3,
+          29
+        ],
+        "end": [
+          3,
+          32
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留不谋害邻舍、不效法强暴者及正直的智慧教导。",
+      "originalGroupIndices": [
+        433
+      ],
+      "originalGroups": [
+        {
+          "index": 433,
+          "reference": {
+            "book": "PRO",
+            "start": [
+              3,
+              31
+            ],
+            "end": [
+              3,
+              31
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p392.2:o-p403:13",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8568,
+            "rowIndices": [
+              2
+            ]
+          },
+          {
+            "cardId": 8569,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PRO.14.31-31",
+      "topic": "justice",
+      "reference": {
+        "book": "PRO",
+        "start": [
+          14,
+          31
+        ],
+        "end": [
+          14,
+          31
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留欺压穷人与怜悯穷人的独立对照格言。",
+      "originalGroupIndices": [
+        434
+      ],
+      "originalGroups": [
+        {
+          "index": 434,
+          "reference": {
+            "book": "PRO",
+            "start": [
+              14,
+              31
+            ],
+            "end": [
+              14,
+              31
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p392.2:o-p403:14",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8662,
+            "rowIndices": [
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PRO.22.22-23",
+      "topic": "justice",
+      "reference": {
+        "book": "PRO",
+        "start": [
+          22,
+          22
+        ],
+        "end": [
+          22,
+          23
+        ]
+      },
+      "decision": "approved",
+      "reason": "合并禁止抢夺穷人及神为其辨屈的智慧教导。",
+      "originalGroupIndices": [
+        435,
+        436
+      ],
+      "originalGroups": [
+        {
+          "index": 435,
+          "reference": {
+            "book": "PRO",
+            "start": [
+              22,
+              22
+            ],
+            "end": [
+              22,
+              22
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1078:33",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:o-p392.2:o-p403:15",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 436,
+          "reference": {
+            "book": "PRO",
+            "start": [
+              22,
+              23
+            ],
+            "end": [
+              22,
+              23
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1078:34",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8729,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PRO.29.7-7",
+      "topic": "justice",
+      "reference": {
+        "book": "PRO",
+        "start": [
+          29,
+          7
+        ],
+        "end": [
+          29,
+          7
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留查明穷人案件的独立格言。",
+      "originalGroupIndices": [
+        437
+      ],
+      "originalGroups": [
+        {
+          "index": 437,
+          "reference": {
+            "book": "PRO",
+            "start": [
+              29,
+              7
+            ],
+            "end": [
+              29,
+              7
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1069:22",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8801,
+            "rowIndices": [
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PRO.29.14-14",
+      "topic": "justice",
+      "reference": {
+        "book": "PRO",
+        "start": [
+          29,
+          14
+        ],
+        "end": [
+          29,
+          14
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留统治者公平判断穷人的智慧格言。",
+      "originalGroupIndices": [
+        438
+      ],
+      "originalGroups": [
+        {
+          "index": 438,
+          "reference": {
+            "book": "PRO",
+            "start": [
+              29,
+              14
+            ],
+            "end": [
+              29,
+              14
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1068:38",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8803,
+            "rowIndices": [
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PRO.31.8-9",
+      "topic": "justice",
+      "reference": {
+        "book": "PRO",
+        "start": [
+          31,
+          8
+        ],
+        "end": [
+          31,
+          9
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留为不能自辩者发声及公平判断的完整劝勉。",
+      "originalGroupIndices": [
+        439
+      ],
+      "originalGroups": [
+        {
+          "index": 439,
+          "reference": {
+            "book": "PRO",
+            "start": [
+              31,
+              9
+            ],
+            "end": [
+              31,
+              9
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1069:23",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8823,
+            "rowIndices": [
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.82.1-8",
+      "topic": "justice",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          82,
+          1
+        ],
+        "end": [
+          82,
+          8
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留整首审判诗，包括对掌权者的责问、保护弱势者及终结祷告。",
+      "originalGroupIndices": [
+        440,
+        441
+      ],
+      "originalGroups": [
+        {
+          "index": 440,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              82,
+              3
+            ],
+            "end": [
+              82,
+              3
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1068:13",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 441,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              82,
+              4
+            ],
+            "end": [
+              82,
+              4
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1068:14",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8098,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 8099,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 8100,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 8101,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 8102,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.103.6-8",
+      "topic": "justice",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          103,
+          6
+        ],
+        "end": [
+          103,
+          8
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留神施行公义、启示法则及慈爱的诗段。",
+      "originalGroupIndices": [
+        442
+      ],
+      "originalGroups": [
+        {
+          "index": 442,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              103,
+              6
+            ],
+            "end": [
+              103,
+              6
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p392.2:o-p396:0",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8236,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.140.12-13",
+      "topic": "justice",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          140,
+          12
+        ],
+        "end": [
+          140,
+          13
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留神为困苦人伸冤及义人称谢的结尾。",
+      "originalGroupIndices": [
+        443
+      ],
+      "originalGroups": [
+        {
+          "index": 443,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              140,
+              12
+            ],
+            "end": [
+              140,
+              12
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1078:29",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8488,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ZEC.7.8-10",
+      "topic": "justice",
+      "reference": {
+        "book": "ZEC",
+        "start": [
+          7,
+          8
+        ],
+        "end": [
+          7,
+          10
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留公平判断、慈爱怜悯及禁止欺压弱势者的完整先知教导。",
+      "originalGroupIndices": [
+        444
+      ],
+      "originalGroups": [
+        {
+          "index": 444,
+          "reference": {
+            "book": "ZEC",
+            "start": [
+              7,
+              10
+            ],
+            "end": [
+              7,
+              10
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1069:34",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:o-p392.2:o-p403:34",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 12317,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

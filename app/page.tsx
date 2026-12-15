@@ -68,6 +68,9 @@ export default function Page(){
   const scopeLabel = context.kind==='daily' ? (context.period==='morning'?'今日晨读':'今日晚读') : (activeTopic?.label??'全本圣经');
 
   useEffect(()=>{
+    if('serviceWorker' in navigator)navigator.serviceWorker.register('/sw.js').catch(()=>{});
+  },[]);
+  useEffect(()=>{
     let gone=false;
     Promise.all([
       fetch('/data/bible-cards.json').then(r=>{if(!r.ok)throw new Error('中文圣经全文尚未入库');return r.json() as Promise<Bible>}),

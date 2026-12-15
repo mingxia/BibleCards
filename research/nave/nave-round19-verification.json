@@ -1,0 +1,10 @@
+{
+  "status": "archive_decoded_and_parsed_in_previous_execution; extracted files not yet persisted",
+  "bytes": 19489970,
+  "gzip_crc32": 317562671,
+  "topics": 5322,
+  "candidates": 106,
+  "missing": 0,
+  "sha256_independent": "pending",
+  "note": "Previous execution verified CRC and counts; GitHub batch write failed. Source archive remains authoritative. Updated script produces six category files after SHA256 verification."
+}

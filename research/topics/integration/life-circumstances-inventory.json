@@ -1,0 +1,67 @@
+{
+  "status": "verified_review_inventory_pending_context",
+  "reviewFiles": 14,
+  "reviewRecords": 2437,
+  "selectedRecords": 1153,
+  "sources": {
+    "nave": {
+      "reviewed": 2216,
+      "selected": 1036
+    },
+    "clarke": {
+      "reviewed": 221,
+      "selected": 117
+    }
+  },
+  "batches": [
+    [
+      "clarke",
+      221,
+      117
+    ],
+    [
+      "nave-a1",
+      190,
+      72
+    ],
+    [
+      "nave-a2",
+      1097,
+      427
+    ],
+    [
+      "nave-a3",
+      137,
+      39
+    ],
+    [
+      "nave-a4",
+      398,
+      223
+    ],
+    [
+      "nave-a5",
+      394,
+      275
+    ]
+  ],
+  "topicCorrections": [
+    {
+      "original": "love-neighbor",
+      "canonical": "neighbor-love",
+      "records": 22,
+      "status": "alias_correction"
+    },
+    {
+      "original": "generosity",
+      "records": 25,
+      "status": "proposed_new_topic_pending_review",
+      "label": {
+        "zh": "慷慨"
+      },
+      "category": "character-virtues"
+    }
+  ],
+  "unchangedTopicRecords": 1106,
+  "limitations": "Counts are review records, not unique passages or cards. Full context, reference range validation, deduplication and runtime mapping remain pending. Original review files remain unchanged."
+}

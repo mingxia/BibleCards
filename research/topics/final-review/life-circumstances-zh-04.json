@@ -1,0 +1,1950 @@
+{
+  "schemaVersion": 1,
+  "status": "reviewed_batch_not_runtime",
+  "sourceCommit": "6aac348d1b4b556c0cc776d7138513e248c47a64",
+  "bibleBlobSha": "1bcc9a9a6b76061ad5052bc5849900b8af442a4d",
+  "indexBase": 0,
+  "reviewScope": "中文经文上下文终审，第四批（候选范围及相邻经节）",
+  "counts": {
+    "originalGroups": 41,
+    "overlapPairs": 30,
+    "approvedPassages": 17
+  },
+  "entries": [
+    {
+      "id": "HEB.12.1-4",
+      "topic": "perseverance",
+      "reference": {
+        "book": "HEB",
+        "start": [
+          12,
+          1
+        ],
+        "end": [
+          12,
+          4
+        ]
+      },
+      "decision": "approved",
+      "reason": "奔跑信仰路程、仰望耶稣及抵挡罪恶构成一组。",
+      "originalGroupIndices": [
+        719,
+        720,
+        721,
+        722
+      ],
+      "originalGroups": [
+        {
+          "index": 719,
+          "reference": {
+            "book": "HEB",
+            "start": [
+              12,
+              1
+            ],
+            "end": [
+              12,
+              4
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:159",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 720,
+          "reference": {
+            "book": "HEB",
+            "start": [
+              12,
+              2
+            ],
+            "end": [
+              12,
+              2
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p517:90",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 721,
+          "reference": {
+            "book": "HEB",
+            "start": [
+              12,
+              3
+            ],
+            "end": [
+              12,
+              3
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p517:91",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:p-p516.2:p-p518:109",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 722,
+          "reference": {
+            "book": "HEB",
+            "start": [
+              12,
+              3
+            ],
+            "end": [
+              12,
+              12
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p567:27",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15755,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 15756,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15757,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEB.12.5-11",
+      "topic": "perseverance",
+      "reference": {
+        "book": "HEB",
+        "start": [
+          12,
+          5
+        ],
+        "end": [
+          12,
+          11
+        ]
+      },
+      "decision": "approved",
+      "reason": "完整管教论述；不将人的虐待等同于神的管教。与灵性成长共用经文身份。",
+      "originalGroupIndices": [
+        722
+      ],
+      "originalGroups": [
+        {
+          "index": 722,
+          "reference": {
+            "book": "HEB",
+            "start": [
+              12,
+              3
+            ],
+            "end": [
+              12,
+              12
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p567:27",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15757,
+            "rowIndices": [
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 15758,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15759,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15760,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEB.12.12-13",
+      "topic": "perseverance",
+      "reference": {
+        "book": "HEB",
+        "start": [
+          12,
+          12
+        ],
+        "end": [
+          12,
+          13
+        ]
+      },
+      "decision": "approved",
+      "reason": "补足13节完成恢复力量及修直道路的劝勉。",
+      "originalGroupIndices": [
+        722
+      ],
+      "originalGroups": [
+        {
+          "index": 722,
+          "reference": {
+            "book": "HEB",
+            "start": [
+              12,
+              3
+            ],
+            "end": [
+              12,
+              12
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p567:27",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15761,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ROM.5.1-5",
+      "topic": "perseverance",
+      "reference": {
+        "book": "ROM",
+        "start": [
+          5,
+          1
+        ],
+        "end": [
+          5,
+          5
+        ]
+      },
+      "decision": "approved",
+      "reason": "补齐因信称义的前提及盼望与圣灵的结论。",
+      "originalGroupIndices": [
+        730,
+        731,
+        732
+      ],
+      "originalGroups": [
+        {
+          "index": 730,
+          "reference": {
+            "book": "ROM",
+            "start": [
+              5,
+              3
+            ],
+            "end": [
+              5,
+              3
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p523:34",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p567:17",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p568:28",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 731,
+          "reference": {
+            "book": "ROM",
+            "start": [
+              5,
+              3
+            ],
+            "end": [
+              5,
+              4
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-073:10",
+              "reviewFile": "clarke-03",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 732,
+          "reference": {
+            "book": "ROM",
+            "start": [
+              5,
+              4
+            ],
+            "end": [
+              5,
+              4
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p523:35",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p568:29",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14700,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 14701,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JON.2.1-10",
+      "topic": "prayer",
+      "reference": {
+        "book": "JON",
+        "start": [
+          2,
+          1
+        ],
+        "end": [
+          2,
+          10
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留祷告的起因、正文及叙事结果。",
+      "originalGroupIndices": [
+        779,
+        780
+      ],
+      "originalGroups": [
+        {
+          "index": 779,
+          "reference": {
+            "book": "JON",
+            "start": [
+              2,
+              1
+            ],
+            "end": [
+              2,
+              10
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p524:36",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p561:189",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 780,
+          "reference": {
+            "book": "JON",
+            "start": [
+              2,
+              7
+            ],
+            "end": [
+              2,
+              7
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p532:0",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 12061,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 12062,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 12063,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 12064,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.17.6-9",
+      "topic": "prayer",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          17,
+          6
+        ],
+        "end": [
+          17,
+          9
+        ]
+      },
+      "decision": "approved",
+      "reason": "完整保护与脱离欺压的祈求。",
+      "originalGroupIndices": [
+        793,
+        794
+      ],
+      "originalGroups": [
+        {
+          "index": 793,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              17,
+              6
+            ],
+            "end": [
+              17,
+              9
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:47",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 794,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              17,
+              9
+            ],
+            "end": [
+              17,
+              9
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p392.2:o-p394:0",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7600,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7601,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "LUK.15.11-24",
+      "topic": "repentance",
+      "reference": {
+        "book": "LUK",
+        "start": [
+          15,
+          11
+        ],
+        "end": [
+          15,
+          24
+        ]
+      },
+      "decision": "approved",
+      "reason": "完整小儿子醒悟、归回及父亲接纳的叙事单元；后续大儿子情节另属完整比喻的另一部分。",
+      "originalGroupIndices": [
+        838,
+        839
+      ],
+      "originalGroups": [
+        {
+          "index": 838,
+          "reference": {
+            "book": "LUK",
+            "start": [
+              15,
+              11
+            ],
+            "end": [
+              15,
+              24
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p524:37",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 839,
+          "reference": {
+            "book": "LUK",
+            "start": [
+              15,
+              21
+            ],
+            "end": [
+              15,
+              21
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p533:0",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 13561,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 13562,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 13563,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 13564,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 13565,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 13566,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.6.1-10",
+      "topic": "sorrow",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          6,
+          1
+        ],
+        "end": [
+          6,
+          10
+        ]
+      },
+      "decision": "approved",
+      "reason": "全诗保留，包含哀哭及祷告蒙垂听的转折。",
+      "originalGroupIndices": [
+        867,
+        868,
+        869
+      ],
+      "originalGroups": [
+        {
+          "index": 867,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              6,
+              1
+            ],
+            "end": [
+              6,
+              7
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:34",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 868,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              6,
+              6
+            ],
+            "end": [
+              6,
+              6
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p517:23",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 869,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              6,
+              7
+            ],
+            "end": [
+              6,
+              7
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p517:24",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7534,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 7535,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7536,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7537,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.22.1-10",
+      "topic": "sorrow",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          22,
+          1
+        ],
+        "end": [
+          22,
+          10
+        ]
+      },
+      "decision": "approved",
+      "reason": "呼求、祖先信靠、遭羞辱及自幼倚靠的对照完整。",
+      "originalGroupIndices": [
+        872,
+        873,
+        874,
+        875
+      ],
+      "originalGroups": [
+        {
+          "index": 872,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              22,
+              1
+            ],
+            "end": [
+              22,
+              1
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p539:2",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:p-p516.2:p-p517:2",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 873,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              22,
+              1
+            ],
+            "end": [
+              22,
+              21
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:52",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 874,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              22,
+              2
+            ],
+            "end": [
+              22,
+              2
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p539:3",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:p-p516.2:p-p517:3",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 875,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              22,
+              6
+            ],
+            "end": [
+              22,
+              8
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p517:4",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7641,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7642,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 7643,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 7644,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.22.11-24",
+      "topic": "sorrow",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          22,
+          11
+        ],
+        "end": [
+          22,
+          24
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留急难祈求、蒙应允及赞美转折。",
+      "originalGroupIndices": [
+        873,
+        876
+      ],
+      "originalGroups": [
+        {
+          "index": 873,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              22,
+              1
+            ],
+            "end": [
+              22,
+              21
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:52",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 876,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              22,
+              11
+            ],
+            "end": [
+              22,
+              21
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p517:5",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7644,
+            "rowIndices": [
+              2
+            ]
+          },
+          {
+            "cardId": 7645,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7646,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7647,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 7648,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 7649,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7650,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.69.1-6",
+      "topic": "sorrow",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          69,
+          1
+        ],
+        "end": [
+          69,
+          6
+        ]
+      },
+      "decision": "approved",
+      "reason": "哀求、敌意、自省及为他人祈求；不是普遍应许。",
+      "originalGroupIndices": [
+        888,
+        889
+      ],
+      "originalGroups": [
+        {
+          "index": 888,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              69,
+              1
+            ],
+            "end": [
+              69,
+              3
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p517:34",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 889,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              69,
+              1
+            ],
+            "end": [
+              69,
+              21
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p517:6",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7978,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 7979,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7980,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.69.7-12",
+      "topic": "sorrow",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          69,
+          7
+        ],
+        "end": [
+          69,
+          12
+        ]
+      },
+      "decision": "approved",
+      "reason": "因信仰遭羞辱的独立叙述。",
+      "originalGroupIndices": [
+        889
+      ],
+      "originalGroups": [
+        {
+          "index": 889,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              69,
+              1
+            ],
+            "end": [
+              69,
+              21
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p517:6",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7980,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 7981,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 7982,
+            "rowIndices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.69.13-21",
+      "topic": "sorrow",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          69,
+          13
+        ],
+        "end": [
+          69,
+          21
+        ]
+      },
+      "decision": "approved",
+      "reason": "祈求慈爱及无人安慰的哀诉，保留具体处境。",
+      "originalGroupIndices": [
+        889,
+        890
+      ],
+      "originalGroups": [
+        {
+          "index": 889,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              69,
+              1
+            ],
+            "end": [
+              69,
+              21
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p517:6",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 890,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              69,
+              20
+            ],
+            "end": [
+              69,
+              20
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p517:35",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p534:45",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7983,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7984,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 7985,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 7986,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7987,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.88.1-18",
+      "topic": "sorrow",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          88,
+          1
+        ],
+        "end": [
+          88,
+          18
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留全篇哀歌及开头向拯救之神的呼求，不人为添加乐观结局。",
+      "originalGroupIndices": [
+        893,
+        894,
+        895,
+        896,
+        897
+      ],
+      "originalGroups": [
+        {
+          "index": 893,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              88,
+              3
+            ],
+            "end": [
+              88,
+              18
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p517:40",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 894,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              88,
+              6
+            ],
+            "end": [
+              88,
+              6
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p540:33",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 895,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              88,
+              7
+            ],
+            "end": [
+              88,
+              7
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p540:34",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 896,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              88,
+              9
+            ],
+            "end": [
+              88,
+              14
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:120",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 897,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              88,
+              16
+            ],
+            "end": [
+              88,
+              16
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p540:35",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8132,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 8133,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 8134,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 8135,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 8136,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 8137,
+            "rowIndices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 8138,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.126.4-6",
+      "topic": "sorrow",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          126,
+          4
+        ],
+        "end": [
+          126,
+          6
+        ]
+      },
+      "decision": "approved",
+      "reason": "补入归回祈求，保留流泪撒种与欢喜收割的诗歌语境。",
+      "originalGroupIndices": [
+        901,
+        902,
+        903
+      ],
+      "originalGroups": [
+        {
+          "index": 901,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              126,
+              5
+            ],
+            "end": [
+              126,
+              5
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p487:0",
+              "reviewFile": "nave-a2-part2",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 902,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              126,
+              5
+            ],
+            "end": [
+              126,
+              6
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-021:11",
+              "reviewFile": "clarke-03",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 903,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              126,
+              6
+            ],
+            "end": [
+              126,
+              6
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p487:1",
+              "reviewFile": "nave-a2-part2",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8428,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEB.12.5-11",
+      "topic": "spiritual-growth",
+      "reference": {
+        "book": "HEB",
+        "start": [
+          12,
+          5
+        ],
+        "end": [
+          12,
+          11
+        ]
+      },
+      "decision": "approved",
+      "reason": "完整管教论述，和坚忍主题共享同一经文ID；不把人施加的伤害视作神的管教。",
+      "originalGroupIndices": [
+        908,
+        909,
+        910,
+        911,
+        912,
+        913
+      ],
+      "originalGroups": [
+        {
+          "index": 908,
+          "reference": {
+            "book": "HEB",
+            "start": [
+              12,
+              5
+            ],
+            "end": [
+              12,
+              5
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p523:15",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p523:41",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 909,
+          "reference": {
+            "book": "HEB",
+            "start": [
+              12,
+              5
+            ],
+            "end": [
+              12,
+              11
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p537:56",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 910,
+          "reference": {
+            "book": "HEB",
+            "start": [
+              12,
+              6
+            ],
+            "end": [
+              12,
+              6
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p489:4",
+              "reviewFile": "nave-a2-part2",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p517:86",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 911,
+          "reference": {
+            "book": "HEB",
+            "start": [
+              12,
+              7
+            ],
+            "end": [
+              12,
+              7
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p489:5",
+              "reviewFile": "nave-a2-part2",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p517:87",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 912,
+          "reference": {
+            "book": "HEB",
+            "start": [
+              12,
+              9
+            ],
+            "end": [
+              12,
+              9
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p517:88",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 913,
+          "reference": {
+            "book": "HEB",
+            "start": [
+              12,
+              10
+            ],
+            "end": [
+              12,
+              10
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p540:52",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15757,
+            "rowIndices": [
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 15758,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15759,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15760,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.94.12-15",
+      "topic": "spiritual-growth",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          94,
+          12
+        ],
+        "end": [
+          94,
+          15
+        ]
+      },
+      "decision": "approved",
+      "reason": "补齐神不离弃百姓及公义审判的理由。",
+      "originalGroupIndices": [
+        927,
+        928,
+        929
+      ],
+      "originalGroups": [
+        {
+          "index": 927,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              94,
+              12
+            ],
+            "end": [
+              94,
+              12
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p523:11",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 928,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              94,
+              12
+            ],
+            "end": [
+              94,
+              13
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-073:4",
+              "reviewFile": "clarke-03",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 929,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              94,
+              13
+            ],
+            "end": [
+              94,
+              13
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p523:12",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8186,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 8187,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

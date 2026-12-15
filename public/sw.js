@@ -1,7 +1,7 @@
 /* BibleCards: offline-first app shell + verified public data. No analytics or remote tracking. */
-const CACHE = 'biblecards-v8-20261215-1';
+const CACHE = 'biblecards-1.0.0-alpha-20261215-1';
 const ROOT_ASSETS = [
-  '/', '/manifest.webmanifest', '/icons/icon.svg',
+  '/', '/manifest.webmanifest', '/icons/icon.svg', '/icons/maskable.svg',
   '/data/bible-cards.json', '/data/daily.json', '/data/topics.json'
 ];
 self.addEventListener('install', event => {

@@ -250,7 +250,7 @@ export default function Page(){
   if(!bible||!current)return <main className="loading"><div><BookOpen size={44}/><p>正在准备经文卡片…</p></div></main>;
   return <main className={`app ${reading?'immersive':''}`}>
     <header className="header">
-      <div className="header-title"><div className="brand-symbol"><BookOpen size={23}/></div><div><div className="brand-main">卡片圣经</div><div className="brand-sub">一张卡片，一段经文，一刻陪伴</div></div></div>
+      <div className="header-title"><img className="brand-symbol" src="/icons/icon.svg" alt="" width={37} height={44}/><div><div className="brand-main">卡片圣经</div><div className="brand-sub">一张卡片，一段经文，一刻陪伴。</div></div></div>
       <div className="header-actions">
         {reading?<><span className="status">{continuous?'连续朗读':'正在朗读'}</span><button className="outlinebtn" onClick={stopSpeech}>结束</button></>:<>
           <button title="今日晨晚读" aria-label="今日晨晚读" className="iconbtn" onClick={()=>setDialog('daily')}><CalendarDays size={24}/></button>

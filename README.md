@@ -33,7 +33,7 @@ npm run build
 
 - `app/`：主阅读界面、样式、PWA metadata。
 - `public/data/`：运行时使用的完整圣经 / 精选主题 / 732 篇晨晚读，**仅**这些数据进入网站静态下载资源。
-- `research/`：三部著作的完整结构化研究库、逐轮纠错审计、主题全量审核档案；**不**包含在站点部署产物中。Nave 19MB 大文件在 GitHub 中以压缩 Base64 分卷保存，运行 `python3 scripts/restore_research.py` 可恢复原始 JSON 并校验 SHA256。
+- `research/`：三部著作的完整结构化研究库、逐轮纠错审计、主题全量审核档案；**不**包含在站点部署产物中。Nave 19MB 大文件在 GitHub 中以压缩 Base64 分卷保存，运行 `python3 scripts/restore_research.py` 可恢复原始 JSON 并校验 SHA256。上一代完整单 HTML V6.7 也以归档保留，可运行 `python3 scripts/restore_legacy.py` 恢复。
 - `scripts/`：可重复执行的来源转换工具。
 - `docs/`：产品边界与数据许可说明。
 - `tests/`：校验完整性与编号映射。

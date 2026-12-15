@@ -12,3 +12,5 @@
 - `sources/`：书目来源说明，不在未经明确授权时重新发布可能受第三方数字化版权限制的扫描 EPUB 或站点 HTML。
 
 参考出处及许可链接见项目根目录 `docs/DATA-LICENSE.md`。
+
+- `legacy/`：旧版 V6.7 单网页原件归档，运行 `python3 scripts/restore_legacy.py` 可恢复并校验；历史 V7.0 的独立源文件尚未获取。

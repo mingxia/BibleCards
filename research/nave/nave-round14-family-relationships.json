@@ -1,0 +1,1176 @@
+{
+  "nave": [
+    {
+      "id": "b-p1458.2",
+      "english": "BROTHER",
+      "category": "家庭与人际",
+      "referenceCount": 38,
+      "sourceExcerpt": "–Signifies .a relative, Ge 14:16; 29:12 .a neighbor De 23:7; Jud 21:6; Neh 5:7",
+      "alreadyInReader": false,
+      "status": "excerpt_based_editorial_triage_pending_full_nave",
+      "proposal": [
+        "merge",
+        "亲情与弟兄相爱"
+      ]
+    },
+    {
+      "id": "c-p670.2",
+      "english": "CHILDREN",
+      "category": "家庭与人际",
+      "referenceCount": 467,
+      "sourceExcerpt": "–In answer to prayer .To Abraham Ge 15:2-5; with 21:1,2 .Isaac Ge 25:21",
+      "alreadyInReader": true,
+      "status": "excerpt_based_editorial_triage_pending_full_nave",
+      "proposal": [
+        "reselect",
+        "子女"
+      ]
+    },
+    {
+      "id": "f-p270.2",
+      "english": "FAMILY",
+      "category": "家庭与人际",
+      "referenceCount": 96,
+      "sourceExcerpt": "–OF SAINTS .Blessed Ps 128:3,6 .Should be taught God’s word De 4:9,10",
+      "alreadyInReader": true,
+      "status": "excerpt_based_editorial_triage_pending_full_nave",
+      "proposal": [
+        "reselect",
+        "家庭"
+      ]
+    },
+    {
+      "id": "f-p898.2",
+      "english": "FRIENDS",
+      "category": "家庭与人际",
+      "referenceCount": 21,
+      "sourceExcerpt": "–Jesus calls his disciples by this term Joh 15:14,15 –FALSE FRIENDS .Instances of",
+      "alreadyInReader": false,
+      "status": "excerpt_based_editorial_triage_pending_full_nave",
+      "proposal": [
+        "merge",
+        "友谊"
+      ]
+    },
+    {
+      "id": "f-p911.2",
+      "english": "FRIENDSHIP",
+      "category": "家庭与人际",
+      "referenceCount": 64,
+      "sourceExcerpt": "–General scriptures concerning De 13:6-9; Job 6:14,15; 16:2,20; 19:13-22; Ps 35:13,14; 41:9; 55:12-14; 88:8,18; Pr 11:13; 17:9,17; 18:24; 22:24-27; 25:17,19; 27:6,9,10,14,17,19; Ec 4:9-12; Am 3:3; 2Ti 4:16 –INSTANCES OF .Abraham and Lot Ge 14:14-16",
+      "alreadyInReader": true,
+      "status": "excerpt_based_editorial_triage_pending_full_nave",
+      "proposal": [
+        "reselect",
+        "友谊"
+      ]
+    },
+    {
+      "id": "h-p1071.2",
+      "english": "HOSPITALITY",
+      "category": "家庭与人际",
+      "referenceCount": 70,
+      "sourceExcerpt": "–General scriptures concerning Ex 22:21; 23:9; Le 19:10,33,34; 24:22; De 10:18,19; 26:12,13; 27:19; Pr 9:1-5; 23:6-8; Isa 58:6,7; Mt 22:2-10; 25:34-46; Lu 14:12-14; Ro 12:13; 16:1,2; 1Ti 3:2; 5:10; Tit 1:7,8; Heb 13:2; 1Pe 4:9,11; 3Jo 1:5-8 –See GUEST –See STRANGERS",
+      "alreadyInReader": false,
+      "status": "excerpt_based_editorial_triage_pending_full_nave",
+      "proposal": [
+        "candidate",
+        "接待与关怀"
+      ]
+    },
+    {
+      "id": "h-p1219.2",
+      "english": "HUSBAND",
+      "category": "家庭与人际",
+      "referenceCount": 30,
+      "sourceExcerpt": "–General scriptures concerning Ge 2:23,24; Nu 5:11-31; De 22:13-21; 24:5; Pr 5:15-19; Ec 9:9; Mal 2:14-16; Mt 19:5; Mr 10:7; 1Co 7:3,5,14,16,33; 11:3; Eph 5:22-33; Col 3:18,19; 1Ti 5:8; 1Pe 3:7 –FAITHFUL .Instances of",
+      "alreadyInReader": false,
+      "status": "excerpt_based_editorial_triage_pending_full_nave",
+      "proposal": [
+        "merge",
+        "夫妻相处"
+      ]
+    },
+    {
+      "id": "l-p679.2",
+      "english": "LOVE",
+      "category": "家庭与人际",
+      "referenceCount": 331,
+      "sourceExcerpt": "–OF CHILDREN FOR PARENTS .See CHILDREN –OF GOD, LOVE OF",
+      "alreadyInReader": true,
+      "status": "excerpt_based_editorial_triage_pending_full_nave",
+      "proposal": [
+        "reselect",
+        "爱"
+      ]
+    },
+    {
+      "id": "m-p330.2",
+      "english": "MARRIAGE",
+      "category": "家庭与人际",
+      "referenceCount": 136,
+      "sourceExcerpt": "–Consanguinous, Abraham and Sarah Ge 11:29; 12:13; 20:3,9-16 –Isaac and Rebekah Ge 24:3,4,67; 28:2 –Jacob and his wives Ge 29:15-30",
+      "alreadyInReader": true,
+      "status": "excerpt_based_editorial_triage_pending_full_nave",
+      "proposal": [
+        "reselect",
+        "夫妻相处"
+      ]
+    },
+    {
+      "id": "m-p1694.4",
+      "english": "MOTHER",
+      "category": "家庭与人际",
+      "referenceCount": 27,
+      "sourceExcerpt": "–General scriptures concerning Ex 20:12; 21:15,17; Le 18:7; 19:3; 20:9; De 5:16; 1Ki 19:20; Pr 1:8; 6:20; 10:1; 15:20; 19:26; 20:20; 23:22-25; 28:24; 29:15; 30:11,17; Mt 10:37; 15:4-6; 19:19; Mr 7:10-12; 10:19; Lu 18:20; Eph 6:2; 2Ti 1:5 –See CHILDREN, DUTY OF –See PARENTS",
+      "alreadyInReader": true,
+      "status": "excerpt_based_editorial_triage_pending_full_nave",
+      "proposal": [
+        "merge_candidate",
+        "父母与亲情"
+      ]
+    },
+    {
+      "id": "n-p213.2",
+      "english": "NEIGHBOR",
+      "category": "家庭与人际",
+      "referenceCount": 28,
+      "sourceExcerpt": "–General scriptures concerning Ex 20:16; 23:4,5; Le 6:2-5; 19:13,16-18; De 22:1-4; Ps 15:1-3; Pr 3:28,29; Isa 58:6-14; Jer 22:13; Zec 8:16,17; Mt 7:12; 19:19; 22:39; 25:34-46; Mr 12:31; Lu 10:25-37; Ro 13:9,10; 15:2; Ga 5:14; 6:10; Heb 13:3; Jas 2:8,9 –See DUTY –See MAN",
+      "alreadyInReader": false,
+      "status": "excerpt_based_editorial_triage_pending_full_nave",
+      "proposal": [
+        "candidate",
+        "爱邻舍"
+      ]
+    },
+    {
+      "id": "p-p99.2",
+      "english": "PARENTS",
+      "category": "家庭与人际",
+      "referenceCount": 132,
+      "sourceExcerpt": "–Covenant, benefits of, entailed on children Ge 6:18; Ex 20:6; Ps 103:17 –Curses entailed Ex 20:5; Le 20:5; Isa 14:20; Jer 9:14; La 5:7; Eze 16:44; 45 –Involved in children’s wickedness 1Sa 2:27-36; 4:10-22",
+      "alreadyInReader": true,
+      "status": "excerpt_based_editorial_triage_pending_full_nave",
+      "proposal": [
+        "reselect",
+        "父母与亲情"
+      ]
+    },
+    {
+      "id": "r-p732.2",
+      "english": "REVENGE",
+      "category": "家庭与人际",
+      "referenceCount": 29,
+      "sourceExcerpt": "–Forbidden Le 19:18; Pr 24:29; Ro 12:17,19; 1Th 5:15; 1Pe 3:9 –Jesus an example of forbearing 1Pe 2:23 –Rebuked by Jesus Lu 9:54,55",
+      "alreadyInReader": false,
+      "status": "excerpt_based_editorial_triage_pending_full_nave",
+      "proposal": [
+        "merge",
+        "饶恕与和解"
+      ]
+    },
+    {
+      "id": "s-p2664.2",
+      "english": "STRIFE",
+      "category": "家庭与人际",
+      "referenceCount": 106,
+      "sourceExcerpt": "–General scriptures concerning Ge 13:8; 45:24; De 1:12; Ps 31:20; 55:9; 80:6; Pr 3:20; 6:12-14,16-19; 10:12; 13:10; 15:18; 16:28; 17:1,14,19; 18:6,19; 19:13; 20:3; 21:19; 22:10; 23:29,30; 25:8,24; 26:17,20,21; 27:15; 28:25; 29:22; 30:33; Isa 41:11,12; 58:4; Hab 1:3; Mt 5:25,39-41; 10:34-36; 12:25; 18:15-17; Mr 3:24,25; Lu 11:17; 12:51-53,58,59; Ro ",
+      "alreadyInReader": false,
+      "status": "excerpt_based_editorial_triage_pending_full_nave",
+      "proposal": [
+        "subset",
+        "冲突与和解"
+      ]
+    },
+    {
+      "id": "w-p462.2",
+      "english": "WIFE",
+      "category": "家庭与人际",
+      "referenceCount": 75,
+      "sourceExcerpt": "–Called .DESIRE OF THE EYES Eze 24:16 –HELP Ge 2:18,20",
+      "alreadyInReader": false,
+      "status": "excerpt_based_editorial_triage_pending_full_nave",
+      "proposal": [
+        "merge",
+        "夫妻相处"
+      ]
+    }
+  ],
+  "clarke": [
+    {
+      "id": "CL-015",
+      "heading": "11. OF CHILDREN",
+      "proposal": "子女",
+      "paragraphs": [
+        {
+          "index": 0,
+          "references": [
+            {
+              "raw": "Deuteronomy 7:13",
+              "book": "DEU",
+              "chapter": 7,
+              "verses": [
+                13
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 1,
+          "references": [
+            {
+              "raw": "Deuteronomy 30:9",
+              "book": "DEU",
+              "chapter": 30,
+              "verses": [
+                9
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 2,
+          "references": [
+            {
+              "raw": "Job 5:25",
+              "book": "JOB",
+              "chapter": 5,
+              "verses": [
+                25
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 3,
+          "references": [
+            {
+              "raw": "Psalm 127:3-5",
+              "book": "PSA",
+              "chapter": 127,
+              "verses": [
+                3,
+                4,
+                5
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 4,
+          "references": [
+            {
+              "raw": "Psalm 115:14",
+              "book": "PSA",
+              "chapter": 115,
+              "verses": [
+                14
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        }
+      ]
+    },
+    {
+      "id": "CL-017",
+      "heading": "13. A BLESSING UPON THE CHILDREN OF BELIEVERS",
+      "proposal": "子女",
+      "paragraphs": [
+        {
+          "index": 0,
+          "references": [
+            {
+              "raw": "Deuteronomy 4:40; 5:29",
+              "book": "DEU",
+              "chapter": 4,
+              "verses": [
+                40
+              ],
+              "missing": []
+            },
+            {
+              "raw": "Deuteronomy 4:40; 5:29",
+              "book": "DEU",
+              "chapter": 5,
+              "verses": [
+                29
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 1,
+          "references": [
+            {
+              "raw": "Proverbs 13:22",
+              "book": "PRO",
+              "chapter": 13,
+              "verses": [
+                22
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 2,
+          "references": [
+            {
+              "raw": "Proverbs 14:26",
+              "book": "PRO",
+              "chapter": 14,
+              "verses": [
+                26
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 3,
+          "references": [
+            {
+              "raw": "Proverbs 11:21",
+              "book": "PRO",
+              "chapter": 11,
+              "verses": [
+                21
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 4,
+          "references": [
+            {
+              "raw": "Proverbs 20:7",
+              "book": "PRO",
+              "chapter": 20,
+              "verses": [
+                7
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 5,
+          "references": [
+            {
+              "raw": "Psalm 102:28",
+              "book": "PSA",
+              "chapter": 102,
+              "verses": [
+                28
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 6,
+          "references": [
+            {
+              "raw": "Psalm 112:2",
+              "book": "PSA",
+              "chapter": 112,
+              "verses": [
+                2
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 7,
+          "references": [
+            {
+              "raw": "Psalm 25:13",
+              "book": "PSA",
+              "chapter": 25,
+              "verses": [
+                13
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 8,
+          "references": [
+            {
+              "raw": "Psalm 37:25, 26",
+              "book": "PSA",
+              "chapter": 37,
+              "verses": [
+                25,
+                26
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 9,
+          "references": [
+            {
+              "raw": "Psalm 147:13",
+              "book": "PSA",
+              "chapter": 147,
+              "verses": [
+                13
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 10,
+          "references": [
+            {
+              "raw": "Jeremiah 32:39",
+              "book": "JER",
+              "chapter": 32,
+              "verses": [
+                39
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        }
+      ]
+    },
+    {
+      "id": "CL-036",
+      "heading": "11. TO THE CHILDLESS",
+      "proposal": "未育与盼望（待审）",
+      "paragraphs": [
+        {
+          "index": 0,
+          "references": [
+            {
+              "raw": "Psalm 68:6",
+              "book": "PSA",
+              "chapter": 68,
+              "verses": [
+                6
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 1,
+          "references": [
+            {
+              "raw": "Psalm 113:9",
+              "book": "PSA",
+              "chapter": 113,
+              "verses": [
+                9
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 2,
+          "references": [
+            {
+              "raw": "Isaiah 56:4, 5",
+              "book": "ISA",
+              "chapter": 56,
+              "verses": [
+                4,
+                5
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        }
+      ]
+    },
+    {
+      "id": "CL-157",
+      "heading": "1. TO OBEDIENCE TO PARENTS",
+      "proposal": "父母与亲情",
+      "paragraphs": [
+        {
+          "index": 0,
+          "references": [
+            {
+              "raw": "Ephesians 6:1-3",
+              "book": "EPH",
+              "chapter": 6,
+              "verses": [
+                1,
+                2,
+                3
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 1,
+          "references": [
+            {
+              "raw": "Proverbs 1:8, 9",
+              "book": "PRO",
+              "chapter": 1,
+              "verses": [
+                8,
+                9
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 2,
+          "references": [
+            {
+              "raw": "1Timothy 5:4",
+              "book": "1TI",
+              "chapter": 5,
+              "verses": [
+                4
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 3,
+          "references": [
+            {
+              "raw": "Colossians 3:20",
+              "book": "COL",
+              "chapter": 3,
+              "verses": [
+                20
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 4,
+          "references": [
+            {
+              "raw": "Proverbs 6:20-22",
+              "book": "PRO",
+              "chapter": 6,
+              "verses": [
+                20,
+                21,
+                22
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 5,
+          "references": [
+            {
+              "raw": "Jeremiah 35:18, 19",
+              "book": "JER",
+              "chapter": 35,
+              "verses": [
+                18,
+                19
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        }
+      ]
+    },
+    {
+      "id": "CL-159",
+      "heading": "CORRECTION OF CHILDREN",
+      "proposal": "子女（管教语境待审）",
+      "paragraphs": [
+        {
+          "index": 0,
+          "references": [
+            {
+              "raw": "Proverbs 22:15",
+              "book": "PRO",
+              "chapter": 22,
+              "verses": [
+                15
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 1,
+          "references": [
+            {
+              "raw": "Proverbs 23:13, 14",
+              "book": "PRO",
+              "chapter": 23,
+              "verses": [
+                13,
+                14
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 2,
+          "references": [
+            {
+              "raw": "Proverbs 29:15, 17",
+              "book": "PRO",
+              "chapter": 29,
+              "verses": [
+                15,
+                17
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        }
+      ]
+    },
+    {
+      "id": "CL-160",
+      "heading": "3. TO A GOOD WIFE",
+      "proposal": "夫妻相处（历史性别角色待审）",
+      "paragraphs": [
+        {
+          "index": 0,
+          "references": [
+            {
+              "raw": "Proverbs 14:1",
+              "book": "PRO",
+              "chapter": 14,
+              "verses": [
+                1
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 1,
+          "references": [
+            {
+              "raw": "Proverbs 11:16",
+              "book": "PRO",
+              "chapter": 11,
+              "verses": [
+                16
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 2,
+          "references": [
+            {
+              "raw": "Proverbs 12:4",
+              "book": "PRO",
+              "chapter": 12,
+              "verses": [
+                4
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 3,
+          "references": [
+            {
+              "raw": "Proverbs 31:10, 25, 28, 30, 31",
+              "book": "PRO",
+              "chapter": 31,
+              "verses": [
+                10,
+                25,
+                28,
+                30,
+                31
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        }
+      ]
+    },
+    {
+      "id": "CL-166",
+      "heading": "9. TO LOVE AND UNITY",
+      "proposal": "爱与合一",
+      "paragraphs": [
+        {
+          "index": 0,
+          "references": [
+            {
+              "raw": "John 13:35",
+              "book": "JHN",
+              "chapter": 13,
+              "verses": [
+                35
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 1,
+          "references": [
+            {
+              "raw": "1John 2:10",
+              "book": "1JN",
+              "chapter": 2,
+              "verses": [
+                10
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 2,
+          "references": [
+            {
+              "raw": "2Corinthians 13:11",
+              "book": "2CO",
+              "chapter": 13,
+              "verses": [
+                11
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 3,
+          "references": [
+            {
+              "raw": "Psalm 133:1-3",
+              "book": "PSA",
+              "chapter": 133,
+              "verses": [
+                1,
+                2,
+                3
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        }
+      ]
+    },
+    {
+      "id": "CL-167",
+      "heading": "TO THE PEACEMAKERS",
+      "proposal": "冲突与和解",
+      "paragraphs": [
+        {
+          "index": 0,
+          "references": [
+            {
+              "raw": "Proverbs 12:20",
+              "book": "PRO",
+              "chapter": 12,
+              "verses": [
+                20
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 1,
+          "references": [
+            {
+              "raw": "Matthew 5:9",
+              "book": "MAT",
+              "chapter": 5,
+              "verses": [
+                9
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 2,
+          "references": [
+            {
+              "raw": "1Peter 3:10, 11",
+              "book": "1PE",
+              "chapter": 3,
+              "verses": [
+                10,
+                11
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        }
+      ]
+    },
+    {
+      "id": "CL-168",
+      "heading": "LOVE TO GOD'S PEOPLE",
+      "proposal": "爱与合一",
+      "paragraphs": [
+        {
+          "index": 0,
+          "references": [
+            {
+              "raw": "Psalm 122:6",
+              "book": "PSA",
+              "chapter": 122,
+              "verses": [
+                6
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 1,
+          "references": [
+            {
+              "raw": "Psalm 15:1, 4",
+              "book": "PSA",
+              "chapter": 15,
+              "verses": [
+                1,
+                4
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 2,
+          "references": [
+            {
+              "raw": "1John 4:12",
+              "book": "1JN",
+              "chapter": 4,
+              "verses": [
+                12
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 3,
+          "references": [
+            {
+              "raw": "Numbers 24:9",
+              "book": "NUM",
+              "chapter": 24,
+              "verses": [
+                9
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 4,
+          "references": [
+            {
+              "raw": "Hebrews 6:10",
+              "book": "HEB",
+              "chapter": 6,
+              "verses": [
+                10
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 5,
+          "references": [
+            {
+              "raw": "1John 3:14, 18, 19",
+              "book": "1JN",
+              "chapter": 3,
+              "verses": [
+                14,
+                18,
+                19
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        }
+      ]
+    },
+    {
+      "id": "CL-174",
+      "heading": "12. TO FORGIVING INJURIES",
+      "proposal": "饶恕与和解",
+      "paragraphs": [
+        {
+          "index": 0,
+          "references": [
+            {
+              "raw": "Proverbs 20:22",
+              "book": "PRO",
+              "chapter": 20,
+              "verses": [
+                22
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 1,
+          "references": [
+            {
+              "raw": "Luke 6:35, 37",
+              "book": "LUK",
+              "chapter": 6,
+              "verses": [
+                35,
+                37
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 2,
+          "references": [
+            {
+              "raw": "Matthew 5:44, 45",
+              "book": "MAT",
+              "chapter": 5,
+              "verses": [
+                44,
+                45
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 3,
+          "references": [
+            {
+              "raw": "Matthew 6:14",
+              "book": "MAT",
+              "chapter": 6,
+              "verses": [
+                14
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 4,
+          "references": [
+            {
+              "raw": "Mark 11:25",
+              "book": "MRK",
+              "chapter": 11,
+              "verses": [
+                25
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 5,
+          "references": [
+            {
+              "raw": "1Peter 3:9",
+              "book": "1PE",
+              "chapter": 3,
+              "verses": [
+                9
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 6,
+          "references": [
+            {
+              "raw": "Proverbs 25:21, 22",
+              "book": "PRO",
+              "chapter": 25,
+              "verses": [
+                21,
+                22
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        }
+      ]
+    },
+    {
+      "id": "CL-199",
+      "heading": "5. PEACE, LOVE AND UNITY",
+      "proposal": "爱与合一（教会语境）",
+      "paragraphs": [
+        {
+          "index": 0,
+          "references": [
+            {
+              "raw": "Isaiah 2:4",
+              "book": "ISA",
+              "chapter": 2,
+              "verses": [
+                4
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 1,
+          "references": [
+            {
+              "raw": "John 17:20-23",
+              "book": "JHN",
+              "chapter": 17,
+              "verses": [
+                20,
+                21,
+                22,
+                23
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 2,
+          "references": [
+            {
+              "raw": "Isaiah 11:6-9, 13",
+              "book": "ISA",
+              "chapter": 11,
+              "verses": [
+                6,
+                7,
+                8,
+                9,
+                13
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 3,
+          "references": [
+            {
+              "raw": "Psalm 72:3, 7",
+              "book": "PSA",
+              "chapter": 72,
+              "verses": [
+                3,
+                7
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 4,
+          "references": [
+            {
+              "raw": "Ephesians 4:16",
+              "book": "EPH",
+              "chapter": 4,
+              "verses": [
+                16
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        }
+      ]
+    }
+  ],
+  "limitations": "Nave excerpt-based only; Clarke references inspected but not approved for runtime. No changes to runtime."
+}

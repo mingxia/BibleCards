@@ -1,0 +1,11 @@
+import zipfile,lxml.etree as E,collections,json,pathlib
+base=pathlib.Path('/mnt/data'); z=zipfile.ZipFile(base/'bible-topics-dataset-main.zip'); x=E.fromstring(z.read(next(n for n in z.namelist() if n.endswith('nave_bible.xml')))); norm=lambda s:' '.join(s.split()).casefold(); js=[json.loads(z.read(n)) for n in z.namelist() if '/02_sources/nave/' in n and n.endswith('.json')]; js=[j for j in js if 'topic' in j]; idx=collections.defaultdict(list)
+for j in js: idx[norm(j['topic'])].append(j)
+rows=[]; topics=[]
+for t in x.iter('term'):
+ d=t.getnext(); name=''.join(t.itertext()); ps=[]
+ for p in d.iter('p'):
+  ps.append({'id':p.get('id'),'class':p.get('class'),'text':' '.join(''.join(p.itertext()).split()),'references':[{'text':''.join(r.itertext()),**dict(r.attrib)} for r in p.iter('scripRef')],'links':[{'text':''.join(a.itertext()),**dict(a.attrib)} for a in p.iter('a')]})
+ topics.append({'topic':name,'id':t.get('id'),'paragraphs':ps}); matches=idx[norm(name)]; rows.append({'topic':name,'xml_id':t.get('id'),'xml_paragraphs':len(ps),'xml_reference_tags':sum(len(p['references']) for p in ps),'json_matches':len(matches),'json_aspects':sum(len(j['aspects']) for j in matches),'json_reference_strings':sum(len(a['references']) for j in matches for a in j['aspects'])})
+a=collections.Counter(norm(t['topic']) for t in topics); b=collections.Counter(norm(j['topic']) for j in js); stats={'xml_topics':len(topics),'xml_paragraphs':sum(r['xml_paragraphs'] for r in rows),'xml_reference_tags':sum(r['xml_reference_tags'] for r in rows),'json_topics':len(js),'json_aspects':sum(len(j['aspects']) for j in js),'json_reference_strings':sum(len(a['references']) for j in js for a in j['aspects']),'xml_only':dict(a-b),'json_only':dict(b-a),'xml_duplicate_names':{k:v for k,v in a.items() if v>1},'json_duplicate_names':{k:v for k,v in b.items() if v>1},'xml_missing_parsed':sum(not r.get('parsed') for r in x.iter('scripRef')),'xml_missing_osis':sum(not r.get('osisRef') for r in x.iter('scripRef'))}; print(stats); print([r for r in rows if r['topic'] in ['AARON','FAITH','PRAYER','LOVE']]);
+for name,obj in [('nave-round7-xml.json',topics),('nave-round7-audit.json',{'stats':stats,'topics':rows})]: (base/name).write_text(json.dumps(obj,ensure_ascii=False,indent=2))

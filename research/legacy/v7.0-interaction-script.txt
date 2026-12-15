@@ -1,0 +1,326 @@
+<script>
+'use strict';
+const raw=JSON.parse(document.getElementById('bibleData').textContent);
+const books=raw.books, cards=raw.cards;
+const segmentStarts=[];
+for(let i=0;i<cards.length;i++)if(cards[i][6])segmentStarts.push(i);
+const $=id=>document.getElementById(id);
+
+// 为全本经文建立可按卷、章、节检索的索引。复合节号如 29-30 同样可定位。
+const referenceIndex=new Map(), chapterVerses=new Map();
+for(let i=0;i<cards.length;i++){
+  const card=cards[i], book=card[0], chapter=card[1];
+  const key=`${book}:${chapter}`;
+  if(!chapterVerses.has(key))chapterVerses.set(key,new Set());
+  for(const [verseText] of card[7]){
+    const numbers=/^\d+(?:-\d+)?$/.test(verseText)?(verseText.includes('-')?Array.from({length:+verseText.split('-')[1]-+verseText.split('-')[0]+1},(_,j)=>+verseText.split('-')[0]+j):[+verseText]):[parseInt(verseText,10)];
+    for(const number of numbers){if(!Number.isInteger(number)||number<1)continue;
+      chapterVerses.get(key).add(number);
+      const address=`${key}:${number}`;
+      if(!referenceIndex.has(address))referenceIndex.set(address,{cardIndex:i,verseLabel:verseText});
+    }
+  }
+}
+function setOptions(el, values, selected){el.replaceChildren();for(const [value,label] of values){const option=document.createElement('option');option.value=String(value);option.textContent=label;el.appendChild(option)}if(selected!==undefined&&values.some(([v])=>String(v)===String(selected)))el.value=String(selected)}
+function chaptersForBook(b){const result=[];for(const k of chapterVerses.keys()){const [bk,ch]=k.split(':').map(Number);if(bk===b)result.push(ch)}return result.sort((a,b)=>a-b)}
+function updateLocateVerses(prefer){const b=Number($('locateBook').value),c=Number($('locateChapter').value);const vs=[...(chapterVerses.get(`${b}:${c}`)||[])].sort((a,b)=>a-b);setOptions($('locateVerse'),vs.map(v=>[v,`第 ${v} 节`]),prefer)}
+function updateLocateChapters(preferChapter,preferVerse){const b=Number($('locateBook').value);setOptions($('locateChapter'),chaptersForBook(b).map(c=>[c,`第 ${c} 章`]),preferChapter);updateLocateVerses(preferVerse)}
+function openLocate(){stopSpeech();reading=false;continuous=false;render();$('settingsOverlay').classList.add('hidden');const c=cards[index];setOptions($('locateBook'),books.map(([id,name],i)=>[i,name]),c[0]);updateLocateChapters(c[1],parseInt(c[2],10));$('locateOverlay').classList.remove('hidden')}
+function closeLocate(){$('locateOverlay').classList.add('hidden')}
+
+
+function updateHeader(){
+ const top=document.querySelector('.top');
+ top.classList.toggle('is-playing',reading);
+ $('headerIdentity').classList.remove('hidden');
+ $('headerStatus').classList.toggle('hidden',!reading);
+ $('stopButton').classList.toggle('hidden',!reading);
+ $('headerStatusText').textContent=paused?'已暂停':(continuous?'连读中':'诵读中');
+ $('stopButton').setAttribute('aria-label',continuous?'结束连续朗读':'结束诵读');
+}
+$('stopButton').onclick=()=>{stopSpeech();reading=false;continuous=false;paused=false;render();toast('今天已听读 '+formatStudy(studyHistory[studyDateKey(new Date())]||0))};
+
+let index=0,line=0,font=32,speed=.9,reading=false,continuous=false,paused=false,token=0,touch=null,toastTimer,animating=false;
+
+/* V6.5 — Count only real speech playback, not time spent with page open. */
+const STUDY_KEY='bible-study-seconds-v1';
+let studyHistory={};
+try{const parsed=JSON.parse(localStorage.getItem(STUDY_KEY)||'{}');if(parsed&&typeof parsed==='object'&&!Array.isArray(parsed))studyHistory=parsed}catch(e){}
+let voiceStartedAt=null;
+function studyDateKey(d){const z=n=>String(n).padStart(2,'0');return d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate())}
+function addStudyInterval(begin,end){
+ if(!(end>begin))return;
+ while(begin<end){
+  const d=new Date(begin),next=new Date(d.getFullYear(),d.getMonth(),d.getDate()+1).getTime();
+  const stop=Math.min(end,next),key=studyDateKey(d);
+  studyHistory[key]=(Number(studyHistory[key])||0)+(stop-begin)/1000;
+  begin=stop;
+ }
+ try{localStorage.setItem(STUDY_KEY,JSON.stringify(studyHistory))}catch(e){}
+}
+function studyStart(){if(voiceStartedAt===null&&document.visibilityState==='visible')voiceStartedAt=Date.now()}
+function studyCommit(){if(voiceStartedAt===null)return;const end=Date.now();addStudyInterval(voiceStartedAt,end);voiceStartedAt=null;renderStudyStats()}
+function formatStudy(seconds){const minutes=Math.round(Math.max(0,seconds)/60);return minutes<1?(Math.floor(seconds)+' 秒'):(minutes+' 分钟')}
+function renderStudyStats(){
+ const today=studyDateKey(new Date());
+ const todaySecs=(studyHistory[today]||0)+(voiceStartedAt!==null?Math.max(0,(Date.now()-voiceStartedAt)/1000):0);
+ const el=$('studyToday');if(el)el.textContent='今天 '+formatStudy(todaySecs);
+ const week=$('studyWeek');if(!week)return;
+ week.replaceChildren();
+ const names=['周日','周一','周二','周三','周四','周五','周六'];
+ for(let i=0;i<7;i++){
+  const d=new Date();d.setHours(12,0,0,0);d.setDate(d.getDate()-i);
+  const key=studyDateKey(d),row=document.createElement('div');row.className='study-day';
+  const a=document.createElement('span'),b=document.createElement('span');
+  a.textContent=i===0?'今天':(names[d.getDay()]+' · '+(d.getMonth()+1)+'/'+d.getDate());
+  b.textContent=formatStudy((studyHistory[key]||0)+(i===0&&voiceStartedAt!==null?Math.max(0,(Date.now()-voiceStartedAt)/1000):0));
+  row.append(a,b);week.append(row)
+ }
+}
+// Commit periodically for app crashes and abrupt mobile process suspension.
+setInterval(()=>{if(voiceStartedAt!==null){studyCommit();if(reading&&!paused&&document.visibilityState==='visible')studyStart()}},10000);
+window.addEventListener('pagehide',studyCommit);
+
+let pages=[[0,1]],pageNumber=0,layoutCacheKey='',returnPoint=null,returnTimer=null;
+const returnButton=$('returnToReading');
+function hideReturn(){returnButton.classList.add('hidden');clearTimeout(returnTimer)}
+function offerReturn(){if(!returnPoint)return;returnButton.classList.remove('hidden');clearTimeout(returnTimer);returnTimer=setTimeout(hideReturn,5500)}
+returnButton.onclick=()=>{if(!returnPoint)return;const p=returnPoint;returnPoint=null;hideReturn();stopSpeech();reading=false;continuous=false;paused=false;index=p.index;line=p.line;layoutCacheKey='';render()};
+const canSpeak=('speechSynthesis' in window);
+try{
+  const savedPosition=JSON.parse(localStorage.getItem('bible-reading-position-v2')||'null');
+  const legacyIndex=Number(localStorage.getItem('bible-card-full-index'));
+  index=Number.isInteger(legacyIndex)&&legacyIndex>=0&&legacyIndex<cards.length?legacyIndex:0;
+  if(savedPosition&&Number.isInteger(savedPosition.book)&&Number.isInteger(savedPosition.chapter)){
+    // Prefer a stable scripture address over an array index after card data is rebuilt.
+    const exact=cards.findIndex(c=>c[0]===savedPosition.book&&c[1]===savedPosition.chapter&&String(c[2])===String(savedPosition.firstVerse)&&c[4]===savedPosition.part);
+    const sameVerse=exact<0?cards.findIndex(c=>c[0]===savedPosition.book&&c[1]===savedPosition.chapter&&c[7].some(v=>String(v[0])===String(savedPosition.firstVerse))):-1;
+    const chapterStart=exact<0&&sameVerse<0?cards.findIndex(c=>c[0]===savedPosition.book&&c[1]===savedPosition.chapter):-1;
+    if(exact>=0)index=exact;
+    else if(sameVerse>=0)index=sameVerse;
+    else if(chapterStart>=0)index=chapterStart;
+    line=Number.isInteger(savedPosition.line)?Math.max(0,savedPosition.line):0;
+  }else line=Math.max(0,Number(localStorage.getItem('bible-card-full-line')||0));
+  font=Number(localStorage.getItem('bible-card-font')||32);
+  speed=Number(localStorage.getItem('bible-card-speed')||.9);
+}catch(e){}
+let sentences=[];
+function splitSentences(s){
+ const main=(s.match(/[^。！？!?]+[。！？!?]?(?:[”」』’])?/g)||[s]).map(x=>x.trim()).filter(Boolean),out=[];
+ for(const piece of main){
+  if(piece.length<=70){out.push(piece);continue}
+  const clauses=piece.match(/[^，；、,;]+[，；、,;]?/g)||[piece];let acc='';
+  for(const clause of clauses){if(acc&&acc.length+clause.length>58){out.push(acc);acc=''}acc+=clause}
+  if(acc)out.push(acc)
+ }
+ return out.length?out:[s]
+}
+function prepare(card){const arr=[];for(const [n,txt] of card[7]){for(const [i,t] of splitSentences(txt).entries())arr.push({verse:n,text:t,first:i===0})}return arr}
+// The actual hidden second card has a stable destination until the next vertical gesture.
+let queuedRandomIndex=null;
+function chooseQueuedRandom(){
+ if(segmentStarts.length<2){queuedRandomIndex=null;return}
+ const eligible=segmentStarts.filter(i=>i!==index);
+ queuedRandomIndex=eligible[Math.floor(Math.random()*eligible.length)];
+}
+function paintQueuedRandom(){
+ if(queuedRandomIndex===null||queuedRandomIndex===index)chooseQueuedRandom();
+ const back=$('nextRandomCard');
+ if(queuedRandomIndex===null){back.style.display='none';return}
+ back.style.display='block';
+ const c=cards[queuedRandomIndex];
+ $('nextRandomRef').textContent=`${books[c[0]][1]} ${c[1]}:${c[2]}${c[2]!==c[3]?'–'+c[3]:''}`;
+ const first=prepare(c)[0];
+ $('nextRandomCopy').textContent=first?`${first.verse} ${first.text}`:'';
+}
+
+function save(){try{
+  const c=cards[index];
+  localStorage.setItem('bible-reading-position-v2',JSON.stringify({book:c[0],chapter:c[1],firstVerse:c[2],part:c[4],line:line}));
+  localStorage.setItem('bible-card-full-index',String(index));
+  localStorage.setItem('bible-card-full-line',String(line));
+}catch(e){}}
+window.addEventListener('pagehide',save);
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')save()});
+function toast(s){$('toast').textContent=s;$('toast').classList.remove('hidden');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').classList.add('hidden'),2200)}
+function measureKey(){const root=$('verses');return index+':'+font+':'+root.clientWidth+':'+root.clientHeight}
+function fillVerses(first,last){
+ const root=$('verses');root.replaceChildren();const byVerse=new Map();
+ for(let i=first;i<last;i++){
+  const item=sentences[i];let verse=byVerse.get(item.verse);
+  if(!verse){verse=document.createElement('div');verse.className='verse';const n=document.createElement('span');n.className='verse-number';n.textContent=item.verse;verse.append(n);root.append(verse);byVerse.set(item.verse,verse)}
+  const el=document.createElement('span');el.className='sentence'+(reading&&i===line?' active':'');
+  el.textContent=item.text;el.dataset.i=i;
+  el.onclick=()=>{if(reading&&i===line){togglePause();return}line=i;paused=false;reading=true;startSpeech()};verse.append(el)
+ }
+}
+function computePages(){
+ const root=$('verses');const result=[];let begin=0;
+ while(begin<sentences.length){
+  let end=begin+1;
+  fillVerses(begin,end);
+  while(end<sentences.length){
+   fillVerses(begin,end+1);
+   if(root.scrollHeight>root.clientHeight+2){fillVerses(begin,end);break}
+   end++;
+  }
+  result.push([begin,end]);begin=end;
+ }
+ return result.length?result:[[0,0]];
+}
+function fitCurrentCard(){
+ const key=measureKey();if(key!==layoutCacheKey){pages=computePages();layoutCacheKey=key}
+ pageNumber=Math.max(0,pages.findIndex(([a,b])=>line>=a&&line<b));
+ if(pageNumber<0)pageNumber=0;
+ fillVerses(...pages[pageNumber]);
+ // 不显示卡片分页计数；经文节号与左上角经文范围已足够定位。
+}
+function render(){
+ const c=cards[index];sentences=prepare(c);line=Math.max(0,Math.min(line,sentences.length-1));
+ const ref=`${books[c[0]][1]} ${c[1]}:${c[2]}${c[2]!==c[3]?'–'+c[3]:''}`;
+ $('reference').textContent=ref;
+ fitCurrentCard();
+ $('singleMode').setAttribute('aria-pressed',String(reading&&!continuous));
+ $('continuousMode').setAttribute('aria-pressed',String(reading&&continuous));
+ updateHeader();
+ $('readingStatus').textContent=reading?(paused?'已暂停 · 点击高亮句继续':continuous?'正在连读 · 自动翻卡':'单读中 · 读完本卡停止'):'';
+ paintQueuedRandom();
+ save();
+}
+function togglePause(){
+ if(!reading)return;
+ if(paused){paused=false;startSpeech();return}
+ paused=true;stopSpeech();render();
+}
+function stopSpeech(){studyCommit();token++;if(canSpeak)try{speechSynthesis.cancel()}catch(e){}}
+function speakCurrent(myToken){
+ if(myToken!==token||!reading||paused)return;
+ if(!canSpeak){reading=false;render();toast('这台设备不支持语音朗读');return}
+ const s=sentences[line];
+ if(!s){reading=false;render();return}
+ const utter=new SpeechSynthesisUtterance(s.text);
+ utter.lang='zh-CN';utter.rate=speed;
+ const voices=speechSynthesis.getVoices();
+ const voice=voices.find(v=>v.lang.toLowerCase().startsWith('zh')&&v.localService)||voices.find(v=>v.lang.toLowerCase().startsWith('zh'));
+ if(voice)utter.voice=voice;
+ utter.onstart=()=>{if(myToken===token&&reading&&!paused)studyStart()};
+ utter.onend=()=>{
+  if(myToken!==token||!reading)return;
+  studyCommit();
+  if(line<sentences.length-1){line++;render();speakCurrent(myToken)}
+  else if(continuous){changeCard(index+1,'left',true)}
+  else{reading=false;render()}
+ };
+ utter.onerror=e=>{
+  if(myToken!==token)return;
+  studyCommit();
+  if(e.error==='canceled'||e.error==='interrupted')return;
+  reading=false;continuous=false;paused=false;render();toast('语音播放失败，请检查中文语音设置')
+ };
+ try{speechSynthesis.speak(utter)}
+ catch(e){reading=false;render();toast('无法启动语音朗读')}
+}
+function startSpeech(){
+ paused=false;
+ stopSpeech();
+ if(!reading){render();return}
+ if(!canSpeak){reading=false;render();toast('这台设备不支持语音朗读');return}
+ render();
+ const myToken=token;
+ // Safari/iOS 有时会在 cancel() 后立即丢弃紧接着提交的 utterance。
+ // 延迟一个短间隔，并检查 token，避免结束/定位后的旧任务抢播。
+ setTimeout(()=>speakCurrent(myToken),120);
+}
+function changeCard(target,dir){
+ if(animating||!$('onboarding').classList.contains('hidden'))return;
+ stopSpeech();animating=true;
+ const stage=$('deckStage'),elem=$('card');
+ const isVertical=dir==='up'||dir==='down';
+ // On vertical swipes, lift the covering card: the real preselected card is below it.
+ if(isVertical){
+   stage.classList.add('deck-reveal');
+ }else{
+   elem.style.setProperty('--dx',dir==='left'?'-28px':'28px');
+   elem.style.setProperty('--dy','0px');elem.classList.add('moving');
+ }
+ const duration=window.matchMedia('(prefers-reduced-motion: reduce)').matches?20:(isVertical?340:170);
+ setTimeout(()=>{
+   index=(target+cards.length)%cards.length;line=0;layoutCacheKey='';
+   // Replace the consumed random card before the next user gesture.
+   if(isVertical)chooseQueuedRandom();
+   // Disable transition while swapping layers to avoid a flash of the old card.
+   if(isVertical){elem.style.transition='none';stage.classList.remove('deck-reveal')}
+   else elem.classList.remove('moving');
+   animating=false;render();
+   if(isVertical){void elem.offsetHeight;elem.style.transition=''}
+   if(reading)startSpeech();
+ },duration)
+}
+function adjacent(d){
+ if(animating)return;
+ if(d>0&&pages[pageNumber]&&pageNumber<pages.length-1){line=pages[pageNumber+1][0];render();return}
+ if(d<0&&pageNumber>0){line=pages[pageNumber-1][0];render();return}
+ changeCard(index+d,d>0?'left':'right')
+}
+function randomCard(dir){
+ if(animating||segmentStarts.length<2)return;
+ if(queuedRandomIndex===null||queuedRandomIndex===index)chooseQueuedRandom();
+ const target=queuedRandomIndex;
+ if(target===null)return;
+ returnPoint={index,line};offerReturn();
+ changeCard(target,dir);
+}
+
+$('locateButton').onclick=openLocate;
+$('closeLocate').onclick=closeLocate;
+$('locateOverlay').onclick=e=>{if(e.target===$('locateOverlay'))closeLocate()};
+$('locateBook').onchange=()=>updateLocateChapters();
+$('locateChapter').onchange=()=>updateLocateVerses();
+$('locateSubmit').onclick=()=>{
+ const b=Number($('locateBook').value), c=Number($('locateChapter').value), v=Number($('locateVerse').value);
+ const found=referenceIndex.get(`${b}:${c}:${v}`);
+ if(!found){toast('没有找到这一节，请核对编号');return}
+ stopSpeech();reading=false;continuous=false;paused=false;index=found.cardIndex;layoutCacheKey='';
+ const lines=prepare(cards[index]);const target=lines.findIndex(x=>x.verse===found.verseLabel);line=target<0?0:target;
+ closeLocate();render();
+ // 定位后的当前节明确高亮，即使尚未开启语音朗读。
+ const focused=$('verses').querySelector(`[data-i="${line}"]`);
+ if(focused){focused.classList.add('located');focused.scrollIntoView({block:'nearest',behavior:'instant'})}
+ toast(`已定位到 ${books[b][1]} ${c}:${v}`);
+};
+function chooseMode(mode){
+ const wasReading=reading;
+ paused=false;reading=true;continuous=(mode==='continuous');
+ if(wasReading){startSpeech()}else{startSpeech()}
+}
+$('singleMode').onclick=()=>chooseMode('single');
+$('continuousMode').onclick=()=>chooseMode('continuous');
+function showSettingsHome(){ $('settingsMain').classList.remove('hidden'); $('studyRecordsPage').classList.add('hidden') }
+function closeSettingsPanel(){ $('settingsOverlay').classList.add('hidden'); showSettingsHome() }
+$('settingsButton').onclick=()=>{showSettingsHome();$('settingsOverlay').classList.remove('hidden')};
+$('openStudyRecords').onclick=()=>{renderStudyStats();$('settingsMain').classList.add('hidden');$('studyRecordsPage').classList.remove('hidden')};
+$('backToSettings').onclick=showSettingsHome;
+$('closeSettings').onclick=closeSettingsPanel;
+$('closeStudyRecords').onclick=closeSettingsPanel;
+$('settingsOverlay').onclick=e=>{if(e.target===$('settingsOverlay'))closeSettingsPanel()};
+function applyFont(){layoutCacheKey='';font=Math.max(22,Math.min(42,font));document.documentElement.style.setProperty('--font-size',font+'px');$('fontLabel').textContent=font;try{localStorage.setItem('bible-card-font',font)}catch(e){}}
+$('smaller').onclick=()=>{font-=2;applyFont();render()};$('larger').onclick=()=>{font+=2;applyFont();render()};$('speed').value=String(speed);$('speed').onchange=e=>{speed=Number(e.target.value);try{localStorage.setItem('bible-card-speed',speed)}catch(e){};if(reading)startSpeech()};
+function showGuide(){stopSpeech();reading=false;continuous=false;render();$('settingsOverlay').classList.add('hidden');$('onboarding').classList.remove('hidden')}$('showGuide').onclick=showGuide;$('startButton').onclick=()=>{$('onboarding').classList.add('hidden');try{localStorage.setItem('bible-card-full-guide-seen','1')}catch(e){}};
+const surface=$('deckStage');
+surface.addEventListener('touchstart',e=>{
+ if(e.touches.length!==1||animating||!$('onboarding').classList.contains('hidden')||!$('settingsOverlay').classList.contains('hidden')||!$('locateOverlay').classList.contains('hidden'))return;
+ touch={x:e.touches[0].clientX,y:e.touches[0].clientY,t:Date.now()};
+},{passive:true});
+surface.addEventListener('touchend',e=>{
+ if(!touch)return;const dx=e.changedTouches[0].clientX-touch.x,dy=e.changedTouches[0].clientY-touch.y;
+ touch=null;
+ const ax=Math.abs(dx),ay=Math.abs(dy);
+ if(Math.max(ax,ay)<65)return;
+ // A diagonal gesture is ignored, never interpreted as an accidental random jump.
+ if(ax>=65&&ax>ay*1.65)adjacent(dx<0?1:-1);
+ else if(ay>=85&&ay>ax*1.85)randomCard(dy<0?'up':'down');
+},{passive:true});
+surface.addEventListener('touchcancel',()=>{touch=null});
+document.addEventListener('keydown',e=>{if(!$('settingsOverlay').classList.contains('hidden')||!$('locateOverlay').classList.contains('hidden')||!$('onboarding').classList.contains('hidden'))return;if(e.key==='ArrowLeft')adjacent(1);else if(e.key==='ArrowRight')adjacent(-1);else if(e.key==='ArrowUp')randomCard('up');else if(e.key==='ArrowDown')randomCard('down')});document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeLocate();if(!$('studyRecordsPage').classList.contains('hidden'))showSettingsHome();else closeSettingsPanel()}});document.addEventListener('visibilitychange',()=>{if(document.hidden&&reading){stopSpeech();reading=false;continuous=false;render()}});
+applyFont();render();renderStudyStats();let resizeJob;window.addEventListener('resize',()=>{clearTimeout(resizeJob);resizeJob=setTimeout(()=>{layoutCacheKey='';render()},140)});try{if(!localStorage.getItem('bible-card-full-guide-seen'))$('onboarding').classList.remove('hidden')}catch(e){$('onboarding').classList.remove('hidden')}
+</script></body></html>

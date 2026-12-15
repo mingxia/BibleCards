@@ -1,0 +1,2842 @@
+{
+  "nave": [
+    {
+      "id": "c-p1458.2",
+      "english": "CONFESSION",
+      "category": "灵性生活",
+      "referenceCount": 20,
+      "sourceExcerpt": "–OF CHRIST Mt 3:11; 7:21-23; 10:32,33; Lu 12:8; Joh 1:15-18; 9:22-38; 12:42,43; Ac 8:35-37; 18:5; 19:4,5; Ro 10:9-11; 1Co 12:3; 1Jo 1:6; 2:4; 4:2,3,15 .See TESTIMONY, RELIGIOUS –OF SIN",
+      "alreadyInReader": false,
+      "status": "excerpt_based_editorial_triage_pending_full_nave",
+      "proposal": [
+        "split",
+        "认罪与承认基督"
+      ]
+    },
+    {
+      "id": "f-p329.3",
+      "english": "FASTING",
+      "category": "灵性生活",
+      "referenceCount": 83,
+      "sourceExcerpt": "–Observed on occasions of public calamities 2Sa 1:12 –Afflictions Ps 35:13; Da 6:18 –Private afflictions 2Sa 12:16",
+      "alreadyInReader": false,
+      "status": "excerpt_based_editorial_triage_pending_full_nave",
+      "proposal": [
+        "subset",
+        "禁食与祷告"
+      ]
+    },
+    {
+      "id": "f-p411.2",
+      "english": "REVERENCE",
+      "category": "灵性生活",
+      "referenceCount": 236,
+      "sourceExcerpt": "REVERENCEGe 35:5; Ex 18:21; 20:18-20; Le 22:32; De 4:10; 5:29; 6:2,13; 10:12,20,21; 13:4; 14:23; 28:49,58; Jos 4:24; 24:14; 1Sa 2:30; 12:14,24; 2Sa 23:3; 1Ki 8:40; 2Ki 17:28,36,39; 1Ch 16:30; 2Ch 19:7,9; Ezr 10:3; Ne 5:9; Job 28:28; 37:24; Ps 2:11; 4:4; 15:4; 19:9; 22:23,25; 25:12-14; 31:19; 33:8,18; 34:7,9; 46:10; 52:6; 60:4; 64:9; 66:16; 67:7; 72",
+      "alreadyInReader": false,
+      "status": "excerpt_based_editorial_triage_pending_full_nave",
+      "proposal": [
+        "merge_candidate",
+        "敬畏神"
+      ]
+    },
+    {
+      "id": "g-p498.2",
+      "english": "GLORIFYING GOD",
+      "category": "灵性生活",
+      "referenceCount": 67,
+      "sourceExcerpt": "–Commanded 1Ch 16:28; Ps 22:23; Isa 42:12 –Due to him 1Ch 16:29 –For his holiness Ps 99:9; Re 15:4",
+      "alreadyInReader": false,
+      "status": "excerpt_based_editorial_triage_pending_full_nave",
+      "proposal": [
+        "merge_candidate",
+        "赞美与荣耀神"
+      ]
+    },
+    {
+      "id": "i-p496.2",
+      "english": "INTERCESSION",
+      "category": "灵性生活",
+      "referenceCount": 273,
+      "sourceExcerpt": "–OF MAN WITH MAN 1Sa 2:25 –INSTANCES OF .Reuben for Joseph Ge 37:21,22",
+      "alreadyInReader": true,
+      "status": "excerpt_based_editorial_triage_pending_full_nave",
+      "proposal": [
+        "reselect",
+        "代祷"
+      ]
+    },
+    {
+      "id": "m-p559.2",
+      "english": "MEDITATION",
+      "category": "灵性生活",
+      "referenceCount": 26,
+      "sourceExcerpt": "–General scriptures concerning Jos 1:8; Ps 1:2; 4:4; 19:14; 39:3; 49:3; 63:5,6; 73:12-22; 77:10-12; 104:34; 119:11,15,16,23,48,55,59,78,97-99,148; 139:17,18; 143:5; 1Ti 4:13-15 –INSTANCE OF .Isaac Ge 24:63",
+      "alreadyInReader": true,
+      "status": "excerpt_based_editorial_triage_pending_full_nave",
+      "proposal": [
+        "reselect",
+        "默想"
+      ]
+    },
+    {
+      "id": "p-p1266.2",
+      "english": "PRAISE",
+      "category": "灵性生活",
+      "referenceCount": 288,
+      "sourceExcerpt": "–Song of Moses, after the passage through the Red Sea Ex 15:1-19 –Of Miriam Ex 15:21 –Of Deborah, after defeating the Canaanites Jud 5",
+      "alreadyInReader": true,
+      "status": "excerpt_based_editorial_triage_pending_full_nave",
+      "proposal": [
+        "reselect",
+        "赞美"
+      ]
+    },
+    {
+      "id": "p-p1283.24",
+      "english": "PRAYER",
+      "category": "灵性生活",
+      "referenceCount": 708,
+      "sourceExcerpt": "–MISCELLANY OF MINOR SUB-TOPICS .Prayer test proposed by Elijah 1Ki 18:24-39 .Daily, in the morning Ps 5:3; 88:13; 143:8; Isa 33:2",
+      "alreadyInReader": true,
+      "status": "excerpt_based_editorial_triage_pending_full_nave",
+      "proposal": [
+        "reselect",
+        "祷告"
+      ]
+    },
+    {
+      "id": "r-p754.2",
+      "english": "REVERENCE",
+      "category": "灵性生活",
+      "referenceCount": 31,
+      "sourceExcerpt": "–For God Ge 17:3; Ex 3:5; 19:16-24; 34:29-35; Isa 45:9 –See FEAR OF GOD –For God’ s house Le 19:30; 26:2",
+      "alreadyInReader": false,
+      "status": "excerpt_based_editorial_triage_pending_full_nave",
+      "proposal": [
+        "merge_candidate",
+        "敬畏神"
+      ]
+    },
+    {
+      "id": "s-p678.2",
+      "english": "SELF-DENIAL",
+      "category": "灵性生活",
+      "referenceCount": 105,
+      "sourceExcerpt": "–General scriptures concerning Ge 22:1-12; 2Sa 24:24; Ps 132:3-5; Pr 16:32; 23:2; Da 10:3; Mt 5:29,30; 8:19-22; 10:37-39; 13:44-46; 16:24,25; 18:8,9; 19:12,21; Mr 2:14; 8:34,35; 9:43; 10:29; 12:43,44; Lu 5:11,27; 9:23,24,57-60; 14:26-33; 18:27-30; 21:2-4; Joh 12:25; Ac 20:22-24; 21:13; Ro 6:6; 8:12,13,35,36; 13:14; 14:1-22; 15:1-5; 1Co 6:12; 8:10-1",
+      "alreadyInReader": false,
+      "status": "excerpt_based_editorial_triage_pending_full_nave",
+      "proposal": [
+        "subset",
+        "舍己与跟随基督"
+      ]
+    },
+    {
+      "id": "t-p482.2",
+      "english": "TEMPTATION",
+      "category": "灵性生活",
+      "referenceCount": 182,
+      "sourceExcerpt": "–General scriptures concerning Ge 3:1-13; 20:6; Ex 34:12-16; De 7:25; 8:11-14,17,18; 13:3; 1Ch 21:1; 2Ch 32:30,31; Ps 119:165; Pr 1:10-17; 2:10-12,16; 4:14,15; 5:6-21; 6:27,28; 7:7-23; 9:15-17; 12:26; 13:14; 14:27; 16:29; 19:27; 28:10; Ec 7:26; Isa 33:15,16; Jer 2:24,25; 35:5-7; Ho 7:5; Am 2:12; Mt 4:1-11; 5:19; 12:45; 13:22; 18:6-9; 26:31,41; Mr 4",
+      "alreadyInReader": false,
+      "status": "excerpt_based_editorial_triage_pending_full_nave",
+      "proposal": [
+        "subset",
+        "面对试探"
+      ]
+    },
+    {
+      "id": "t-p563.2",
+      "english": "THANKFULNESS",
+      "category": "灵性生活",
+      "referenceCount": 275,
+      "sourceExcerpt": "–Jesus set an example of Mt 11:25; 26:27; Joh 11:41 –The heavenly host engage in Re 4:9; 7:11,12; 11:16,17 –Commanded Ps 50:14",
+      "alreadyInReader": true,
+      "status": "excerpt_based_editorial_triage_pending_full_nave",
+      "proposal": [
+        "reselect",
+        "感恩"
+      ]
+    },
+    {
+      "id": "w-p9.2",
+      "english": "WAITING",
+      "category": "灵性生活",
+      "referenceCount": 69,
+      "sourceExcerpt": "–Upon God .As the God of providence Jer 14:22 .As the God of salvation Ps 25:5",
+      "alreadyInReader": true,
+      "status": "excerpt_based_editorial_triage_pending_full_nave",
+      "proposal": [
+        "reselect",
+        "等候神"
+      ]
+    },
+    {
+      "id": "w-p212.2",
+      "english": "WATCHFULNESS",
+      "category": "灵性生活",
+      "referenceCount": 81,
+      "sourceExcerpt": "–General scriptures concerning Ex 23:13; 34:12; De 4:9,23; 6:17; 11:16; 12:13; 27:9; Jos 22:5; 23:11; 1Ki 2:3,4; 8:25; 2Ch 19:7; Ne 4:9; Job 36:18-21; Ps 39:1; 102:7; 119:9; 141:3; Pr 4:23,25,26; 8:34; 16:17; 28:26; Na 2:1; Hab 2:1; Mal 2:15; Mt 6:1; 16:6; 18:10; 24:4; 25:13; 24:42-51; 26:40,41; Mr 4:24; 13:9-23,32-37; Lu 8:18; 11:35; 12:15,35-40; ",
+      "alreadyInReader": false,
+      "status": "excerpt_based_editorial_triage_pending_full_nave",
+      "proposal": [
+        "candidate",
+        "警醒"
+      ]
+    },
+    {
+      "id": "w-p966.2",
+      "english": "WORSHIP",
+      "category": "灵性生活",
+      "referenceCount": 232,
+      "sourceExcerpt": "–To be rendered only to God Ex 20:3; De 5:7; 6:13; Mt 4:10; Lu 4:8; Ac 10:26; 14:15; Col 2:18; Re 19:10; 22:8 –Of Jesus .See JESUS, WORSHIP OF",
+      "alreadyInReader": false,
+      "status": "excerpt_based_editorial_triage_pending_full_nave",
+      "proposal": [
+        "subset",
+        "敬拜"
+      ]
+    }
+  ],
+  "clarke": [
+    {
+      "id": "CL-049",
+      "heading": "6. OF HEARING PRAYER",
+      "proposal": "祷告",
+      "paragraphs": [
+        {
+          "index": 0,
+          "references": [
+            {
+              "raw": "Job 22:27",
+              "book": "JOB",
+              "chapter": 22,
+              "verses": [
+                27
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 1,
+          "references": [
+            {
+              "raw": "Psalm 4:3",
+              "book": "PSA",
+              "chapter": 4,
+              "verses": [
+                3
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 2,
+          "references": [
+            {
+              "raw": "Psalm 34:6, 15, 17",
+              "book": "PSA",
+              "chapter": 34,
+              "verses": [
+                6,
+                15,
+                17
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 3,
+          "references": [
+            {
+              "raw": "Psalm 50:15",
+              "book": "PSA",
+              "chapter": 50,
+              "verses": [
+                15
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 4,
+          "references": [
+            {
+              "raw": "Psalm 65:2",
+              "book": "PSA",
+              "chapter": 65,
+              "verses": [
+                2
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 5,
+          "references": [
+            {
+              "raw": "Psalm 91:15",
+              "book": "PSA",
+              "chapter": 91,
+              "verses": [
+                15
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 6,
+          "references": [
+            {
+              "raw": "Psalm 145:19",
+              "book": "PSA",
+              "chapter": 145,
+              "verses": [
+                19
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 7,
+          "references": [
+            {
+              "raw": "Proverbs 15:29",
+              "book": "PRO",
+              "chapter": 15,
+              "verses": [
+                29
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 8,
+          "references": [
+            {
+              "raw": "Isaiah 30:19",
+              "book": "ISA",
+              "chapter": 30,
+              "verses": [
+                19
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 9,
+          "references": [
+            {
+              "raw": "Isaiah 58:9",
+              "book": "ISA",
+              "chapter": 58,
+              "verses": [
+                9
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 10,
+          "references": [
+            {
+              "raw": "Isaiah 65:24",
+              "book": "ISA",
+              "chapter": 65,
+              "verses": [
+                24
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 11,
+          "references": [
+            {
+              "raw": "Jeremiah 29:12",
+              "book": "JER",
+              "chapter": 29,
+              "verses": [
+                12
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 12,
+          "references": [
+            {
+              "raw": "Zechariah 13:9",
+              "book": "ZEC",
+              "chapter": 13,
+              "verses": [
+                9
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 13,
+          "references": [
+            {
+              "raw": "Matthew 7:7, 8, 11",
+              "book": "MAT",
+              "chapter": 7,
+              "verses": [
+                7,
+                8,
+                11
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 14,
+          "references": [
+            {
+              "raw": "Matthew 21:22",
+              "book": "MAT",
+              "chapter": 21,
+              "verses": [
+                22
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 15,
+          "references": [
+            {
+              "raw": "John 15:7",
+              "book": "JHN",
+              "chapter": 15,
+              "verses": [
+                7
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 16,
+          "references": [
+            {
+              "raw": "John 16:23, 24",
+              "book": "JHN",
+              "chapter": 16,
+              "verses": [
+                23,
+                24
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 17,
+          "references": [
+            {
+              "raw": "John 14:13, 14",
+              "book": "JHN",
+              "chapter": 14,
+              "verses": [
+                13,
+                14
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 18,
+          "references": [
+            {
+              "raw": "James 5:15, 16",
+              "book": "JAS",
+              "chapter": 5,
+              "verses": [
+                15,
+                16
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 19,
+          "references": [
+            {
+              "raw": "1John 3:22",
+              "book": "1JN",
+              "chapter": 3,
+              "verses": [
+                22
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 20,
+          "references": [
+            {
+              "raw": "1John 5:14-16",
+              "book": "1JN",
+              "chapter": 5,
+              "verses": [
+                14,
+                15,
+                16
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        }
+      ]
+    },
+    {
+      "id": "CL-061",
+      "heading": "A BLESSING UPON ORDINANCES",
+      "proposal": "敬拜（礼仪语境）",
+      "paragraphs": [
+        {
+          "index": 0,
+          "references": [
+            {
+              "raw": "Psalm 36:8, 9",
+              "book": "PSA",
+              "chapter": 36,
+              "verses": [
+                8,
+                9
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 1,
+          "references": [
+            {
+              "raw": "Psalm 63:2-5",
+              "book": "PSA",
+              "chapter": 63,
+              "verses": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 2,
+          "references": [
+            {
+              "raw": "Song of Solomon 2:3",
+              "book": "SNG",
+              "chapter": 2,
+              "verses": [
+                3
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 3,
+          "references": [
+            {
+              "raw": "Psalm 92:13",
+              "book": "PSA",
+              "chapter": 92,
+              "verses": [
+                13
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 4,
+          "references": [
+            {
+              "raw": "Psalm 68:24",
+              "book": "PSA",
+              "chapter": 68,
+              "verses": [
+                24
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 5,
+          "references": [
+            {
+              "raw": "Psalm 65:4",
+              "book": "PSA",
+              "chapter": 65,
+              "verses": [
+                4
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 6,
+          "references": [
+            {
+              "raw": "Psalm 89:15, 16",
+              "book": "PSA",
+              "chapter": 89,
+              "verses": [
+                15,
+                16
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 7,
+          "references": [
+            {
+              "raw": "Psalm 84:4, 11",
+              "book": "PSA",
+              "chapter": 84,
+              "verses": [
+                4,
+                11
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 8,
+          "references": [
+            {
+              "raw": "Isaiah 48:17",
+              "book": "ISA",
+              "chapter": 48,
+              "verses": [
+                17
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 9,
+          "references": [
+            {
+              "raw": "Isaiah 12:3",
+              "book": "ISA",
+              "chapter": 12,
+              "verses": [
+                3
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 10,
+          "references": [
+            {
+              "raw": "Isaiah 60:7",
+              "book": "ISA",
+              "chapter": 60,
+              "verses": [
+                7
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 11,
+          "references": [
+            {
+              "raw": "Matthew 18:20",
+              "book": "MAT",
+              "chapter": 18,
+              "verses": [
+                20
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        }
+      ]
+    },
+    {
+      "id": "CL-062",
+      "heading": "11. OF GRACE AGAINST SIN AND TEMPTATION",
+      "proposal": "面对试探",
+      "paragraphs": [
+        {
+          "index": 0,
+          "references": [
+            {
+              "raw": "Hosea 14:8",
+              "book": "HOS",
+              "chapter": 14,
+              "verses": [
+                8
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 1,
+          "references": [
+            {
+              "raw": "Romans 7:24, 25",
+              "book": "ROM",
+              "chapter": 7,
+              "verses": [
+                24,
+                25
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 2,
+          "references": [
+            {
+              "raw": "Romans 6:6, 14",
+              "book": "ROM",
+              "chapter": 6,
+              "verses": [
+                6,
+                14
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 3,
+          "references": [
+            {
+              "raw": "Galatians 5:16",
+              "book": "GAL",
+              "chapter": 5,
+              "verses": [
+                16
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 4,
+          "references": [
+            {
+              "raw": "John 8:32",
+              "book": "JHN",
+              "chapter": 8,
+              "verses": [
+                32
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 5,
+          "references": [
+            {
+              "raw": "John 15:2",
+              "book": "JHN",
+              "chapter": 15,
+              "verses": [
+                2
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 6,
+          "references": [
+            {
+              "raw": "Romans 8:2-4",
+              "book": "ROM",
+              "chapter": 8,
+              "verses": [
+                2,
+                3,
+                4
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        }
+      ]
+    },
+    {
+      "id": "CL-063",
+      "heading": "AGAINST TEMPTATION",
+      "proposal": "面对试探",
+      "paragraphs": [
+        {
+          "index": 0,
+          "references": [
+            {
+              "raw": "Romans 8:37",
+              "book": "ROM",
+              "chapter": 8,
+              "verses": [
+                37
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 1,
+          "references": [
+            {
+              "raw": "1Corinthians 10:13",
+              "book": "1CO",
+              "chapter": 10,
+              "verses": [
+                13
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 2,
+          "references": [
+            {
+              "raw": "Ecclesiastes 7:18",
+              "book": "ECC",
+              "chapter": 7,
+              "verses": [
+                18
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 3,
+          "references": [
+            {
+              "raw": "2Peter 2:9",
+              "book": "2PE",
+              "chapter": 2,
+              "verses": [
+                9
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 4,
+          "references": [
+            {
+              "raw": "2Corinthians 12:9",
+              "book": "2CO",
+              "chapter": 12,
+              "verses": [
+                9
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 5,
+          "references": [
+            {
+              "raw": "Hebrews 2:18",
+              "book": "HEB",
+              "chapter": 2,
+              "verses": [
+                18
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 6,
+          "references": [
+            {
+              "raw": "1John 4:4",
+              "book": "1JN",
+              "chapter": 4,
+              "verses": [
+                4
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        }
+      ]
+    },
+    {
+      "id": "CL-095",
+      "heading": "HELP IN PRAYER",
+      "proposal": "祷告",
+      "paragraphs": [
+        {
+          "index": 0,
+          "references": [
+            {
+              "raw": "Galatians 4:6",
+              "book": "GAL",
+              "chapter": 4,
+              "verses": [
+                6
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 1,
+          "references": [
+            {
+              "raw": "Zechariah 12:10",
+              "book": "ZEC",
+              "chapter": 12,
+              "verses": [
+                10
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 2,
+          "references": [
+            {
+              "raw": "Romans 8:15, 26, 27",
+              "book": "ROM",
+              "chapter": 8,
+              "verses": [
+                15,
+                26,
+                27
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 3,
+          "references": [
+            {
+              "raw": "Psalm 10:17",
+              "book": "PSA",
+              "chapter": 10,
+              "verses": [
+                17
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        }
+      ]
+    },
+    {
+      "id": "CL-120",
+      "heading": "CONFESSING CHRIST",
+      "proposal": "承认基督",
+      "paragraphs": [
+        {
+          "index": 0,
+          "references": [
+            {
+              "raw": "1John 4:15",
+              "book": "1JN",
+              "chapter": 4,
+              "verses": [
+                15
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 1,
+          "references": [
+            {
+              "raw": "Matthew 10:32",
+              "book": "MAT",
+              "chapter": 10,
+              "verses": [
+                32
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 2,
+          "references": [
+            {
+              "raw": "Romans 10:9, 10",
+              "book": "ROM",
+              "chapter": 10,
+              "verses": [
+                9,
+                10
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        }
+      ]
+    },
+    {
+      "id": "CL-124",
+      "heading": "CONFESSION OF SIN",
+      "proposal": "认罪",
+      "paragraphs": [
+        {
+          "index": 0,
+          "references": [
+            {
+              "raw": "Proverbs 28:13",
+              "book": "PRO",
+              "chapter": 28,
+              "verses": [
+                13
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 1,
+          "references": [
+            {
+              "raw": "Psalm 32:5, 7",
+              "book": "PSA",
+              "chapter": 32,
+              "verses": [
+                5,
+                7
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 2,
+          "references": [
+            {
+              "raw": "1John 1:9",
+              "book": "1JN",
+              "chapter": 1,
+              "verses": [
+                9
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 3,
+          "references": [
+            {
+              "raw": "Luke 15:21, 22",
+              "book": "LUK",
+              "chapter": 15,
+              "verses": [
+                21,
+                22
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 4,
+          "references": [
+            {
+              "raw": "Leviticus 26:40-42",
+              "book": "LEV",
+              "chapter": 26,
+              "verses": [
+                40,
+                41,
+                42
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 5,
+          "references": [
+            {
+              "raw": "Jeremiah 3:12, 13",
+              "book": "JER",
+              "chapter": 3,
+              "verses": [
+                12,
+                13
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        }
+      ]
+    },
+    {
+      "id": "CL-130",
+      "heading": "6. TO TRUSTING AND PATIENTLY WAITING ON GOD",
+      "proposal": "等候神",
+      "paragraphs": [
+        {
+          "index": 0,
+          "references": [
+            {
+              "raw": "Psalm 18:30",
+              "book": "PSA",
+              "chapter": 18,
+              "verses": [
+                30
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 1,
+          "references": [
+            {
+              "raw": "Psalm 2:12",
+              "book": "PSA",
+              "chapter": 2,
+              "verses": [
+                12
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 2,
+          "references": [
+            {
+              "raw": "Psalm 125:1",
+              "book": "PSA",
+              "chapter": 125,
+              "verses": [
+                1
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 3,
+          "references": [
+            {
+              "raw": "Psalm 27:14",
+              "book": "PSA",
+              "chapter": 27,
+              "verses": [
+                14
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 4,
+          "references": [
+            {
+              "raw": "Psalm 31:19, 24",
+              "book": "PSA",
+              "chapter": 31,
+              "verses": [
+                19,
+                24
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 5,
+          "references": [
+            {
+              "raw": "Psalm 26:1",
+              "book": "PSA",
+              "chapter": 26,
+              "verses": [
+                1
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 6,
+          "references": [
+            {
+              "raw": "Psalm 34:8; 84:12",
+              "book": "PSA",
+              "chapter": 34,
+              "verses": [
+                8
+              ],
+              "missing": []
+            },
+            {
+              "raw": "Psalm 34:8; 84:12",
+              "book": "PSA",
+              "chapter": 84,
+              "verses": [
+                12
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 7,
+          "references": [
+            {
+              "raw": "Psalm 40:4",
+              "book": "PSA",
+              "chapter": 40,
+              "verses": [
+                4
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 8,
+          "references": [
+            {
+              "raw": "Psalm 56:4",
+              "book": "PSA",
+              "chapter": 56,
+              "verses": [
+                4
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 9,
+          "references": [
+            {
+              "raw": "Isaiah 25:9",
+              "book": "ISA",
+              "chapter": 25,
+              "verses": [
+                9
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 10,
+          "references": [
+            {
+              "raw": "Psalm 112:7, 8",
+              "book": "PSA",
+              "chapter": 112,
+              "verses": [
+                7,
+                8
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 11,
+          "references": [
+            {
+              "raw": "Psalms 37:3, 9, 40",
+              "book": "PSA",
+              "chapter": 37,
+              "verses": [
+                3,
+                9,
+                40
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 12,
+          "references": [
+            {
+              "raw": "Isaiah 30:18",
+              "book": "ISA",
+              "chapter": 30,
+              "verses": [
+                18
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 13,
+          "references": [
+            {
+              "raw": "Isaiah 49:23",
+              "book": "ISA",
+              "chapter": 49,
+              "verses": [
+                23
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 14,
+          "references": [
+            {
+              "raw": "Proverbs 28:25",
+              "book": "PRO",
+              "chapter": 28,
+              "verses": [
+                25
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 15,
+          "references": [
+            {
+              "raw": "Psalm 146:5",
+              "book": "PSA",
+              "chapter": 146,
+              "verses": [
+                5
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 16,
+          "references": [
+            {
+              "raw": "Proverbs 16:3, 20",
+              "book": "PRO",
+              "chapter": 16,
+              "verses": [
+                3,
+                20
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 17,
+          "references": [
+            {
+              "raw": "Isaiah 26:3, 4",
+              "book": "ISA",
+              "chapter": 26,
+              "verses": [
+                3,
+                4
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 18,
+          "references": [
+            {
+              "raw": "Jeremiah 17:7, 8",
+              "book": "JER",
+              "chapter": 17,
+              "verses": [
+                7,
+                8
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 19,
+          "references": [
+            {
+              "raw": "Romans 8:24",
+              "book": "ROM",
+              "chapter": 8,
+              "verses": [
+                24
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 20,
+          "references": [
+            {
+              "raw": "Nahum 1:7",
+              "book": "NAM",
+              "chapter": 1,
+              "verses": [
+                7
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 21,
+          "references": [
+            {
+              "raw": "Proverbs 29:25",
+              "book": "PRO",
+              "chapter": 29,
+              "verses": [
+                25
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 22,
+          "references": [
+            {
+              "raw": "1Peter 5:7",
+              "book": "1PE",
+              "chapter": 5,
+              "verses": [
+                7
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 23,
+          "references": [
+            {
+              "raw": "Micah 7:7",
+              "book": "MIC",
+              "chapter": 7,
+              "verses": [
+                7
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 24,
+          "references": [
+            {
+              "raw": "Isaiah 57:13",
+              "book": "ISA",
+              "chapter": 57,
+              "verses": [
+                13
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 25,
+          "references": [
+            {
+              "raw": "Psalm 34:22",
+              "book": "PSA",
+              "chapter": 34,
+              "verses": [
+                22
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 26,
+          "references": [
+            {
+              "raw": "Lamentations 3:25, 26",
+              "book": "LAM",
+              "chapter": 3,
+              "verses": [
+                25,
+                26
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        }
+      ]
+    },
+    {
+      "id": "CL-131",
+      "heading": "7. TO THE FEAR OF GOD",
+      "proposal": "敬畏神",
+      "paragraphs": [
+        {
+          "index": 0,
+          "references": [
+            {
+              "raw": "Psalm 85:9",
+              "book": "PSA",
+              "chapter": 85,
+              "verses": [
+                9
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 1,
+          "references": [
+            {
+              "raw": "Psalm 115:13",
+              "book": "PSA",
+              "chapter": 115,
+              "verses": [
+                13
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 2,
+          "references": [
+            {
+              "raw": "Proverbs 16:6",
+              "book": "PRO",
+              "chapter": 16,
+              "verses": [
+                6
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 3,
+          "references": [
+            {
+              "raw": "Ecclesiastes 8:12",
+              "book": "ECC",
+              "chapter": 8,
+              "verses": [
+                12
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 4,
+          "references": [
+            {
+              "raw": "Psalm 128:1",
+              "book": "PSA",
+              "chapter": 128,
+              "verses": [
+                1
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 5,
+          "references": [
+            {
+              "raw": "Psalm 31:19",
+              "book": "PSA",
+              "chapter": 31,
+              "verses": [
+                19
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 6,
+          "references": [
+            {
+              "raw": "Psalm 25:14",
+              "book": "PSA",
+              "chapter": 25,
+              "verses": [
+                14
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 7,
+          "references": [
+            {
+              "raw": "Psalm 103:11",
+              "book": "PSA",
+              "chapter": 103,
+              "verses": [
+                11
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 8,
+          "references": [
+            {
+              "raw": "Proverbs 3:7, 8",
+              "book": "PRO",
+              "chapter": 3,
+              "verses": [
+                7,
+                8
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 9,
+          "references": [
+            {
+              "raw": "Proverbs 14:26, 27",
+              "book": "PRO",
+              "chapter": 14,
+              "verses": [
+                26,
+                27
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 10,
+          "references": [
+            {
+              "raw": "Psalm 147:11",
+              "book": "PSA",
+              "chapter": 147,
+              "verses": [
+                11
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 11,
+          "references": [
+            {
+              "raw": "Luke 1:50",
+              "book": "LUK",
+              "chapter": 1,
+              "verses": [
+                50
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 12,
+          "references": [
+            {
+              "raw": "Acts 13:26",
+              "book": "ACT",
+              "chapter": 13,
+              "verses": [
+                26
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 13,
+          "references": [
+            {
+              "raw": "Acts 10:35",
+              "book": "ACT",
+              "chapter": 10,
+              "verses": [
+                35
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 14,
+          "references": [
+            {
+              "raw": "Malachi 4:2",
+              "book": "MAL",
+              "chapter": 4,
+              "verses": [
+                2
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 15,
+          "references": [
+            {
+              "raw": "Proverbs 19:23",
+              "book": "PRO",
+              "chapter": 19,
+              "verses": [
+                23
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        }
+      ]
+    },
+    {
+      "id": "CL-132",
+      "heading": "HONORING GOD",
+      "proposal": "荣耀神",
+      "paragraphs": [
+        {
+          "index": 0,
+          "references": [
+            {
+              "raw": "1Samuel 2:30",
+              "book": "1SA",
+              "chapter": 2,
+              "verses": [
+                30
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 1,
+          "references": [
+            {
+              "raw": "Proverbs 3:9, 10",
+              "book": "PRO",
+              "chapter": 3,
+              "verses": [
+                9,
+                10
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        }
+      ]
+    },
+    {
+      "id": "CL-133",
+      "heading": "8. TO PRAYER",
+      "proposal": "祷告",
+      "paragraphs": [
+        {
+          "index": 0,
+          "references": [
+            {
+              "raw": "Psalm 145:18",
+              "book": "PSA",
+              "chapter": 145,
+              "verses": [
+                18
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 1,
+          "references": [
+            {
+              "raw": "Psalm 18:3",
+              "book": "PSA",
+              "chapter": 18,
+              "verses": [
+                3
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 2,
+          "references": [
+            {
+              "raw": "Job 33:26",
+              "book": "JOB",
+              "chapter": 33,
+              "verses": [
+                26
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 3,
+          "references": [
+            {
+              "raw": "Psalm 10:17",
+              "book": "PSA",
+              "chapter": 10,
+              "verses": [
+                17
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 4,
+          "references": [
+            {
+              "raw": "Exodus 34:24",
+              "book": "EXO",
+              "chapter": 34,
+              "verses": [
+                24
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 5,
+          "references": [
+            {
+              "raw": "Deuteronomy 4:7",
+              "book": "DEU",
+              "chapter": 4,
+              "verses": [
+                7
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 6,
+          "references": [
+            {
+              "raw": "Psalms 86:5, 7",
+              "book": "PSA",
+              "chapter": 86,
+              "verses": [
+                5,
+                7
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 7,
+          "references": [
+            {
+              "raw": "Psalm 73:28",
+              "book": "PSA",
+              "chapter": 73,
+              "verses": [
+                28
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 8,
+          "references": [
+            {
+              "raw": "James 4:8",
+              "book": "JAS",
+              "chapter": 4,
+              "verses": [
+                8
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 9,
+          "references": [
+            {
+              "raw": "Joel 2:32",
+              "book": "JOL",
+              "chapter": 2,
+              "verses": [
+                32
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 10,
+          "references": [
+            {
+              "raw": "Psalm 6:9",
+              "book": "PSA",
+              "chapter": 6,
+              "verses": [
+                9
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 11,
+          "references": [
+            {
+              "raw": "Jeremiah 33:3",
+              "book": "JER",
+              "chapter": 33,
+              "verses": [
+                3
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 12,
+          "references": [
+            {
+              "raw": "Ezekiel 36:37",
+              "book": "EZK",
+              "chapter": 36,
+              "verses": [
+                37
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 13,
+          "references": [
+            {
+              "raw": "Hebrews 4:14-16",
+              "book": "HEB",
+              "chapter": 4,
+              "verses": [
+                14,
+                15,
+                16
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 14,
+          "references": [
+            {
+              "raw": "Psalm 55:17",
+              "book": "PSA",
+              "chapter": 55,
+              "verses": [
+                17
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 15,
+          "references": [
+            {
+              "raw": "Job 22:21",
+              "book": "JOB",
+              "chapter": 22,
+              "verses": [
+                21
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 16,
+          "references": [
+            {
+              "raw": "Romans 10:12, 13",
+              "book": "ROM",
+              "chapter": 10,
+              "verses": [
+                12,
+                13
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        }
+      ]
+    },
+    {
+      "id": "CL-134",
+      "heading": "SEEKING GOD",
+      "proposal": "寻求神",
+      "paragraphs": [
+        {
+          "index": 0,
+          "references": [
+            {
+              "raw": "1Chronicles 28:9",
+              "book": "1CH",
+              "chapter": 28,
+              "verses": [
+                9
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 1,
+          "references": [
+            {
+              "raw": "Jeremiah 29:13",
+              "book": "JER",
+              "chapter": 29,
+              "verses": [
+                13
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 2,
+          "references": [
+            {
+              "raw": "Deuteronomy 4:29",
+              "book": "DEU",
+              "chapter": 4,
+              "verses": [
+                29
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 3,
+          "references": [
+            {
+              "raw": "Job 8:5, 6",
+              "book": "JOB",
+              "chapter": 8,
+              "verses": [
+                5,
+                6
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 4,
+          "references": [
+            {
+              "raw": "Amos 5:4",
+              "book": "AMO",
+              "chapter": 5,
+              "verses": [
+                4
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 5,
+          "references": [
+            {
+              "raw": "Psalm 69:32",
+              "book": "PSA",
+              "chapter": 69,
+              "verses": [
+                32
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 6,
+          "references": [
+            {
+              "raw": "Psalm 9:10",
+              "book": "PSA",
+              "chapter": 9,
+              "verses": [
+                10
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 7,
+          "references": [
+            {
+              "raw": "Isaiah 45:19",
+              "book": "ISA",
+              "chapter": 45,
+              "verses": [
+                19
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 8,
+          "references": [
+            {
+              "raw": "Ezra 8:22",
+              "book": "EZR",
+              "chapter": 8,
+              "verses": [
+                22
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 9,
+          "references": [
+            {
+              "raw": "Hosea 10:12",
+              "book": "HOS",
+              "chapter": 10,
+              "verses": [
+                12
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 10,
+          "references": [
+            {
+              "raw": "Lamentations 3:25",
+              "book": "LAM",
+              "chapter": 3,
+              "verses": [
+                25
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 11,
+          "references": [
+            {
+              "raw": "Acts 17:27",
+              "book": "ACT",
+              "chapter": 17,
+              "verses": [
+                27
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 12,
+          "references": [
+            {
+              "raw": "2Chronicles 15:2",
+              "book": "2CH",
+              "chapter": 15,
+              "verses": [
+                2
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 13,
+          "references": [
+            {
+              "raw": "Hebrews 11:6",
+              "book": "HEB",
+              "chapter": 11,
+              "verses": [
+                6
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        }
+      ]
+    },
+    {
+      "id": "CL-135",
+      "heading": "SECRET PRAYER",
+      "proposal": "祷告",
+      "paragraphs": [
+        {
+          "index": 0,
+          "references": [
+            {
+              "raw": "Matthew 6:6",
+              "book": "MAT",
+              "chapter": 6,
+              "verses": [
+                6
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        }
+      ]
+    },
+    {
+      "id": "CL-136",
+      "heading": "PRAISING GOD",
+      "proposal": "赞美",
+      "paragraphs": [
+        {
+          "index": 0,
+          "references": [
+            {
+              "raw": "Psalm 135:3",
+              "book": "PSA",
+              "chapter": 135,
+              "verses": [
+                3
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 1,
+          "references": [
+            {
+              "raw": "Psalm 69:30, 31",
+              "book": "PSA",
+              "chapter": 69,
+              "verses": [
+                30,
+                31
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 2,
+          "references": [
+            {
+              "raw": "Psalm 92:1, 2",
+              "book": "PSA",
+              "chapter": 92,
+              "verses": [
+                1,
+                2
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        }
+      ]
+    },
+    {
+      "id": "CL-145",
+      "heading": "11. MEDITATION",
+      "proposal": "默想",
+      "paragraphs": [
+        {
+          "index": 0,
+          "references": [
+            {
+              "raw": "Proverbs 14:22",
+              "book": "PRO",
+              "chapter": 14,
+              "verses": [
+                22
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 1,
+          "references": [
+            {
+              "raw": "Psalm 37:31",
+              "book": "PSA",
+              "chapter": 37,
+              "verses": [
+                31
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 2,
+          "references": [
+            {
+              "raw": "Joshua 1:8",
+              "book": "JOS",
+              "chapter": 1,
+              "verses": [
+                8
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 3,
+          "references": [
+            {
+              "raw": "Deuteronomy 11:18, 21",
+              "book": "DEU",
+              "chapter": 11,
+              "verses": [
+                18,
+                21
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 4,
+          "references": [
+            {
+              "raw": "Psalm 119:9",
+              "book": "PSA",
+              "chapter": 119,
+              "verses": [
+                9
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 5,
+          "references": [
+            {
+              "raw": "Isaiah 64:5",
+              "book": "ISA",
+              "chapter": 64,
+              "verses": [
+                5
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 6,
+          "references": [
+            {
+              "raw": "Proverbs 4:26",
+              "book": "PRO",
+              "chapter": 4,
+              "verses": [
+                26
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 7,
+          "references": [
+            {
+              "raw": "Psalm 63:5, 6",
+              "book": "PSA",
+              "chapter": 63,
+              "verses": [
+                5,
+                6
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 8,
+          "references": [
+            {
+              "raw": "Psalm 103:17, 18",
+              "book": "PSA",
+              "chapter": 103,
+              "verses": [
+                17,
+                18
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 9,
+          "references": [
+            {
+              "raw": "Psalm 1:2, 3",
+              "book": "PSA",
+              "chapter": 1,
+              "verses": [
+                2,
+                3
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        }
+      ]
+    },
+    {
+      "id": "CL-146",
+      "heading": "12. TO FASTING",
+      "proposal": "禁食与祷告",
+      "paragraphs": [
+        {
+          "index": 0,
+          "references": [
+            {
+              "raw": "Joel 2:15-18",
+              "book": "JOL",
+              "chapter": 2,
+              "verses": [
+                15,
+                16,
+                17,
+                18
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        }
+      ]
+    },
+    {
+      "id": "CL-147",
+      "heading": "FASTING IN SECRET",
+      "proposal": "禁食与祷告",
+      "paragraphs": [
+        {
+          "index": 0,
+          "references": [
+            {
+              "raw": "Matthew 6:17, 18",
+              "book": "MAT",
+              "chapter": 6,
+              "verses": [
+                17,
+                18
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        }
+      ]
+    },
+    {
+      "id": "CL-152",
+      "heading": "16. TO WATCHFULNESS",
+      "proposal": "警醒",
+      "paragraphs": [
+        {
+          "index": 0,
+          "references": [
+            {
+              "raw": "1Corinthians 10:12",
+              "book": "1CO",
+              "chapter": 10,
+              "verses": [
+                12
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 1,
+          "references": [
+            {
+              "raw": "Proverbs 28:14",
+              "book": "PRO",
+              "chapter": 28,
+              "verses": [
+                14
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 2,
+          "references": [
+            {
+              "raw": "Mark 13:35, 36, 37",
+              "book": "MRK",
+              "chapter": 13,
+              "verses": [
+                35,
+                36,
+                37
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 3,
+          "references": [
+            {
+              "raw": "Revelation 16:15",
+              "book": "REV",
+              "chapter": 16,
+              "verses": [
+                15
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 4,
+          "references": [
+            {
+              "raw": "Luke 12:37, 38",
+              "book": "LUK",
+              "chapter": 12,
+              "verses": [
+                37,
+                38
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        }
+      ]
+    },
+    {
+      "id": "CL-171",
+      "heading": "TO THE SUPPORTING GOD'S MINISTERS AND WORSHIP",
+      "proposal": "敬拜（事奉语境）",
+      "paragraphs": [
+        {
+          "index": 0,
+          "references": [
+            {
+              "raw": "Proverbs 3:9, 10",
+              "book": "PRO",
+              "chapter": 3,
+              "verses": [
+                9,
+                10
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 1,
+          "references": [
+            {
+              "raw": "Deuteronomy 14:29",
+              "book": "DEU",
+              "chapter": 14,
+              "verses": [
+                29
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 2,
+          "references": [
+            {
+              "raw": "Malachi 3:10-12",
+              "book": "MAL",
+              "chapter": 3,
+              "verses": [
+                10,
+                11,
+                12
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 3,
+          "references": [
+            {
+              "raw": "Galatians 6:6-8",
+              "book": "GAL",
+              "chapter": 6,
+              "verses": [
+                6,
+                7,
+                8
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        },
+        {
+          "index": 4,
+          "references": [
+            {
+              "raw": "Philippians 4:17-19",
+              "book": "PHP",
+              "chapter": 4,
+              "verses": [
+                17,
+                18,
+                19
+              ],
+              "missing": []
+            }
+          ],
+          "status": "pending_context_and_card_mapping"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "REVERENCE records f-p411.2 and r-p754.2 retain separate source IDs; merge only after full comparison.",
+    "Prayer missing reference from existing runtime remains unresolved.",
+    "Fasting and self-denial require context; no health instructions or literal self-injury interpretation."
+  ],
+  "limitations": "Nave excerpt triage; Clarke heading and reference inventory only. Runtime unchanged."
+}

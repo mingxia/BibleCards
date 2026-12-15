@@ -1,0 +1,24 @@
+{
+  "name": "卡片圣经 · BibleCards",
+  "short_name": "卡片圣经",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f3ee",
+  "theme_color": "#873f37",
+  "lang": "zh-CN",
+  "description": "一张卡片，一段经文，一刻陪伴。",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

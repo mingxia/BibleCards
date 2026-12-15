@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#80263f"><title>听读圣经 · V6.9</title>
+<style>
+:root{--wine:#80263f;--wine-dark:#5c172d;--rose:#f8e9e9;--ink:#271b20;--cream:#fffaf6;--line:#ebdcda;--font-size:32px}*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink)}body{background:#f6efe9}button{font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}button:focus-visible{outline:3px solid #e6af42;outline-offset:3px}.app{height:100dvh;max-width:520px;margin:auto;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom);background:linear-gradient(180deg,#722038 0,#832c45 26%,#fdf7f3 26%,#fdf9f6 100%);box-shadow:0 12px 60px #44202c20;display:flex;flex-direction:column;overflow:hidden}.top{flex:none;height:69px;display:flex;align-items:center;justify-content:space-between;padding:12px 22px 8px;color:white}.brand{display:flex;align-items:center;gap:9px;font-size:25px;font-weight:750;letter-spacing:.5px}.brand svg{width:29px;height:29px}.settings{font-size:26px;color:white;background:transparent;border:0;padding:6px 5px}.stage{min-height:0;flex:1;padding:7px 15px 10px;display:flex;flex-direction:column}.card{min-height:0;flex:1;position:relative;display:flex;flex-direction:column;overflow:hidden;background:linear-gradient(180deg,#fffefd,#fffaf6);border-radius:30px;border:1px solid #f1e8e3;box-shadow:0 14px 35px #5d2c3223,0 3px 8px #6e3b3b11;touch-action:none;user-select:none;-webkit-user-select:none;transition:transform .17s ease,opacity .17s ease}.card.moving{opacity:.45;transform:translate(var(--dx,0),var(--dy,0))}.card-heading{flex:none;padding:26px 23px 13px;display:flex;justify-content:space-between;align-items:center;gap:8px}.reference{font-size:21px;font-weight:800}.count{font-size:12px;font-weight:650;color:#8a4255;background:#f9eded;padding:7px 10px;border-radius:30px;white-space:nowrap}.verses{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:15px 20px 20px;display:flex;flex-direction:column;justify-content:safe center;gap:19px;scrollbar-width:none}.verses::-webkit-scrollbar{display:none}.verse{font-size:var(--font-size);font-weight:650;line-height:1.58;letter-spacing:.02em;border-radius:19px;padding:5px 9px;transition:background .2s ease;cursor:pointer}.verse.active{background:linear-gradient(120deg,#ffedaf,#fff2c8);box-shadow:0 1px 0 #f4db89 inset}.verse-number{font-size:.58em;color:#862e48;margin-right:10px;font-weight:800;vertical-align:3px}.card-bottom{flex:none;height:48px;display:flex;align-items:center;justify-content:center;color:#9e6e7a;font-size:13px;font-weight:600}.onboarding{position:absolute;inset:0;z-index:4;background:#fffaf4ee;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;padding:25px;text-align:center;backdrop-filter:blur(5px)}.onboarding h2{font-size:25px;margin:0 0 5px;color:#642039}.onboarding p{font-size:15px;line-height:1.5;color:#886776;margin:0}.guide{display:flex;gap:13px;align-items:center;text-align:left;background:white;border:1px solid #efdfdc;border-radius:18px;padding:17px 20px;width:100%;max-width:310px;box-shadow:0 3px 10px #6d34520b}.guide-mark{font-size:28px;color:#80263f;min-width:58px}.guide b{font-size:18px}.guide small{display:block;color:#987780;font-size:13px;margin-top:4px}.start{background:linear-gradient(120deg,#ab4861,#7a243e);color:white;border:0;border-radius:17px;padding:15px 50px;font-size:20px;font-weight:750;margin-top:5px}.footer{flex:none;display:flex;align-items:center;justify-content:center;gap:30px;min-height:89px;padding:14px 18px 18px}.toggle-item{display:flex;gap:10px;align-items:center;background:#fff9f7;border:1px solid #edd8d7;border-radius:50px;padding:11px 14px;box-shadow:0 2px 7px #542b3811;white-space:nowrap;cursor:pointer}.toggle-name{font-size:17px;font-weight:750;color:#69253b}.switch{position:relative;width:46px;height:28px;background:#d9c7c9;border-radius:99px;transition:background .18s;flex:none}.switch:after{content:"";position:absolute;width:22px;height:22px;top:3px;left:3px;border-radius:50%;background:white;box-shadow:0 1px 4px #0002;transition:transform .18s}.toggle-item[aria-checked="true"] .switch{background:var(--wine)}.toggle-item[aria-checked="true"] .switch:after{transform:translateX(18px)}.footer .toggle-item:disabled{opacity:.5}.overlay{position:fixed;inset:0;background:#24131a88;display:flex;align-items:flex-end;justify-content:center;z-index:15}.sheet{background:#fffaf7;max-width:520px;width:100%;border-radius:25px 25px 0 0;padding:24px 25px max(28px,env(safe-area-inset-bottom));box-shadow:0 -10px 40px #32172530}.sheet-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px}.sheet h2{margin:0;font-size:23px}.sheet-close{background:#f8e7e8;border:0;border-radius:50%;width:39px;height:39px;color:#7f2d45;font-size:21px}.setting-row{padding:18px 0;border-top:1px solid #f1e0dd;display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:17px;font-weight:650}.setting-row button{background:#f8e9e7;color:#75253c;border:1px solid #eec7cd;border-radius:12px;min-width:43px;height:40px;font-weight:750}.setting-actions{display:flex;gap:9px;align-items:center}.setting-row select{font-size:17px;border-radius:9px;padding:8px;background:white;border:1px solid #e0bdc5}.helper{font-size:13px;line-height:1.7;color:#876b72}.hidden{display:none!important}.toast{position:fixed;left:50%;bottom:110px;transform:translateX(-50%);background:#5b2337;color:white;border-radius:30px;padding:11px 18px;font-size:14px;z-index:22;pointer-events:none;text-align:center;max-width:90%}
+@media(min-width:620px){body{padding:25px}.app{height:calc(100dvh - 50px);max-height:900px;border-radius:40px;border:9px solid #30292a;box-shadow:0 18px 80px #542c3933}.overlay{align-items:center}.sheet{border-radius:25px}}@media(max-height:690px){.top{height:55px}.stage{padding-top:3px}.card-heading{padding:18px 19px 8px}.verses{gap:9px;padding:6px 15px}.card-bottom{height:30px}.footer{min-height:72px;padding:8px 13px 12px;gap:12px}.toggle-item{padding:8px 11px}.reference{font-size:19px}}@media(max-width:360px){.footer{gap:10px}.toggle-item{gap:7px;padding:9px}.toggle-name{font-size:15px}.card-heading{padding:18px 15px 8px}.reference{font-size:19px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important}}
+
+/* 全本经文版: 保持原视觉规格，减少小屏卡片内的额外空间 */
+.verses{gap:12px;justify-content:flex-start;touch-action:none}
+.verse{padding:4px 9px}
+.verse .sentence{border-radius:8px}
+.verse .sentence.active{background:linear-gradient(120deg,#ffedaf,#fff2c8);box-shadow:0 1px 0 #f4db89 inset}
+.verse.active{background:transparent;box-shadow:none}
+.card-bottom{height:34px}
+@media(max-height:740px){.card-heading{padding-top:19px}.verses{gap:8px;padding-top:4px;padding-bottom:8px}.card-bottom{height:23px}}
+
+/* 纸质圣经经节定位：沿用原有字体、配色、字号 */
+.top-actions{display:flex;align-items:center;gap:9px}
+.locate-trigger{display:flex;align-items:center;gap:6px;color:#fff;background:#ffffff1e;border:1px solid #ffffff5a;border-radius:16px;padding:9px 12px;font-size:16px;font-weight:750}
+.locate-trigger svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.locate-sheet .sheet-header{margin-bottom:8px}.locate-hint{color:#86626f;font-size:15px;line-height:1.55;margin:0 0 18px}
+.locate-field{display:flex;flex-direction:column;gap:8px}.locate-field label{color:#653048;font-size:16px;font-weight:750}
+.locate-field select{width:100%;min-height:55px;border:1px solid #e7ccd0;border-radius:14px;background:#fff;color:#281d22;font-size:20px;font-weight:650;padding:9px 14px}
+.locate-fields{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.locate-submit{width:100%;margin-top:24px;min-height:58px;border:0;border-radius:17px;color:white;background:var(--wine);font-size:20px;font-weight:800}
+.verse .sentence.located{background:linear-gradient(120deg,#ffedaf,#fff2c8);box-shadow:0 1px 0 #f4db89 inset;border-radius:8px}
+.locate-note{margin:13px 0 0;color:#956e7a;font-size:13px;line-height:1.5;text-align:center}
+.locate-sheet{max-height:90dvh;overflow:auto}
+@media(max-width:360px){.top-actions{gap:4px}.locate-trigger{font-size:14px;padding:9px 8px}.brand{font-size:23px}}
+
+/* V5 正式顶部导航：不修改已有正文字体、字号、配色 */
+.top{position:relative;gap:8px;height:72px;padding:12px 18px 8px}
+.header-identity{display:flex;align-items:center;gap:9px;color:#fff;font-size:24px;font-weight:750;letter-spacing:.3px;white-space:nowrap}
+.logo-book{width:35px;height:35px;flex-shrink:0}
+.header-status{display:flex;position:absolute;left:50%;transform:translateX(-50%);align-items:center;gap:9px;font-size:21px;font-weight:750;color:#fff;white-space:nowrap;pointer-events:none}
+.status-pulse{width:9px;height:9px;border-radius:50%;background:#ffd8ae;box-shadow:0 0 0 4px #ffffff20}
+.top.is-playing .header-identity{width:40px;overflow:hidden}
+.top.is-playing .header-actions{display:none}
+.stop-reading{background:#ffffff16;border:1.5px solid #ffffffaa;border-radius:22px;color:#fff;padding:9px 16px;font-size:16px;font-weight:700;margin-left:auto;min-height:42px}
+.top-actions{margin-left:auto;gap:7px}
+.locate-trigger{font-size:15px;border-radius:14px;padding:9px 10px}
+.settings{display:flex;align-items:center;justify-content:center;padding:9px 5px}
+@media(max-width:390px){.header-identity{font-size:22px;gap:7px}.logo-book{width:31px;height:31px}.top{padding-inline:14px}.locate-trigger{padding:8px 9px;font-size:14px}.top-actions{gap:3px}}
+@media(max-height:690px){.top{height:58px}}
+
+/* V6: 卡片占满可用屏幕，高频模式控制移入卡片右上角 */
+.stage{padding-bottom:14px}
+.card-heading{align-items:flex-start;gap:8px;padding-bottom:8px}
+.reference{flex:1;min-width:0;overflow-wrap:anywhere}
+.card-mode-controls{display:flex;flex-direction:column;align-items:stretch;gap:7px;flex:none}
+.card-mode-toggle{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:34px;padding:5px 9px;border-radius:18px;background:#f9eded;border:1px solid #efdee0;color:#722a43;font-size:14px;font-weight:750;white-space:nowrap;touch-action:manipulation}
+.mini-switch{position:relative;display:block;flex:none;width:30px;height:18px;background:#d9c7c9;border-radius:99px;transition:background .18s}
+.mini-switch:after{content:"";position:absolute;top:2px;left:2px;width:14px;height:14px;background:#fff;border-radius:50%;box-shadow:0 1px 3px #0002;transition:transform .18s}
+.card-mode-toggle[aria-checked="true"] .mini-switch{background:var(--wine)}
+.card-mode-toggle[aria-checked="true"] .mini-switch:after{transform:translateX(12px)}
+.card-bottom{display:none}
+.verses{padding-bottom:24px}
+@media(max-width:360px){.card-heading{gap:5px;padding-right:13px}.card-mode-toggle{font-size:13px;gap:5px;padding:4px 7px;min-height:31px}.mini-switch{width:28px;height:17px}.mini-switch:after{width:13px;height:13px}.card-mode-toggle[aria-checked="true"] .mini-switch:after{transform:translateX(11px)}}
+
+/* V6.1: fixed three-zone header, brand always visible while reading */
+.top{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);
+  align-items:center;
+  column-gap:8px;
+}
+.header-identity{
+  grid-column:1;
+  min-width:0;
+  width:auto;
+  overflow:visible;
+  justify-self:start;
+  font-size:21px;
+  gap:7px;
+  position:relative;
+  z-index:1;
+}
+.logo-book{width:30px;height:30px}
+.top.is-playing .header-identity{width:auto;overflow:visible}
+.header-status{
+  grid-column:2;
+  position:static;
+  left:auto;
+  transform:none;
+  justify-self:center;
+  font-size:18px;
+  gap:6px;
+  pointer-events:none;
+}
+.status-pulse{width:8px;height:8px;flex:none}
+.top-actions{grid-column:3;justify-self:end;margin-left:0}
+.top.is-playing .header-actions{display:none}
+.stop-reading{
+  grid-column:3;
+  justify-self:end;
+  margin-left:0;
+  min-height:38px;
+  padding:7px 13px;
+  font-size:16px;
+}
+@media(max-width:390px){
+  .top{padding-inline:12px;column-gap:4px}
+  .header-identity{font-size:19px;gap:5px}
+  .logo-book{width:26px;height:26px}
+  .header-status{font-size:16px;gap:4px}
+  .status-pulse{width:6px;height:6px;box-shadow:0 0 0 3px #ffffff20}
+  .stop-reading{padding:7px 11px;font-size:15px;min-height:36px}
+}
+@media(max-width:340px){
+  .header-identity{font-size:17px;gap:4px}
+  .logo-book{width:23px;height:23px}
+  .header-status{font-size:15px}
+}
+
+/* V6.2: one mutually-exclusive three-way reading mode; stable header. */
+.top{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);column-gap:5px}
+.header-identity{grid-column:1;min-width:0;overflow:visible!important;width:auto!important;font-size:clamp(15px,4.4vw,22px);gap:5px}
+.logo-book{width:clamp(25px,7vw,31px);height:clamp(25px,7vw,31px)}
+.header-status{position:static;transform:none;grid-column:2;justify-self:center;gap:6px;font-size:clamp(13px,3.6vw,17px)}
+.header-status.hidden{display:none!important}
+.header-actions,.stop-reading{grid-column:3;justify-self:end;margin-left:0}
+.top.is-playing .header-actions{display:none!important}
+.stop-reading{padding:8px 13px;min-height:39px;font-size:15px;white-space:nowrap}
+.top:not(.is-playing) .header-identity{grid-column:1 / 3}
+.top:not(.is-playing) .header-actions{grid-column:3}
+.status-pulse{width:7px;height:7px}
+.card-heading{gap:7px}
+.card-mode-controls{display:flex;flex-direction:row;gap:0;align-self:flex-start;padding:3px;border:1px solid #eddbdc;border-radius:99px;background:#f9eded;flex:none}
+.mode-choice{border:0;background:transparent;color:#8c5362;padding:8px 8px;min-height:34px;min-width:39px;border-radius:99px;font-size:13px;font-weight:750;white-space:nowrap;cursor:pointer;touch-action:manipulation}
+.mode-choice[aria-pressed="true"]{background:#80263f;color:white;box-shadow:0 1px 4px #80263f33}
+@media(max-width:375px){.top{padding-inline:10px}.header-identity{font-size:15px}.header-status{font-size:13px;gap:4px}.status-pulse{width:6px;height:6px}.stop-reading{padding:7px 10px;font-size:14px}.card-heading{padding-left:16px;padding-right:16px}.mode-choice{padding:7px 6px;min-width:36px;font-size:12px}}
+
+/* V6.4: contextual return control and measured card pagination */
+.return-reading{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);z-index:6;border:1px solid #e5c8cc;background:#fff9f3;color:#80263f;border-radius:50px;padding:12px 20px;font-size:16px;font-weight:750;box-shadow:0 5px 20px #52273925;white-space:nowrap;touch-action:manipulation}
+.verses{overflow:hidden;overscroll-behavior:none}
+.card{touch-action:none}
+.verse .sentence{cursor:pointer}
+.verse .sentence.active{box-decoration-break:clone;-webkit-box-decoration-break:clone}
+
+/* V6.5 — immersive, fixed three-zone Header; brand never collapses */
+.top.is-playing{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);column-gap:clamp(5px,2vw,14px);align-items:center}
+.top.is-playing .header-identity{grid-column:1!important;min-width:0;white-space:nowrap;overflow:visible!important;width:auto!important;font-size:clamp(14px,4vw,20px)}
+.top.is-playing .logo-book{width:clamp(22px,6vw,30px);height:clamp(22px,6vw,30px)}
+.top.is-playing .header-status{grid-column:2;position:static;transform:none;font-size:clamp(13px,3.6vw,17px);gap:5px;justify-self:center}
+.top.is-playing .stop-reading{grid-column:3;justify-self:end;margin:0;padding:7px clamp(9px,2.5vw,15px);min-height:38px}
+.top:not(.is-playing) .header-status,.top:not(.is-playing) .stop-reading{display:none!important}
+.top.is-playing .top-actions{display:none!important}
+.study-summary{border-top:1px solid #f1e0dd;padding:17px 0 8px}
+.study-summary h3{font-size:18px;margin:0 0 11px;color:#5f263a}
+.study-today{font-size:24px;font-weight:800;color:#80263f}
+.study-week{display:grid;gap:7px;margin-top:14px}
+.study-day{display:flex;justify-content:space-between;font-size:14px;color:#745862}
+.study-caption{font-size:12px;font-weight:400;color:#856873;margin-top:7px;line-height:1.5}
+
+/* V6.6 — two actual cards: the visible card covers a preselected random passage. */
+.stage{position:relative;isolation:isolate;padding-bottom:23px;overflow:hidden}
+.stage>.card{z-index:2;margin-bottom:0;transform:translate3d(0,0,0);transition:transform .34s cubic-bezier(.2,.75,.3,1),opacity .28s ease;will-change:transform}
+.next-random-card{position:absolute;z-index:1;top:19px;left:20px;right:20px;bottom:10px;border-radius:29px;background:linear-gradient(180deg,#fffaf6,#f2e5df);border:1px solid #ecd9d2;box-shadow:0 6px 13px #582c361d;overflow:hidden;pointer-events:none;transform:translate3d(0,0,0);transition:transform .34s cubic-bezier(.2,.75,.3,1),box-shadow .34s ease}
+.next-random-card .back-inner{padding:25px 22px;opacity:.96}
+.next-random-card .back-ref{font-size:21px;font-weight:800;color:#372129}
+.next-random-card .back-copy{font-size:var(--font-size);font-weight:650;line-height:1.58;color:#271b20;margin-top:26px}
+.stage>.card.moving{transform:translate(var(--dx,0),var(--dy,0));opacity:.45}
+.stage.deck-reveal>.card{transform:translate3d(0,-110%,0)!important;opacity:.86}
+.stage.deck-reveal>.next-random-card{transform:translate3d(0,-8px,0);box-shadow:0 11px 28px #582c362a}
+@media(prefers-reduced-motion:reduce){.stage>.card,.next-random-card{transition-duration:.01ms!important}}
+
+/* V6.7: stable top-aligned verse content, without reducing existing font size. */
+.verses{justify-content:flex-start;align-content:flex-start;scroll-padding-top:0}
+/* A dedicated listening-history page is entered from Settings, not permanent navigation. */
+.settings-sheet{max-height:min(88dvh,820px);overflow-y:auto;overscroll-behavior:contain}
+.settings-nav{width:100%;padding:16px 0;border:0;border-top:1px solid #f1e0dd;background:transparent;display:flex;align-items:center;justify-content:space-between;color:#5f263a;font-weight:750;font-size:17px;text-align:left}
+.settings-nav small{font-size:13px;font-weight:500;display:block;margin-top:5px;color:#876b72}
+.settings-nav .nav-arrow{font-size:26px;color:#9b6472;line-height:1}
+.record-back{border:0;background:#f8e9e7;color:#75253c;border-radius:12px;padding:8px 12px;font-size:15px;font-weight:700;min-height:40px}
+.record-detail{padding:5px 0 20px}
+.record-detail .study-summary{border-top:0;padding-top:6px}
+.record-helper{font-size:13px;color:#876b72;line-height:1.65;margin-top:16px}
+</style><!-- V6.8: Removed redundant silent option; silence is the default state when playback is not active. -->
+</head><body><div class="app"><header class="top" aria-label="应用顶部导航">
+<div class="header-identity" id="headerIdentity"><svg class="logo-book" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 10C13 6 7 7 4 8v21c6-2 10-1 14 3 4-4 8-5 14-3V8c-4-1-9-2-14 2zM18 10v22"/><path d="M25 11v10M21 16h8"/></svg><span id="headerTitle">听读圣经</span></div>
+<div class="header-status hidden" id="headerStatus" role="status" aria-live="polite"><span class="status-pulse" aria-hidden="true"></span><span id="headerStatusText">单读中</span></div>
+<div class="top-actions" id="headerActions"><button id="locateButton" class="locate-trigger" aria-label="查找经文" title="查找经文"><svg viewBox="0 0 24 24"><path d="M4 5.5C7 4.2 10 4.4 12 6c2-1.6 5-1.8 8-.5V19c-3-1.2-6-1-8 1-2-2-5-2.2-8-1zM12 6v14"/></svg><span>定位</span></button><button id="settingsButton" class="settings" aria-label="阅读设置" title="阅读设置"><svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19 13.5a1.5 1.5 0 0 0 0-3l-.8-1.9.9-1.2-1.5-1.5-1.2.9-1.9-.8a1.5 1.5 0 0 0-3 0l-1.9.8-1.2-.9-1.5 1.5.9 1.2-.8 1.9a1.5 1.5 0 0 0 0 3l.8 1.9-.9 1.2 1.5 1.5 1.2-.9 1.9.8a1.5 1.5 0 0 0 3 0l1.9-.8 1.2.9 1.5-1.5-.9-1.2z" transform="translate(-1 -1)"/></svg></button></div>
+<button id="stopButton" class="stop-reading hidden" aria-label="结束朗读">结束</button>
+</header><main class="stage" id="deckStage"><article id="nextRandomCard" class="next-random-card" aria-hidden="true"><div class="back-inner"><div class="back-ref" id="nextRandomRef"></div><div class="back-copy" id="nextRandomCopy"></div></div></article><article id="card" class="card" aria-label="经文卡片，左右顺序翻卡，上下随机切换"><div class="card-heading"><div id="reference" class="reference">创世记 1:1–3</div><div class="card-mode-controls" role="group" aria-label="朗读方式"><button type="button" class="mode-choice" id="singleMode" aria-pressed="false">单读</button><button type="button" class="mode-choice" id="continuousMode" aria-pressed="false">连读</button></div></div><div id="verses" class="verses"></div><div id="readingStatus" class="card-bottom"></div><button type="button" id="returnToReading" class="return-reading hidden" aria-label="回到随机前的经文">↶ 回到刚才</button><div id="onboarding" class="onboarding hidden"><div><h2>轻轻滑动，开始阅读</h2><p>像刷短视频一样简单</p></div><div class="guide"><span class="guide-mark">← →</span><div><b>左右滑动</b><small>按圣经顺序翻卡</small></div></div><div class="guide"><span class="guide-mark">↑ ↓</span><div><b>上下滑动</b><small>随机进入另一段开头</small></div></div><button class="start" id="startButton">我知道了，开始阅读</button></div></article></main></div>
+<div class="overlay hidden" id="settingsOverlay"><div class="sheet settings-sheet" role="dialog" aria-modal="true" aria-label="阅读设置"><div id="settingsMain"><div class="sheet-header"><h2>阅读设置</h2><button class="sheet-close" id="closeSettings" aria-label="关闭">×</button></div><div class="setting-row"><span>经文字体</span><div class="setting-actions"><button id="smaller" aria-label="缩小字体">A−</button><b id="fontLabel">32</b><button id="larger" aria-label="放大字体">A+</button></div></div><div class="setting-row"><span>朗读速度</span><select id="speed"><option value="0.75">慢一些</option><option value="0.9" selected>舒缓</option><option value="1">正常</option><option value="1.15">稍快</option></select></div><div class="setting-row"><span>重新查看滑动提示</span><button id="showGuide">查看</button></div><button type="button" id="openStudyRecords" class="settings-nav" aria-label="查看每日听读记录"><span>听读记录<small>今日时长与最近7天</small></span><span class="nav-arrow" aria-hidden="true">›</span></button><p class="helper">默认静默阅读；选择「单读」或「连读」开始朗读。朗读时点击当前高亮句可暂停，再点一次继续。左右滑动顺序翻卡（超长卡先翻到本卡下一页）；上下滑动随机进入另一段开头。</p></div><div id="studyRecordsPage" class="hidden" role="region" aria-label="每日听读记录"><div class="sheet-header"><button type="button" id="backToSettings" class="record-back">‹ 设置</button><h2>听读记录</h2><button class="sheet-close" id="closeStudyRecords" aria-label="关闭记录">×</button></div><div class="record-detail"><section class="study-summary" aria-label="听读时长统计"><h3>听读时长</h3><div class="study-today" id="studyToday">今天 0 分钟</div><div class="study-week" id="studyWeek"></div><p class="study-caption">仅统计实际发声的朗读时间。暂停、切到后台或结束时停止计时，数据仅保存在本机浏览器。</p></section><p class="record-helper">记录仅保存在这台设备的当前浏览器中。切换浏览器或清除网站数据后，记录可能丢失。</p></div></div></div></div><div class="overlay hidden" id="locateOverlay"><div class="sheet locate-sheet" role="dialog" aria-modal="true" aria-labelledby="locateTitle"><div class="sheet-header"><h2 id="locateTitle">找到读过的经文</h2><button class="sheet-close" id="closeLocate" aria-label="关闭定位">×</button></div><p class="locate-hint">按照纸质圣经上的卷、章、节，接着读。</p><div class="locate-field"><label for="locateBook">哪一卷？</label><select id="locateBook" aria-label="选择圣经书卷"></select></div><div class="locate-fields"><div class="locate-field"><label for="locateChapter">第几章？</label><select id="locateChapter"></select></div><div class="locate-field"><label for="locateVerse">第几节？</label><select id="locateVerse"></select></div></div><button id="locateSubmit" class="locate-submit">跳转到经文</button><p class="locate-note">跳转后，会高亮选中的经节；仍可左右顺序、上下随机翻卡。</p></div></div><div id="toast" class="toast hidden"></div>

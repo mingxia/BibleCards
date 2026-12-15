@@ -1,0 +1,410 @@
+{
+  "scope": "18 P1 life circumstances",
+  "nave": [
+    {
+      "id": "a-p468.12",
+      "english": "AFFLICTIONS AND ADVERSITIES",
+      "referenceCount": 982,
+      "alreadyInReader": false,
+      "sourceExcerpt": "–MISCELLANY OF MINOR SUB-TOPICS .God regulates the measure of afflictions Ps 80:5; Isa 9:1; Jer 46:28 .Determines the continuance of Ge 15:13,14; Nu 14:33; Isa 10:25; Jer 29:10",
+      "proposal": [
+        "subset",
+        "患难与逆境",
+        "范围过宽，须分子题"
+      ],
+      "status": "excerpt_based_editorial_triage_pending_full_nave"
+    },
+    {
+      "id": "b-p610.4",
+      "english": "BEREAVEMENT",
+      "referenceCount": 22,
+      "alreadyInReader": true,
+      "sourceExcerpt": "–From God Ex 12:29; Ho 9:12 –Mourning in, forbidden to Aaron, on account of his sons’ wickedness Le 10:6 –And to Ezekiel, for his wife Eze 24:16-18",
+      "proposal": [
+        "reselect",
+        "失去亲人",
+        "排除不适合安慰场景的审判叙事"
+      ],
+      "status": "excerpt_based_editorial_triage_pending_full_nave"
+    },
+    {
+      "id": "c-p239.4",
+      "english": "CARE",
+      "referenceCount": 30,
+      "alreadyInReader": false,
+      "sourceExcerpt": "–WORLDLY Ps 39:6; 127:2; Ec 4:8; Mt 6:25-34; 13:22; Mr 4:19; Lu 8:14; 12:27; 14:18-20; 21:34; 1Co 7:32,33; Php 4:6; 2Ti 2:4 .See CARNAL MINDEDNESS .See RICHES",
+      "proposal": [
+        "subset",
+        "忧虑",
+        "区分世俗挂虑与信靠"
+      ],
+      "status": "excerpt_based_editorial_triage_pending_full_nave"
+    },
+    {
+      "id": "d-p677.2",
+      "english": "DESPONDENCY",
+      "referenceCount": 45,
+      "alreadyInReader": false,
+      "sourceExcerpt": "–General scriptures concerning Nu 17:12,13; De 28:65-67; Job 3:1-26; 17:13-16; Ps 31:22; 77:7-9; Pr 13:12; Isa 2:19; Jer 2:25; 8:20; 18:12; La 3:1-21; 5:22; Ho 10:8; Jon 2:2-4; Mic 7:1-7; Mt 24:30; Lu 13:27,28; 23:29,30; Re 6:14-17; 9:5,6 –See AFFLICTION –See RESIGNATION",
+      "proposal": [
+        "subset",
+        "灰心",
+        "区分绝望叙事与鼓励"
+      ],
+      "status": "excerpt_based_editorial_triage_pending_full_nave"
+    },
+    {
+      "id": "d-p836.2",
+      "english": "DISEASE",
+      "referenceCount": 49,
+      "alreadyInReader": true,
+      "sourceExcerpt": "–Sent from God Le 14:34 –As judgments Ps 107:17; Isa 3:17 –INSTANCES OF",
+      "proposal": [
+        "reselect",
+        "疾病中的陪伴",
+        "不将疾病解释为个人罪的惩罚"
+      ],
+      "status": "excerpt_based_editorial_triage_pending_full_nave"
+    },
+    {
+      "id": "d-p1042.2",
+      "english": "DOUBTING",
+      "referenceCount": 82,
+      "alreadyInReader": false,
+      "sourceExcerpt": "–General scriptures concerning Job 4:3-6; 9:16-23; 23:15-17; 30:20,21; Ps 22:2; 31:22; 42:5,6; 49:5; 73:13-17; 77:3,7-9; Pr 24:10; Isa 40:27,28; 49:14,15; 50:2; Jer 8:18; 15:18; 45:3; La 3:8,17,18; 5:20; Ho 10:3; Mt 8:26; 14:31; 17:17; Mr 4:38,40; 9:19; Lu 8:25; 9:40; 1Pe 1:6 –EXEMPLIFIED Ge 12:12,13; 15:8; 18:12-14; 19:30; 20:2,11; 26:7; Ex 3:11; ",
+      "proposal": [
+        "subset",
+        "疑惑",
+        "区分疑问与谴责"
+      ],
+      "status": "excerpt_based_editorial_triage_pending_full_nave"
+    },
+    {
+      "id": "e-p607.2",
+      "english": "ENEMY",
+      "referenceCount": 27,
+      "alreadyInReader": false,
+      "sourceExcerpt": "–General scriptures concerning Ex 23:5; Job 31:29,30; Ps 35:1-28; Pr 24:17,18; 25:21,22; Mt 5:43-48; Lu 6:27-36; Ro 12:14,20 –The wickedness of David’s Ps 56:5; 57:4,6; 62:4; 69:4,9; 71:10; 102:8; 109:2-5; 129:1-3 –His imprecations against",
+      "proposal": [
+        "merge_candidate",
+        "与敌对者相处",
+        "与饶恕交叉"
+      ],
+      "status": "excerpt_based_editorial_triage_pending_full_nave"
+    },
+    {
+      "id": "l-p10.2",
+      "english": "LABOR",
+      "referenceCount": 21,
+      "alreadyInReader": false,
+      "sourceExcerpt": "–General scriptures concerning Ge 3:19; Ex 20:9-11; 23:12; 34:21; Le 19:13; De 24:14,15; 25:4; Ec 5:12; Jer 22:13; Mal 3:5; Mt 20:1-15; Lu 10:7; Ac 20:35; 1Co 9:9; Eph 4:28; 1Th 4:11,12; 2Th 3:7-13; 1Ti 5:18; Jas 5:4 –See EMPLOYEE –See EMPLOYER",
+      "proposal": [
+        "candidate",
+        "劳作",
+        "兼顾劳动与休息"
+      ],
+      "status": "excerpt_based_editorial_triage_pending_full_nave"
+    },
+    {
+      "id": "m-p1724.2",
+      "english": "MOURNING",
+      "referenceCount": 89,
+      "alreadyInReader": false,
+      "sourceExcerpt": "–For the dead .Head uncovered Le 10:6; 21:10 .Lying on the ground 2Sa 12:16",
+      "proposal": [
+        "merge_candidate",
+        "哀伤",
+        "丧葬习俗留研究库"
+      ],
+      "status": "excerpt_based_editorial_triage_pending_full_nave"
+    },
+    {
+      "id": "o-p295.2",
+      "english": "OLD AGE",
+      "referenceCount": 25,
+      "alreadyInReader": true,
+      "sourceExcerpt": "–General scriptures concerning Ge 15:15; 47:9; De 34:7; 2Sa 19:34-37; 1Ch 29:28; Job 5:26; 11:17; 12:12; 32:4-9; 42:17; Ps 71:9,18; 90:10; 92:14; 148:12,13; Pr 16:31; Ec 6:3,6; 12:1-7; Isa 46:4; Lu 2:37; Tit 2:2,3; Phm 1:9 –See LONGEVITY –See INFIRMITIES",
+      "proposal": [
+        "reselect",
+        "年老",
+        "保留长者处境"
+      ],
+      "status": "excerpt_based_editorial_triage_pending_full_nave"
+    },
+    {
+      "id": "o-p392.2",
+      "english": "OPPRESSION",
+      "referenceCount": 70,
+      "alreadyInReader": false,
+      "sourceExcerpt": "–God is a refuge from Ps 9:9 –Prayers against Ps 17:9; 44:24; 119:121,134; Isa 38:14 –God’s help promised against Ps 12:5; 72:4,14; Jer 50:34",
+      "proposal": [
+        "subset",
+        "遭受不公",
+        "优先庇护与公义"
+      ],
+      "status": "excerpt_based_editorial_triage_pending_full_nave"
+    },
+    {
+      "id": "o-p426.3",
+      "english": "ORPHAN",
+      "referenceCount": 47,
+      "alreadyInReader": false,
+      "sourceExcerpt": "–General scriptures concerning Ex 22:22-24; De 10:18; 14:28,29; 16:11,14; 24:17-22; 26:12,13; 27:19; Job 6:27; 22:9; 24:3,9; 29:12,13; 31:16-18,21; Ps 10:14,17,18; 27:10; 68:5; 82:3; 94:6; 146:9; Pr 23:10; Isa 1:17,23; 10:1,2; Jer 5:28; 7:6,7; 22:3; 49:11; Ho 14:3; Mal 3:5; Jas 1:27 –See ADOPTION –See CHILDREN",
+      "proposal": [
+        "merge_candidate",
+        "孤儿与寡妇",
+        "与关怀弱者交叉"
+      ],
+      "status": "excerpt_based_editorial_triage_pending_full_nave"
+    },
+    {
+      "id": "p-p516.2",
+      "english": "PERSECUTION",
+      "referenceCount": 297,
+      "alreadyInReader": false,
+      "sourceExcerpt": "–OF JESUS Ge 3:15; Ps 2:1-5; 22:1,2,6-8,11-21; 69:1-21; 109:25; Isa 49:7; 50:6; 52:14; 53:2-5,7-10; Mic 5:1; Mt 2:13; 11:19; 12:14,24; 16:1; 20:22; 22:15; 26:3,4,14-16,59,67; 27:25-30,39-44; Mr 3:6,21,22; 11:18; 12:13; 14:1,48,65; 15:14,34; 16:17; Lu 4:28,29; 6:11; 7:34; 11:15,53,54; 12:50; 13:31; 19:14,47; 20:20; 22:2-5,52,53,63-65; 23:11,23; Joh ",
+      "proposal": [
+        "subset",
+        "因信仰受逼迫",
+        "区分历史叙事"
+      ],
+      "status": "excerpt_based_editorial_triage_pending_full_nave"
+    },
+    {
+      "id": "p-p1057.2",
+      "english": "POOR",
+      "referenceCount": 249,
+      "alreadyInReader": false,
+      "sourceExcerpt": "–Atonement money of, uniform with that of the rich people Ex 30:15 –Inexpensive offerings of people who have very little money Le 5:7; 12:8; 14:21,22 –See ALMS",
+      "proposal": [
+        "subset",
+        "贫困与缺乏",
+        "区分礼仪规定与关怀"
+      ],
+      "status": "excerpt_based_editorial_triage_pending_full_nave"
+    },
+    {
+      "id": "s-p2305.2",
+      "english": "SORROW",
+      "referenceCount": 26,
+      "alreadyInReader": true,
+      "sourceExcerpt": "–God takes notice .Of Hagar’ s Ge 21:17-20 .Of the Israelites Ex 3:7-10",
+      "proposal": [
+        "reselect",
+        "忧伤",
+        "区分哀伤与失亲"
+      ],
+      "status": "excerpt_based_editorial_triage_pending_full_nave"
+    },
+    {
+      "id": "s-p2726.5",
+      "english": "SUFFERING",
+      "referenceCount": 66,
+      "alreadyInReader": true,
+      "sourceExcerpt": "–FOR CHRIST Ac 9:16; Ro 8:17-23,26; 1Co 4:12,13; 2Co 1:7; 4:11-18; Php 1:29; 2:27-30; 3:10; Col 1:24; 2Th 1:4,5; 2Ti 2:12; Jas 5:10; 1Pe 4:13,14; 5:10 .See AFFLICTION .See PERSECUTION",
+      "proposal": [
+        "reselect",
+        "苦难",
+        "原著首段为因基督受苦"
+      ],
+      "status": "excerpt_based_editorial_triage_pending_full_nave"
+    },
+    {
+      "id": "t-p1135.2",
+      "english": "TROUBLE",
+      "referenceCount": 33,
+      "alreadyInReader": true,
+      "sourceExcerpt": "–BORROWING Mt 6:25-34; Mr 5:35,36; Joh 14:1; 16:6,7; Php 4:6; 1Pe 5:7 .See AFFLICTION .See SUFFERING",
+      "proposal": [
+        "merge_candidate",
+        "忧虑与困难",
+        "与CARE及患难交叉"
+      ],
+      "status": "excerpt_based_editorial_triage_pending_full_nave"
+    },
+    {
+      "id": "w-p445.2",
+      "english": "WIDOW",
+      "referenceCount": 56,
+      "alreadyInReader": false,
+      "sourceExcerpt": "–Vows of, binding Nu 30:9 –When they are daughters of priests, they are to be supported by their fathers Le 22:13 –Priests forbidden to marry Le 21:14",
+      "proposal": [
+        "merge_candidate",
+        "孤儿与寡妇",
+        "礼仪规定留研究库"
+      ],
+      "status": "excerpt_based_editorial_triage_pending_full_nave"
+    }
+  ],
+  "clarkeCandidates": [
+    {
+      "id": "CL-006",
+      "heading": "4. LONG LIFE AND HEALTH",
+      "paragraphCount": 0,
+      "referenceCount": 0
+    },
+    {
+      "id": "CL-008",
+      "heading": "HEALTH",
+      "paragraphCount": 3,
+      "referenceCount": 3
+    },
+    {
+      "id": "CL-020",
+      "heading": "PRESERVATION FROM TROUBLE",
+      "paragraphCount": 6,
+      "referenceCount": 6
+    },
+    {
+      "id": "CL-021",
+      "heading": "DELIVERANCE FROM TROUBLE",
+      "paragraphCount": 18,
+      "referenceCount": 18
+    },
+    {
+      "id": "CL-022",
+      "heading": "SUPPORT IN TROUBLE",
+      "paragraphCount": 29,
+      "referenceCount": 29
+    },
+    {
+      "id": "CL-023",
+      "heading": "2. PROMISES RELATING TO SICKNESS, OLD AGE, ETC.",
+      "paragraphCount": 7,
+      "referenceCount": 7
+    },
+    {
+      "id": "CL-024",
+      "heading": "SUPPORT IN SICKNESS",
+      "paragraphCount": 5,
+      "referenceCount": 5
+    },
+    {
+      "id": "CL-025",
+      "heading": "IN OLD AGE",
+      "paragraphCount": 3,
+      "referenceCount": 3
+    },
+    {
+      "id": "CL-027",
+      "heading": "4. DELIVERANCE FROM WAR AND ENEMIES",
+      "paragraphCount": 7,
+      "referenceCount": 8
+    },
+    {
+      "id": "CL-028",
+      "heading": "FROM ENEMIES",
+      "paragraphCount": 19,
+      "referenceCount": 20
+    },
+    {
+      "id": "CL-029",
+      "heading": "5. FROM OPPRESSION AND INJUSTICE",
+      "paragraphCount": 8,
+      "referenceCount": 8
+    },
+    {
+      "id": "CL-034",
+      "heading": "9. TO THE POOR AND HELPLESS",
+      "paragraphCount": 15,
+      "referenceCount": 15
+    },
+    {
+      "id": "CL-035",
+      "heading": "10. TO THE FATHERLESS AND WIDOW",
+      "paragraphCount": 9,
+      "referenceCount": 9
+    },
+    {
+      "id": "CL-038",
+      "heading": "13. DELIVERANCE FROM DEATH",
+      "paragraphCount": 10,
+      "referenceCount": 10
+    },
+    {
+      "id": "CL-054",
+      "heading": "GRACE TO FEAR GOD",
+      "paragraphCount": 1,
+      "referenceCount": 1
+    },
+    {
+      "id": "CL-069",
+      "heading": "IN OLD AGE",
+      "paragraphCount": 1,
+      "referenceCount": 1
+    },
+    {
+      "id": "CL-073",
+      "heading": "15. SANCTIFIED AFFLICTIONS",
+      "paragraphCount": 21,
+      "referenceCount": 21
+    },
+    {
+      "id": "CL-082",
+      "heading": "HIS CARE",
+      "paragraphCount": 8,
+      "referenceCount": 8
+    },
+    {
+      "id": "CL-091",
+      "heading": "HIS CARE OF HIS CHURCH",
+      "paragraphCount": 4,
+      "referenceCount": 4
+    },
+    {
+      "id": "CL-098",
+      "heading": "TO BE OUR COMFORTER",
+      "paragraphCount": 2,
+      "referenceCount": 2
+    },
+    {
+      "id": "CL-102",
+      "heading": "22. PEACE OF CONSCIENCE, COMFORT, AND HOPE",
+      "paragraphCount": 0,
+      "referenceCount": 0
+    },
+    {
+      "id": "CL-104",
+      "heading": "COMFORT",
+      "paragraphCount": 13,
+      "referenceCount": 13
+    },
+    {
+      "id": "CL-107",
+      "heading": "24. SUPPORT IN DEATH",
+      "paragraphCount": 13,
+      "referenceCount": 13
+    },
+    {
+      "id": "CL-109",
+      "heading": "2. HAPPINESS IMMEDIATELY AFTER DEATH",
+      "paragraphCount": 10,
+      "referenceCount": 10
+    },
+    {
+      "id": "CL-112",
+      "heading": "FREEDOM FROM ALL SORROW IN HEAVEN",
+      "paragraphCount": 4,
+      "referenceCount": 4
+    },
+    {
+      "id": "CL-123",
+      "heading": "REPENTING IN AFFLICTION",
+      "paragraphCount": 3,
+      "referenceCount": 3
+    },
+    {
+      "id": "CL-131",
+      "heading": "7. TO THE FEAR OF GOD",
+      "paragraphCount": 16,
+      "referenceCount": 16
+    },
+    {
+      "id": "CL-200",
+      "heading": "6. SUBMISSION AND DESTRUCTION OF THE ENEMIES OF THE CHURCH",
+      "paragraphCount": 7,
+      "referenceCount": 7
+    }
+  ],
+  "limitations": "Nave full compressed archive not decoded in connector runtime; decisions based on actual review excerpts only. Clarke headings and paragraph counts are actual; no semantic approval. Runtime unchanged."
+}

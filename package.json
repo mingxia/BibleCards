@@ -5,10 +5,11 @@
   "scripts": {
     "dev": "next dev --hostname 0.0.0.0",
     "build": "next build",
-    "start": "next start",
+    "start": "node scripts/serve-static.mjs",
     "lint": "tsc --noEmit",
     "import:data": "python3 scripts/build_data.py --source ./legacy-sources",
-    "test:data": "python3 tests/check_data.py"
+    "test:data": "python3 tests/check_data.py",
+    "check:release": "npm run test:data && npm run lint && npm run build && node scripts/check-export.mjs"
   },
   "dependencies": {
     "next": "^15.5.0",
@@ -21,5 +22,8 @@
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
     "typescript": "^5.8.0"
+  },
+  "engines": {
+    "node": ">=20.9.0"
   }
 }

@@ -28,10 +28,11 @@ npm run dev
 应用所需 JSON 位于 `public/data/`。若只检出 GitHub 上的源码而缺少数据，运行 `npm run import:data` 前先把旧版 `听读圣经-V6.7-*.html`、`nave-round10.json`、`nave-round11-review.json`、`daily-light-round4.json`、`clarke-round6.json` 等放入 `legacy-sources/`。数据生成脚本支持 `python3 scripts/build_data.py --source ./legacy-sources`，依赖 `beautifulsoup4`。验证：`npm run test:data`。
 
 ```bash
-npm run build
+npm run check:release
+npm start
 ```
 
-静态资源生成在 `out/`，可部署到支持静态目录的 Cloudflare 部署配置中。正式 Cloudflare Workers 的部署自动化另行配置，不要将本仓库直接视为已上线。
+`npm start` 在 localhost:3000 提供静态预览（不是 `next start`）。正式验收步骤见 [docs/RELEASE-ACCEPTANCE.md](docs/RELEASE-ACCEPTANCE.md)。静态资源生成在 `out/`，可部署到支持静态目录的 Cloudflare 部署配置中。正式 Cloudflare Workers 的部署自动化另行配置，不要将本仓库直接视为已上线。
 
 ## 架构
 

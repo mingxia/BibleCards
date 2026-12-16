@@ -1,0 +1,2970 @@
+{
+  "schemaVersion": 1,
+  "status": "reviewed_batch_not_runtime",
+  "sourceCommit": "6aac348d1b4b556c0cc776d7138513e248c47a64",
+  "bibleBlobSha": "1bcc9a9a6b76061ad5052bc5849900b8af442a4d",
+  "indexBase": 0,
+  "reviewScope": "第十四批：孤独、爱、婚姻、怜悯、爱邻舍50组尚未审核候选（445–504，排除此前已审10组）",
+  "counts": {
+    "originalGroups": 50,
+    "overlapPairs": 0,
+    "approvedPassages": 45,
+    "reusedTopicRelations": 1,
+    "uniqueNewPassages": 35
+  },
+  "entries": [
+    {
+      "id": "2TI.4.16-18",
+      "topic": "loneliness",
+      "reference": {
+        "book": "2TI",
+        "start": [
+          4,
+          16
+        ],
+        "end": [
+          4,
+          18
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留保罗被离弃、仍蒙主扶持及宽恕的见证。",
+      "originalGroupIndices": [
+        445
+      ],
+      "originalGroups": [
+        {
+          "index": 445,
+          "reference": {
+            "book": "2TI",
+            "start": [
+              4,
+              16
+            ],
+            "end": [
+              4,
+              16
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p515:0",
+              "reviewFile": "nave-a2-part2",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15591,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15592,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "DEU.10.17-19",
+      "topic": "loneliness",
+      "reference": {
+        "book": "DEU",
+        "start": [
+          10,
+          17
+        ],
+        "end": [
+          10,
+          19
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留神不徇情面、关怀孤儿寡妇寄居者及爱寄居者的教导。",
+      "originalGroupIndices": [
+        446
+      ],
+      "originalGroups": [
+        {
+          "index": 446,
+          "reference": {
+            "book": "DEU",
+            "start": [
+              10,
+              18
+            ],
+            "end": [
+              10,
+              18
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-033:0",
+              "reviewFile": "clarke-02",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 2669,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 2670,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JOB.19.13-22",
+      "topic": "loneliness",
+      "reference": {
+        "book": "JOB",
+        "start": [
+          19,
+          13
+        ],
+        "end": [
+          19,
+          22
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留约伯被亲友疏远及向朋友求怜悯的哀诉，不把他的苦难解释当作普遍定论。",
+      "originalGroupIndices": [
+        447
+      ],
+      "originalGroups": [
+        {
+          "index": 447,
+          "reference": {
+            "book": "JOB",
+            "start": [
+              19,
+              13
+            ],
+            "end": [
+              19,
+              19
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p512:1",
+              "reviewFile": "nave-a2-part2",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7305,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 7306,
+            "rowIndices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 7307,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MAT.26.55-56",
+      "topic": "loneliness",
+      "reference": {
+        "book": "MAT",
+        "start": [
+          26,
+          55
+        ],
+        "end": [
+          26,
+          56
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留耶稣被捕及门徒离去的历史语境。",
+      "originalGroupIndices": [
+        448
+      ],
+      "originalGroups": [
+        {
+          "index": 448,
+          "reference": {
+            "book": "MAT",
+            "start": [
+              26,
+              56
+            ],
+            "end": [
+              26,
+              56
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p514:0",
+              "reviewFile": "nave-a2-part2",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 12875,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 12876,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.31.9-16",
+      "topic": "loneliness",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          31,
+          9
+        ],
+        "end": [
+          31,
+          16
+        ]
+      },
+      "decision": "approved",
+      "reason": "合并遭人躲避、遗忘与仍然倚靠神的祷告。",
+      "originalGroupIndices": [
+        450,
+        451
+      ],
+      "originalGroups": [
+        {
+          "index": 450,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              31,
+              11
+            ],
+            "end": [
+              31,
+              11
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p513:0",
+              "reviewFile": "nave-a2-part2",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 451,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              31,
+              12
+            ],
+            "end": [
+              31,
+              12
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p513:1",
+              "reviewFile": "nave-a2-part2",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7703,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7704,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7705,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 7706,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.41.5-9",
+      "topic": "loneliness",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          41,
+          5
+        ],
+        "end": [
+          41,
+          9
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留病中遭敌意与知己背弃的哀诉，不把后续报复请求作为行动教导。",
+      "originalGroupIndices": [
+        452
+      ],
+      "originalGroups": [
+        {
+          "index": 452,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              41,
+              9
+            ],
+            "end": [
+              41,
+              9
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p513:2",
+              "reviewFile": "nave-a2-part2",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7795,
+            "rowIndices": [
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 7796,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 7797,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.68.4-6",
+      "topic": "loneliness",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          68,
+          4
+        ],
+        "end": [
+          68,
+          6
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留神关怀孤儿寡妇及孤独者的赞美诗。",
+      "originalGroupIndices": [
+        453
+      ],
+      "originalGroups": [
+        {
+          "index": 453,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              68,
+              6
+            ],
+            "end": [
+              68,
+              6
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:44",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7962,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 7963,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.88.6-9",
+      "topic": "loneliness",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          88,
+          6
+        ],
+        "end": [
+          88,
+          9
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留诗人的隔绝、困苦与持续呼求，不将其体验视为神对所有孤独者的态度。",
+      "originalGroupIndices": [
+        454
+      ],
+      "originalGroups": [
+        {
+          "index": 454,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              88,
+              8
+            ],
+            "end": [
+              88,
+              8
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p513:3",
+              "reviewFile": "nave-a2-part2",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8134,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 8135,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.88.13-18",
+      "topic": "loneliness",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          88,
+          13
+        ],
+        "end": [
+          88,
+          18
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留诗末未获解决的孤独哀诉，不强行添加乐观结论。",
+      "originalGroupIndices": [
+        455
+      ],
+      "originalGroups": [
+        {
+          "index": 455,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              88,
+              18
+            ],
+            "end": [
+              88,
+              18
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p513:4",
+              "reviewFile": "nave-a2-part2",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8137,
+            "rowIndices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 8138,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.102.4-12",
+      "topic": "loneliness",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          102,
+          4
+        ],
+        "end": [
+          102,
+          12
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留孤单麻雀的比喻、受辱及神永存的转折。",
+      "originalGroupIndices": [
+        456
+      ],
+      "originalGroups": [
+        {
+          "index": 456,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              102,
+              8
+            ],
+            "end": [
+              102,
+              8
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:e-p607.2:e-p609:7",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8224,
+            "rowIndices": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 8225,
+            "rowIndices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 8226,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 8227,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.146.5-10",
+      "topic": "loneliness",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          146,
+          5
+        ],
+        "end": [
+          146,
+          10
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用此前盼望及不公正主题的完整诗段。",
+      "originalGroupIndices": [
+        457
+      ],
+      "originalGroups": [
+        {
+          "index": 457,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              146,
+              9
+            ],
+            "end": [
+              146,
+              9
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-033:1",
+              "reviewFile": "clarke-02",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8519,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 8520,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 8521,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "1JN.3.16-19",
+      "topic": "love",
+      "reference": {
+        "book": "1JN",
+        "start": [
+          3,
+          16
+        ],
+        "end": [
+          3,
+          19
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留基督舍己与实际相爱、诚实行动的关联。",
+      "originalGroupIndices": [
+        458
+      ],
+      "originalGroups": [
+        {
+          "index": 458,
+          "reference": {
+            "book": "1JN",
+            "start": [
+              3,
+              16
+            ],
+            "end": [
+              3,
+              16
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:s-p2726.5:s-p2730:41",
+              "reviewFile": "nave-a2-part1",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:s-p2726.5:s-p2735:4",
+              "reviewFile": "nave-a2-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15958,
+            "rowIndices": [
+              2
+            ]
+          },
+          {
+            "cardId": 15959,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15960,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "EPH.5.1-2",
+      "topic": "love",
+      "reference": {
+        "book": "EPH",
+        "start": [
+          5,
+          1
+        ],
+        "end": [
+          5,
+          2
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留效法神及凭爱心行事的完整劝勉。",
+      "originalGroupIndices": [
+        459
+      ],
+      "originalGroups": [
+        {
+          "index": 459,
+          "reference": {
+            "book": "EPH",
+            "start": [
+              5,
+              2
+            ],
+            "end": [
+              5,
+              2
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:s-p2726.5:s-p2730:22",
+              "reviewFile": "nave-a2-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15318,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "GAL.2.19-21",
+      "topic": "love",
+      "reference": {
+        "book": "GAL",
+        "start": [
+          2,
+          19
+        ],
+        "end": [
+          2,
+          21
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留因信而活与基督爱我舍己的论述。",
+      "originalGroupIndices": [
+        460
+      ],
+      "originalGroups": [
+        {
+          "index": 460,
+          "reference": {
+            "book": "GAL",
+            "start": [
+              2,
+              20
+            ],
+            "end": [
+              2,
+              20
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:s-p2726.5:s-p2730:20",
+              "reviewFile": "nave-a2-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15221,
+            "rowIndices": [
+              2
+            ]
+          },
+          {
+            "cardId": 15222,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JHN.10.11-18",
+      "topic": "love",
+      "reference": {
+        "book": "JHN",
+        "start": [
+          10,
+          11
+        ],
+        "end": [
+          10,
+          18
+        ]
+      },
+      "decision": "approved",
+      "reason": "合并好牧人舍命、认识羊群及自愿舍命的完整教导。",
+      "originalGroupIndices": [
+        461,
+        462
+      ],
+      "originalGroups": [
+        {
+          "index": 461,
+          "reference": {
+            "book": "JHN",
+            "start": [
+              10,
+              11
+            ],
+            "end": [
+              10,
+              11
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:s-p2726.5:s-p2730:4",
+              "reviewFile": "nave-a2-part1",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 462,
+          "reference": {
+            "book": "JHN",
+            "start": [
+              10,
+              15
+            ],
+            "end": [
+              10,
+              15
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:s-p2726.5:s-p2730:5",
+              "reviewFile": "nave-a2-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 13938,
+            "rowIndices": [
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 13939,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 13940,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 13941,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JHN.15.9-17",
+      "topic": "love",
+      "reference": {
+        "book": "JHN",
+        "start": [
+          15,
+          9
+        ],
+        "end": [
+          15,
+          17
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留常在爱中、彼此相爱及朋友关系的完整教导。",
+      "originalGroupIndices": [
+        463
+      ],
+      "originalGroups": [
+        {
+          "index": 463,
+          "reference": {
+            "book": "JHN",
+            "start": [
+              15,
+              13
+            ],
+            "end": [
+              15,
+              13
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:s-p2726.5:s-p2735:1",
+              "reviewFile": "nave-a2-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14031,
+            "rowIndices": [
+              2
+            ]
+          },
+          {
+            "cardId": 14032,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 14033,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 14034,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 14035,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "1CO.7.39-40",
+      "topic": "marriage",
+      "reference": {
+        "book": "1CO",
+        "start": [
+          7,
+          39
+        ],
+        "end": [
+          7,
+          40
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留丧偶后再婚自由及保罗明确标示的个人意见，不泛化为所有婚姻处境。",
+      "originalGroupIndices": [
+        464
+      ],
+      "originalGroups": [
+        {
+          "index": 464,
+          "reference": {
+            "book": "1CO",
+            "start": [
+              7,
+              39
+            ],
+            "end": [
+              7,
+              39
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:w-p445.2:w-p449:1",
+              "reviewFile": "nave-a4-part2",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14938,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ACT.9.36-39",
+      "topic": "mercy",
+      "reference": {
+        "book": "ACT",
+        "start": [
+          9,
+          36
+        ],
+        "end": [
+          9,
+          39
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留多加施予周济及寡妇见证其善行的历史叙事。",
+      "originalGroupIndices": [
+        465
+      ],
+      "originalGroups": [
+        {
+          "index": 465,
+          "reference": {
+            "book": "ACT",
+            "start": [
+              9,
+              36
+            ],
+            "end": [
+              9,
+              36
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1094:0",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14307,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 14308,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 14309,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "EZK.18.5-9",
+      "topic": "mercy",
+      "reference": {
+        "book": "EZK",
+        "start": [
+          18,
+          5
+        ],
+        "end": [
+          18,
+          9
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留公义行为清单及归还抵押物、供应衣食的具体实践。",
+      "originalGroupIndices": [
+        466
+      ],
+      "originalGroups": [
+        {
+          "index": 466,
+          "reference": {
+            "book": "EZK",
+            "start": [
+              18,
+              7
+            ],
+            "end": [
+              18,
+              7
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1069:30",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 11039,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 11040,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 11041,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "EZK.18.14-17",
+      "topic": "mercy",
+      "reference": {
+        "book": "EZK",
+        "start": [
+          18,
+          14
+        ],
+        "end": [
+          18,
+          17
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留不效法父辈恶行、怜悯穷人及个人责任的完整段落。",
+      "originalGroupIndices": [
+        467,
+        468
+      ],
+      "originalGroups": [
+        {
+          "index": 467,
+          "reference": {
+            "book": "EZK",
+            "start": [
+              18,
+              16
+            ],
+            "end": [
+              18,
+              16
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1069:31",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 468,
+          "reference": {
+            "book": "EZK",
+            "start": [
+              18,
+              17
+            ],
+            "end": [
+              18,
+              17
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1069:32",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 11044,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 11045,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 11046,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JOB.30.24-26",
+      "topic": "mercy",
+      "reference": {
+        "book": "JOB",
+        "start": [
+          30,
+          24
+        ],
+        "end": [
+          30,
+          26
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留约伯曾同情受苦者与自己如今受苦的对照。",
+      "originalGroupIndices": [
+        473
+      ],
+      "originalGroups": [
+        {
+          "index": 473,
+          "reference": {
+            "book": "JOB",
+            "start": [
+              30,
+              25
+            ],
+            "end": [
+              30,
+              25
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1068:9",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7390,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JOB.31.16-23",
+      "topic": "mercy",
+      "reference": {
+        "book": "JOB",
+        "start": [
+          31,
+          16
+        ],
+        "end": [
+          31,
+          23
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留约伯关于扶助孤儿寡妇的自述及其誓言结尾。",
+      "originalGroupIndices": [
+        474
+      ],
+      "originalGroups": [
+        {
+          "index": 474,
+          "reference": {
+            "book": "JOB",
+            "start": [
+              31,
+              16
+            ],
+            "end": [
+              31,
+              21
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1088:1",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7397,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 7398,
+            "rowIndices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 7399,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MAT.25.41-46",
+      "topic": "mercy",
+      "reference": {
+        "book": "MAT",
+        "start": [
+          25,
+          41
+        ],
+        "end": [
+          25,
+          46
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留末世审判叙事中忽略困苦者的后果及其完整问答。",
+      "originalGroupIndices": [
+        475,
+        476
+      ],
+      "originalGroups": [
+        {
+          "index": 475,
+          "reference": {
+            "book": "MAT",
+            "start": [
+              25,
+              42
+            ],
+            "end": [
+              25,
+              42
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1068:46",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 476,
+          "reference": {
+            "book": "MAT",
+            "start": [
+              25,
+              45
+            ],
+            "end": [
+              25,
+              45
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1068:47",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 12848,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 12849,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 12850,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 12851,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PRO.14.21-21",
+      "topic": "mercy",
+      "reference": {
+        "book": "PRO",
+        "start": [
+          14,
+          21
+        ],
+        "end": [
+          14,
+          21
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留怜悯贫穷者的独立格言。",
+      "originalGroupIndices": [
+        477
+      ],
+      "originalGroups": [
+        {
+          "index": 477,
+          "reference": {
+            "book": "PRO",
+            "start": [
+              14,
+              21
+            ],
+            "end": [
+              14,
+              21
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1068:21",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8660,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PRO.14.31-31",
+      "topic": "mercy",
+      "reference": {
+        "book": "PRO",
+        "start": [
+          14,
+          31
+        ],
+        "end": [
+          14,
+          31
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用公义主题中欺压与怜悯穷人的对照。",
+      "originalGroupIndices": [
+        478
+      ],
+      "originalGroups": [
+        {
+          "index": 478,
+          "reference": {
+            "book": "PRO",
+            "start": [
+              14,
+              31
+            ],
+            "end": [
+              14,
+              31
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1068:22",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8662,
+            "rowIndices": [
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PRO.17.5-5",
+      "topic": "mercy",
+      "reference": {
+        "book": "PRO",
+        "start": [
+          17,
+          5
+        ],
+        "end": [
+          17,
+          5
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留不嘲笑贫穷者、不幸灾乐祸的独立格言。",
+      "originalGroupIndices": [
+        479
+      ],
+      "originalGroups": [
+        {
+          "index": 479,
+          "reference": {
+            "book": "PRO",
+            "start": [
+              17,
+              5
+            ],
+            "end": [
+              17,
+              5
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1099:11",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8683,
+            "rowIndices": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PRO.19.17-17",
+      "topic": "mercy",
+      "reference": {
+        "book": "PRO",
+        "start": [
+          19,
+          17
+        ],
+        "end": [
+          19,
+          17
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留怜悯穷人的智慧格言，不解释为投资回报保证。",
+      "originalGroupIndices": [
+        480
+      ],
+      "originalGroups": [
+        {
+          "index": 480,
+          "reference": {
+            "book": "PRO",
+            "start": [
+              19,
+              17
+            ],
+            "end": [
+              19,
+              17
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1068:27",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8702,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PRO.21.13-13",
+      "topic": "mercy",
+      "reference": {
+        "book": "PRO",
+        "start": [
+          21,
+          13
+        ],
+        "end": [
+          21,
+          13
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留不可忽视穷人哀求的独立格言。",
+      "originalGroupIndices": [
+        481
+      ],
+      "originalGroups": [
+        {
+          "index": 481,
+          "reference": {
+            "book": "PRO",
+            "start": [
+              21,
+              13
+            ],
+            "end": [
+              21,
+              13
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1068:30",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8717,
+            "rowIndices": [
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PRO.22.9-9",
+      "topic": "mercy",
+      "reference": {
+        "book": "PRO",
+        "start": [
+          22,
+          9
+        ],
+        "end": [
+          22,
+          9
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留分享食物的独立格言。",
+      "originalGroupIndices": [
+        482
+      ],
+      "originalGroups": [
+        {
+          "index": 482,
+          "reference": {
+            "book": "PRO",
+            "start": [
+              22,
+              9
+            ],
+            "end": [
+              22,
+              9
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1068:32",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8725,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.103.8-14",
+      "topic": "mercy",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          103,
+          8
+        ],
+        "end": [
+          103,
+          14
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留神不按罪过报应、如父怜恤的完整诗段。",
+      "originalGroupIndices": [
+        483
+      ],
+      "originalGroups": [
+        {
+          "index": 483,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              103,
+              10
+            ],
+            "end": [
+              103,
+              10
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p479:1",
+              "reviewFile": "nave-a2-part2",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8236,
+            "rowIndices": [
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 8237,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 8238,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "1JN.3.16-19",
+      "topic": "neighbor-love",
+      "reference": {
+        "book": "1JN",
+        "start": [
+          3,
+          16
+        ],
+        "end": [
+          3,
+          19
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用本轮爱主题中实际关怀弟兄的段落。",
+      "originalGroupIndices": [
+        484
+      ],
+      "originalGroups": [
+        {
+          "index": 484,
+          "reference": {
+            "book": "1JN",
+            "start": [
+              3,
+              17
+            ],
+            "end": [
+              3,
+              19
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1069:69",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15958,
+            "rowIndices": [
+              2
+            ]
+          },
+          {
+            "cardId": 15959,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15960,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ACT.20.33-35",
+      "topic": "neighbor-love",
+      "reference": {
+        "book": "ACT",
+        "start": [
+          20,
+          33
+        ],
+        "end": [
+          20,
+          35
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留保罗劳作、扶助软弱者及施比受更有福的见证。",
+      "originalGroupIndices": [
+        485
+      ],
+      "originalGroups": [
+        {
+          "index": 485,
+          "reference": {
+            "book": "ACT",
+            "start": [
+              20,
+              35
+            ],
+            "end": [
+              20,
+              35
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:l-p10.2:l-p11:13",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14507,
+            "rowIndices": [
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 14508,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "GAL.6.1-5",
+      "topic": "neighbor-love",
+      "reference": {
+        "book": "GAL",
+        "start": [
+          6,
+          1
+        ],
+        "end": [
+          6,
+          5
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留温柔挽回、彼此担当与个人责任的完整劝勉。",
+      "originalGroupIndices": [
+        486
+      ],
+      "originalGroups": [
+        {
+          "index": 486,
+          "reference": {
+            "book": "GAL",
+            "start": [
+              6,
+              2
+            ],
+            "end": [
+              6,
+              2
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:144",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15266,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 15267,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "GAL.6.7-10",
+      "topic": "neighbor-love",
+      "reference": {
+        "book": "GAL",
+        "start": [
+          6,
+          7
+        ],
+        "end": [
+          6,
+          10
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留撒种比喻、行善不灰心与向众人行善的结论。",
+      "originalGroupIndices": [
+        487
+      ],
+      "originalGroups": [
+        {
+          "index": 487,
+          "reference": {
+            "book": "GAL",
+            "start": [
+              6,
+              10
+            ],
+            "end": [
+              6,
+              10
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1069:58",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15268,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 15269,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEB.13.1-3",
+      "topic": "neighbor-love",
+      "reference": {
+        "book": "HEB",
+        "start": [
+          13,
+          1
+        ],
+        "end": [
+          13,
+          3
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留弟兄相爱、接待客旅及记念被囚者的教导。",
+      "originalGroupIndices": [
+        488
+      ],
+      "originalGroups": [
+        {
+          "index": 488,
+          "reference": {
+            "book": "HEB",
+            "start": [
+              13,
+              3
+            ],
+            "end": [
+              13,
+              3
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:160",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:p-p1057.2:p-p1069:63",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15771,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ISA.58.5-7",
+      "topic": "neighbor-love",
+      "reference": {
+        "book": "ISA",
+        "start": [
+          58,
+          5
+        ],
+        "end": [
+          58,
+          7
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用公义主题关于真正禁食及关怀穷人的段落。",
+      "originalGroupIndices": [
+        489
+      ],
+      "originalGroups": [
+        {
+          "index": 489,
+          "reference": {
+            "book": "ISA",
+            "start": [
+              58,
+              7
+            ],
+            "end": [
+              58,
+              7
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1069:28",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 9693,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 9694,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 9695,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ISA.58.9-12",
+      "topic": "neighbor-love",
+      "reference": {
+        "book": "ISA",
+        "start": [
+          58,
+          9
+        ],
+        "end": [
+          58,
+          12
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留怜悯饥饿者与修复群体的先知应许。",
+      "originalGroupIndices": [
+        490
+      ],
+      "originalGroups": [
+        {
+          "index": 490,
+          "reference": {
+            "book": "ISA",
+            "start": [
+              58,
+              10
+            ],
+            "end": [
+              58,
+              10
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1069:29",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 9696,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 9697,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 9698,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 9699,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JAS.1.26-27",
+      "topic": "neighbor-love",
+      "reference": {
+        "book": "JAS",
+        "start": [
+          1,
+          26
+        ],
+        "end": [
+          1,
+          27
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留言语约束与看顾孤儿寡妇的虔诚对照。",
+      "originalGroupIndices": [
+        491
+      ],
+      "originalGroups": [
+        {
+          "index": 491,
+          "reference": {
+            "book": "JAS",
+            "start": [
+              1,
+              27
+            ],
+            "end": [
+              1,
+              27
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:164",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15797,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JAS.2.14-17",
+      "topic": "neighbor-love",
+      "reference": {
+        "book": "JAS",
+        "start": [
+          2,
+          14
+        ],
+        "end": [
+          2,
+          17
+        ]
+      },
+      "decision": "approved",
+      "reason": "合并缺衣少食的实例与信心须有行为的论证。",
+      "originalGroupIndices": [
+        492,
+        493
+      ],
+      "originalGroups": [
+        {
+          "index": 492,
+          "reference": {
+            "book": "JAS",
+            "start": [
+              2,
+              15
+            ],
+            "end": [
+              2,
+              15
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1069:66",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 493,
+          "reference": {
+            "book": "JAS",
+            "start": [
+              2,
+              16
+            ],
+            "end": [
+              2,
+              16
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1069:67",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15805,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15806,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "LUK.14.12-14",
+      "topic": "neighbor-love",
+      "reference": {
+        "book": "LUK",
+        "start": [
+          14,
+          12
+        ],
+        "end": [
+          14,
+          14
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留不求回报、接待弱势者的完整教导。",
+      "originalGroupIndices": [
+        496
+      ],
+      "originalGroups": [
+        {
+          "index": 496,
+          "reference": {
+            "book": "LUK",
+            "start": [
+              14,
+              12
+            ],
+            "end": [
+              14,
+              14
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1069:44",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 13545,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 13546,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MAT.25.31-40",
+      "topic": "neighbor-love",
+      "reference": {
+        "book": "MAT",
+        "start": [
+          25,
+          31
+        ],
+        "end": [
+          25,
+          40
+        ]
+      },
+      "decision": "reuse_approved",
+      "reason": "复用此前爱邻舍主题已批准的审判异象正面段落，不新增重复主题关联。",
+      "originalGroupIndices": [
+        500
+      ],
+      "originalGroups": [
+        {
+          "index": 500,
+          "reference": {
+            "book": "MAT",
+            "start": [
+              25,
+              40
+            ],
+            "end": [
+              25,
+              40
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:111",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 12844,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 12845,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 12846,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 12847,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PRO.17.5-5",
+      "topic": "neighbor-love",
+      "reference": {
+        "book": "PRO",
+        "start": [
+          17,
+          5
+        ],
+        "end": [
+          17,
+          5
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用本轮怜悯主题中不嘲笑穷人的格言。",
+      "originalGroupIndices": [
+        501
+      ],
+      "originalGroups": [
+        {
+          "index": 501,
+          "reference": {
+            "book": "PRO",
+            "start": [
+              17,
+              5
+            ],
+            "end": [
+              17,
+              5
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p545:1",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8683,
+            "rowIndices": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.41.1-4",
+      "topic": "neighbor-love",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          41,
+          1
+        ],
+        "end": [
+          41,
+          4
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用疾病主题的诗段，保留眷顾穷人及祷告语境。",
+      "originalGroupIndices": [
+        502
+      ],
+      "originalGroups": [
+        {
+          "index": 502,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              41,
+              1
+            ],
+            "end": [
+              41,
+              3
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1069:17",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7794,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 7795,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ROM.12.9-13",
+      "topic": "neighbor-love",
+      "reference": {
+        "book": "ROM",
+        "start": [
+          12,
+          9
+        ],
+        "end": [
+          12,
+          13
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留真实相爱、彼此尊重、帮补及款待的连续劝勉。",
+      "originalGroupIndices": [
+        503
+      ],
+      "originalGroups": [
+        {
+          "index": 503,
+          "reference": {
+            "book": "ROM",
+            "start": [
+              12,
+              13
+            ],
+            "end": [
+              12,
+              13
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1069:49",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14806,
+            "rowIndices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 14807,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ROM.12.14-21",
+      "topic": "neighbor-love",
+      "reference": {
+        "book": "ROM",
+        "start": [
+          12,
+          14
+        ],
+        "end": [
+          12,
+          21
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用仇敌主题以善胜恶与实际帮助仇敌的教导。",
+      "originalGroupIndices": [
+        504
+      ],
+      "originalGroups": [
+        {
+          "index": 504,
+          "reference": {
+            "book": "ROM",
+            "start": [
+              12,
+              20
+            ],
+            "end": [
+              12,
+              20
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1069:50",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14807,
+            "rowIndices": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 14808,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 14809,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

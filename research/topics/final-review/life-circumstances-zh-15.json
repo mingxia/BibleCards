@@ -1,0 +1,2527 @@
+{
+  "schemaVersion": 1,
+  "status": "reviewed_batch_not_runtime",
+  "sourceCommit": "6aac348d1b4b556c0cc776d7138513e248c47a64",
+  "bibleBlobSha": "1bcc9a9a6b76061ad5052bc5849900b8af442a4d",
+  "indexBase": 0,
+  "reviewScope": "第十五批：老年、孤儿寡妇、平安43组尚未审核候选（505–553，排除此前已审6组）",
+  "counts": {
+    "originalGroups": 43,
+    "overlapPairs": 0,
+    "approvedPassages": 35,
+    "reusedTopicRelations": 0,
+    "deferredGroups": 1,
+    "uniqueNewPassages": 24
+  },
+  "entries": [
+    {
+      "id": "2SA.19.31-39",
+      "topic": "old-age",
+      "reference": {
+        "book": "2SA",
+        "start": [
+          19,
+          31
+        ],
+        "end": [
+          19,
+          39
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留八十岁巴西莱的慷慨、大卫的邀请及其自主选择归乡的完整叙事。",
+      "originalGroupIndices": [
+        505
+      ],
+      "originalGroups": [
+        {
+          "index": 505,
+          "reference": {
+            "book": "2SA",
+            "start": [
+              19,
+              34
+            ],
+            "end": [
+              19,
+              37
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p295.2:o-p296:3",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 4699,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 4700,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 4701,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 4702,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 4703,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ECC.12.1-7",
+      "topic": "old-age",
+      "reference": {
+        "book": "ECC",
+        "start": [
+          12,
+          1
+        ],
+        "end": [
+          12,
+          7
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留记念创造主、衰老与生命终结的完整诗性论述，不将意象作为医学描述。",
+      "originalGroupIndices": [
+        506
+      ],
+      "originalGroups": [
+        {
+          "index": 506,
+          "reference": {
+            "book": "ECC",
+            "start": [
+              12,
+              1
+            ],
+            "end": [
+              12,
+              7
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p295.2:o-p296:19",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8941,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 8942,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 8943,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 8944,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ISA.46.3-4",
+      "topic": "old-age",
+      "reference": {
+        "book": "ISA",
+        "start": [
+          46,
+          3
+        ],
+        "end": [
+          46,
+          4
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留从出生到白发蒙扶持的应许及其以色列历史语境。",
+      "originalGroupIndices": [
+        507
+      ],
+      "originalGroups": [
+        {
+          "index": 507,
+          "reference": {
+            "book": "ISA",
+            "start": [
+              46,
+              4
+            ],
+            "end": [
+              46,
+              4
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-025:1",
+              "reviewFile": "clarke-02",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:o-p295.2:o-p296:20",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 9559,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JOB.12.11-13",
+      "topic": "old-age",
+      "reference": {
+        "book": "JOB",
+        "start": [
+          12,
+          11
+        ],
+        "end": [
+          12,
+          13
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留约伯关于年长智慧与神的智慧的连续论述。",
+      "originalGroupIndices": [
+        508
+      ],
+      "originalGroups": [
+        {
+          "index": 508,
+          "reference": {
+            "book": "JOB",
+            "start": [
+              12,
+              12
+            ],
+            "end": [
+              12,
+              12
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p295.2:o-p296:7",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7249,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7250,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "LUK.2.36-38",
+      "topic": "old-age",
+      "reference": {
+        "book": "LUK",
+        "start": [
+          2,
+          36
+        ],
+        "end": [
+          2,
+          38
+        ]
+      },
+      "decision": "approved",
+      "reason": "合并亚拿年老、祷告服事与见证救赎的完整叙事。",
+      "originalGroupIndices": [
+        509,
+        510
+      ],
+      "originalGroups": [
+        {
+          "index": 509,
+          "reference": {
+            "book": "LUK",
+            "start": [
+              2,
+              36
+            ],
+            "end": [
+              2,
+              36
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:w-p445.2:w-p458:0",
+              "reviewFile": "nave-a4-part2",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 510,
+          "reference": {
+            "book": "LUK",
+            "start": [
+              2,
+              37
+            ],
+            "end": [
+              2,
+              37
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p295.2:o-p296:21",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:w-p445.2:w-p458:1",
+              "reviewFile": "nave-a4-part2",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 13265,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 13266,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PRO.9.9-12",
+      "topic": "old-age",
+      "reference": {
+        "book": "PRO",
+        "start": [
+          9,
+          9
+        ],
+        "end": [
+          9,
+          12
+        ]
+      },
+      "decision": "deferred",
+      "reason": "保留智慧与年岁的格言语境；主要关乎智慧而非老年处境，暂缓该主题关联。",
+      "originalGroupIndices": [
+        511
+      ],
+      "originalGroups": [
+        {
+          "index": 511,
+          "reference": {
+            "book": "PRO",
+            "start": [
+              9,
+              11
+            ],
+            "end": [
+              9,
+              11
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-007:6",
+              "reviewFile": "clarke-02",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8619,
+            "rowIndices": [
+              2
+            ]
+          },
+          {
+            "cardId": 8620,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PRO.16.31-31",
+      "topic": "old-age",
+      "reference": {
+        "book": "PRO",
+        "start": [
+          16,
+          31
+        ],
+        "end": [
+          16,
+          31
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留白发与公义生活的独立智慧格言。",
+      "originalGroupIndices": [
+        512
+      ],
+      "originalGroups": [
+        {
+          "index": 512,
+          "reference": {
+            "book": "PRO",
+            "start": [
+              16,
+              31
+            ],
+            "end": [
+              16,
+              31
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-025:2",
+              "reviewFile": "clarke-02",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:o-p295.2:o-p296:16",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8681,
+            "rowIndices": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.34.11-14",
+      "topic": "old-age",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          34,
+          11
+        ],
+        "end": [
+          34,
+          14
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留爱慕长寿与离恶行善的完整教导，不视为寿命保证。",
+      "originalGroupIndices": [
+        513
+      ],
+      "originalGroups": [
+        {
+          "index": 513,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              34,
+              12
+            ],
+            "end": [
+              34,
+              14
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-007:3",
+              "reviewFile": "clarke-02",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7730,
+            "rowIndices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.71.9-14",
+      "topic": "old-age",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          71,
+          9
+        ],
+        "end": [
+          71,
+          14
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用仇敌主题中年老衰弱、求助及仍存盼望的诗段。",
+      "originalGroupIndices": [
+        514
+      ],
+      "originalGroups": [
+        {
+          "index": 514,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              71,
+              9
+            ],
+            "end": [
+              71,
+              9
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-025:0",
+              "reviewFile": "clarke-02",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p561:98",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:o-p295.2:o-p296:10",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7998,
+            "rowIndices": [
+              2
+            ]
+          },
+          {
+            "cardId": 7999,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 8000,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.71.17-21",
+      "topic": "old-age",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          71,
+          17
+        ],
+        "end": [
+          71,
+          21
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留从幼年到白发、向后代传扬及求安慰的祈祷。",
+      "originalGroupIndices": [
+        515
+      ],
+      "originalGroups": [
+        {
+          "index": 515,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              71,
+              18
+            ],
+            "end": [
+              71,
+              18
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p295.2:o-p296:11",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8002,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 8003,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.90.9-12",
+      "topic": "old-age",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          90,
+          9
+        ],
+        "end": [
+          90,
+          12
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留人生短暂及数算日子求智慧的诗段，不将七八十岁视为寿命上限。",
+      "originalGroupIndices": [
+        516
+      ],
+      "originalGroups": [
+        {
+          "index": 516,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              90,
+              10
+            ],
+            "end": [
+              90,
+              10
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p295.2:o-p296:12",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8163,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 8164,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.92.12-15",
+      "topic": "old-age",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          92,
+          12
+        ],
+        "end": [
+          92,
+          15
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留义人如树、年老仍结果子及赞美神公义的完整意象。",
+      "originalGroupIndices": [
+        517
+      ],
+      "originalGroups": [
+        {
+          "index": 517,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              92,
+              14
+            ],
+            "end": [
+              92,
+              14
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-069:0",
+              "reviewFile": "clarke-02",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:o-p295.2:o-p296:13",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8177,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 8178,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.148.11-14",
+      "topic": "old-age",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          148,
+          11
+        ],
+        "end": [
+          148,
+          14
+        ]
+      },
+      "decision": "approved",
+      "reason": "合并各年龄与社会群体共同赞美神的诗篇结尾。",
+      "originalGroupIndices": [
+        518,
+        519
+      ],
+      "originalGroups": [
+        {
+          "index": 518,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              148,
+              12
+            ],
+            "end": [
+              148,
+              12
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p295.2:o-p296:14",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 519,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              148,
+              13
+            ],
+            "end": [
+              148,
+              13
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p295.2:o-p296:15",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8533,
+            "rowIndices": [
+              4
+            ]
+          },
+          {
+            "cardId": 8534,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 8535,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "TIT.2.1-5",
+      "topic": "old-age",
+      "reference": {
+        "book": "TIT",
+        "start": [
+          2,
+          1
+        ],
+        "end": [
+          2,
+          5
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留对年长男女品格与教导后辈的连续劝勉，维持书信历史语境。",
+      "originalGroupIndices": [
+        520,
+        521
+      ],
+      "originalGroups": [
+        {
+          "index": 520,
+          "reference": {
+            "book": "TIT",
+            "start": [
+              2,
+              2
+            ],
+            "end": [
+              2,
+              2
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p295.2:o-p296:22",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 521,
+          "reference": {
+            "book": "TIT",
+            "start": [
+              2,
+              3
+            ],
+            "end": [
+              2,
+              3
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p295.2:o-p296:23",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15603,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 15604,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "1TI.5.3-8",
+      "topic": "orphans-widows",
+      "reference": {
+        "book": "1TI",
+        "start": [
+          5,
+          3
+        ],
+        "end": [
+          5,
+          8
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留寡妇关怀、家庭责任及早期教会劝勉的语境，不据此评判现代丧偶者。",
+      "originalGroupIndices": [
+        522
+      ],
+      "originalGroups": [
+        {
+          "index": 522,
+          "reference": {
+            "book": "1TI",
+            "start": [
+              5,
+              3
+            ],
+            "end": [
+              5,
+              6
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:w-p445.2:w-p452:36",
+              "reviewFile": "nave-a4-part2",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15536,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 15537,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "1TI.5.16-16",
+      "topic": "orphans-widows",
+      "reference": {
+        "book": "1TI",
+        "start": [
+          5,
+          16
+        ],
+        "end": [
+          5,
+          16
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留家庭与教会共同照顾无依寡妇的独立劝勉。",
+      "originalGroupIndices": [
+        523
+      ],
+      "originalGroups": [
+        {
+          "index": 523,
+          "reference": {
+            "book": "1TI",
+            "start": [
+              5,
+              16
+            ],
+            "end": [
+              5,
+              16
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:w-p445.2:w-p452:38",
+              "reviewFile": "nave-a4-part2",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15541,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2KI.4.1-7",
+      "topic": "orphans-widows",
+      "reference": {
+        "book": "2KI",
+        "start": [
+          4,
+          1
+        ],
+        "end": [
+          4,
+          7
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留寡妇面临债务、求助及以利沙帮助的完整历史叙事，不作财务奇迹保证。",
+      "originalGroupIndices": [
+        524
+      ],
+      "originalGroups": [
+        {
+          "index": 524,
+          "reference": {
+            "book": "2KI",
+            "start": [
+              4,
+              1
+            ],
+            "end": [
+              4,
+              7
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:w-p445.2:w-p457:0",
+              "reviewFile": "nave-a4-part2",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 5316,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 5317,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 5318,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 5319,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "DEU.10.17-19",
+      "topic": "orphans-widows",
+      "reference": {
+        "book": "DEU",
+        "start": [
+          10,
+          17
+        ],
+        "end": [
+          10,
+          19
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用孤独主题中神不徇情面与关怀孤儿寡妇寄居者的段落。",
+      "originalGroupIndices": [
+        525
+      ],
+      "originalGroups": [
+        {
+          "index": 525,
+          "reference": {
+            "book": "DEU",
+            "start": [
+              10,
+              18
+            ],
+            "end": [
+              10,
+              18
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-035:1",
+              "reviewFile": "clarke-02",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:o-p426.3:o-p427:1",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:w-p445.2:w-p452:1",
+              "reviewFile": "nave-a4-part2",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 2669,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 2670,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "DEU.14.27-29",
+      "topic": "orphans-widows",
+      "reference": {
+        "book": "DEU",
+        "start": [
+          14,
+          27
+        ],
+        "end": [
+          14,
+          29
+        ]
+      },
+      "decision": "approved",
+      "reason": "合并古代十分之一储存制度与供养无产业者的完整律例。",
+      "originalGroupIndices": [
+        526,
+        527
+      ],
+      "originalGroups": [
+        {
+          "index": 526,
+          "reference": {
+            "book": "DEU",
+            "start": [
+              14,
+              28
+            ],
+            "end": [
+              14,
+              28
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p426.3:o-p427:2",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:w-p445.2:w-p452:2",
+              "reviewFile": "nave-a4-part2",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 527,
+          "reference": {
+            "book": "DEU",
+            "start": [
+              14,
+              29
+            ],
+            "end": [
+              14,
+              29
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p426.3:o-p427:3",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:w-p445.2:w-p452:3",
+              "reviewFile": "nave-a4-part2",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 2733,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 2734,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "DEU.27.19-19",
+      "topic": "orphans-widows",
+      "reference": {
+        "book": "DEU",
+        "start": [
+          27,
+          19
+        ],
+        "end": [
+          27,
+          19
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留禁止枉断寄居者、孤儿寡妇案件的盟约宣告。",
+      "originalGroupIndices": [
+        531
+      ],
+      "originalGroups": [
+        {
+          "index": 531,
+          "reference": {
+            "book": "DEU",
+            "start": [
+              27,
+              19
+            ],
+            "end": [
+              27,
+              19
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p426.3:o-p427:9",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:w-p445.2:w-p452:8",
+              "reviewFile": "nave-a4-part2",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 2900,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "EST.2.5-7",
+      "topic": "orphans-widows",
+      "reference": {
+        "book": "EST",
+        "start": [
+          2,
+          5
+        ],
+        "end": [
+          2,
+          7
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留末底改身份与收养失去父母的以斯帖的叙事。",
+      "originalGroupIndices": [
+        532
+      ],
+      "originalGroups": [
+        {
+          "index": 532,
+          "reference": {
+            "book": "EST",
+            "start": [
+              2,
+              7
+            ],
+            "end": [
+              2,
+              7
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p426.3:o-p437:0",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7068,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7069,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "EXO.22.21-24",
+      "topic": "orphans-widows",
+      "reference": {
+        "book": "EXO",
+        "start": [
+          22,
+          21
+        ],
+        "end": [
+          22,
+          24
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用公义主题禁止欺压寄居者与孤儿寡妇的古代律例。",
+      "originalGroupIndices": [
+        533
+      ],
+      "originalGroups": [
+        {
+          "index": 533,
+          "reference": {
+            "book": "EXO",
+            "start": [
+              22,
+              22
+            ],
+            "end": [
+              22,
+              24
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p426.3:o-p427:0",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:w-p445.2:w-p452:0",
+              "reviewFile": "nave-a4-part2",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 1126,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 1127,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "HOS.14.1-4",
+      "topic": "orphans-widows",
+      "reference": {
+        "book": "HOS",
+        "start": [
+          14,
+          1
+        ],
+        "end": [
+          14,
+          4
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留以色列悔改祈祷、孤儿蒙怜悯及神回应的先知语境。",
+      "originalGroupIndices": [
+        534
+      ],
+      "originalGroups": [
+        {
+          "index": 534,
+          "reference": {
+            "book": "HOS",
+            "start": [
+              14,
+              3
+            ],
+            "end": [
+              14,
+              3
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-035:8",
+              "reviewFile": "clarke-02",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:o-p426.3:o-p427:36",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 11897,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 11898,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 11899,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ISA.1.15-18",
+      "topic": "orphans-widows",
+      "reference": {
+        "book": "ISA",
+        "start": [
+          1,
+          15
+        ],
+        "end": [
+          1,
+          18
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用公义主题停止作恶、为孤儿寡妇伸冤的完整劝勉。",
+      "originalGroupIndices": [
+        535
+      ],
+      "originalGroups": [
+        {
+          "index": 535,
+          "reference": {
+            "book": "ISA",
+            "start": [
+              1,
+              17
+            ],
+            "end": [
+              1,
+              17
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p426.3:o-p427:27",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:w-p445.2:w-p452:20",
+              "reviewFile": "nave-a4-part2",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 9014,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 9015,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 9016,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JAS.1.26-27",
+      "topic": "orphans-widows",
+      "reference": {
+        "book": "JAS",
+        "start": [
+          1,
+          26
+        ],
+        "end": [
+          1,
+          27
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用爱邻舍主题中真实虔诚与关怀孤儿寡妇的教导。",
+      "originalGroupIndices": [
+        536
+      ],
+      "originalGroups": [
+        {
+          "index": 536,
+          "reference": {
+            "book": "JAS",
+            "start": [
+              1,
+              27
+            ],
+            "end": [
+              1,
+              27
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p426.3:o-p427:38",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:p-p1057.2:p-p1069:64",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15797,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JER.22.1-5",
+      "topic": "orphans-widows",
+      "reference": {
+        "book": "JER",
+        "start": [
+          22,
+          1
+        ],
+        "end": [
+          22,
+          5
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留向犹大王家要求公平、保护寄居者与孤儿寡妇的先知宣告。",
+      "originalGroupIndices": [
+        537
+      ],
+      "originalGroups": [
+        {
+          "index": 537,
+          "reference": {
+            "book": "JER",
+            "start": [
+              22,
+              3
+            ],
+            "end": [
+              22,
+              3
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p426.3:o-p427:34",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:w-p445.2:w-p452:26",
+              "reviewFile": "nave-a4-part2",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 10140,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 10141,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 10142,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JOB.29.11-16",
+      "topic": "orphans-widows",
+      "reference": {
+        "book": "JOB",
+        "start": [
+          29,
+          11
+        ],
+        "end": [
+          29,
+          16
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用怜悯主题约伯回顾帮助孤儿寡妇与穷人的完整自述。",
+      "originalGroupIndices": [
+        538,
+        539
+      ],
+      "originalGroups": [
+        {
+          "index": 538,
+          "reference": {
+            "book": "JOB",
+            "start": [
+              29,
+              12
+            ],
+            "end": [
+              29,
+              12
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p426.3:o-p427:14",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 539,
+          "reference": {
+            "book": "JOB",
+            "start": [
+              29,
+              13
+            ],
+            "end": [
+              29,
+              13
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p426.3:o-p427:15",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:w-p445.2:w-p452:13",
+              "reviewFile": "nave-a4-part2",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7377,
+            "rowIndices": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 7378,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PRO.15.25-25",
+      "topic": "orphans-widows",
+      "reference": {
+        "book": "PRO",
+        "start": [
+          15,
+          25
+        ],
+        "end": [
+          15,
+          25
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留保护寡妇地界的独立格言。",
+      "originalGroupIndices": [
+        542
+      ],
+      "originalGroups": [
+        {
+          "index": 542,
+          "reference": {
+            "book": "PRO",
+            "start": [
+              15,
+              25
+            ],
+            "end": [
+              15,
+              25
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-035:5",
+              "reviewFile": "clarke-02",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:w-p445.2:w-p452:19",
+              "reviewFile": "nave-a4-part2",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8670,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PRO.23.10-11",
+      "topic": "orphans-widows",
+      "reference": {
+        "book": "PRO",
+        "start": [
+          23,
+          10
+        ],
+        "end": [
+          23,
+          11
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留不得侵夺孤儿土地及为他们辨屈的智慧教导。",
+      "originalGroupIndices": [
+        543
+      ],
+      "originalGroups": [
+        {
+          "index": 543,
+          "reference": {
+            "book": "PRO",
+            "start": [
+              23,
+              10
+            ],
+            "end": [
+              23,
+              11
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-035:6",
+              "reviewFile": "clarke-02",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8737,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.68.4-6",
+      "topic": "orphans-widows",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          68,
+          4
+        ],
+        "end": [
+          68,
+          6
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用孤独主题中神作孤儿之父及寡妇伸冤者的赞美诗。",
+      "originalGroupIndices": [
+        545
+      ],
+      "originalGroups": [
+        {
+          "index": 545,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              68,
+              5
+            ],
+            "end": [
+              68,
+              5
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-035:3",
+              "reviewFile": "clarke-02",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:o-p426.3:o-p427:22",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:w-p445.2:w-p452:16",
+              "reviewFile": "nave-a4-part2",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7962,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 7963,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.82.1-8",
+      "topic": "orphans-widows",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          82,
+          1
+        ],
+        "end": [
+          82,
+          8
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用公义主题整首审判诗，保留保护孤儿贫寒者的呼吁。",
+      "originalGroupIndices": [
+        546
+      ],
+      "originalGroups": [
+        {
+          "index": 546,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              82,
+              3
+            ],
+            "end": [
+              82,
+              3
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p426.3:o-p427:23",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8098,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 8099,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 8100,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 8101,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 8102,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.146.5-10",
+      "topic": "orphans-widows",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          146,
+          5
+        ],
+        "end": [
+          146,
+          10
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用盼望、孤独等主题中神扶持孤儿寡妇的完整诗段。",
+      "originalGroupIndices": [
+        547
+      ],
+      "originalGroups": [
+        {
+          "index": 547,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              146,
+              9
+            ],
+            "end": [
+              146,
+              9
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-035:4",
+              "reviewFile": "clarke-02",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:o-p426.3:o-p427:25",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:w-p445.2:w-p452:18",
+              "reviewFile": "nave-a4-part2",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8519,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 8520,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 8521,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ZEC.7.8-10",
+      "topic": "orphans-widows",
+      "reference": {
+        "book": "ZEC",
+        "start": [
+          7,
+          8
+        ],
+        "end": [
+          7,
+          10
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用公义主题公平判断及禁止欺压孤儿寡妇的教导。",
+      "originalGroupIndices": [
+        548
+      ],
+      "originalGroups": [
+        {
+          "index": 548,
+          "reference": {
+            "book": "ZEC",
+            "start": [
+              7,
+              10
+            ],
+            "end": [
+              7,
+              10
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:w-p445.2:w-p452:29",
+              "reviewFile": "nave-a4-part2",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 12317,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JHN.14.25-27",
+      "topic": "peace",
+      "reference": {
+        "book": "JHN",
+        "start": [
+          14,
+          25
+        ],
+        "end": [
+          14,
+          27
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留保惠师的应许及基督所赐平安的完整教导。",
+      "originalGroupIndices": [
+        549
+      ],
+      "originalGroups": [
+        {
+          "index": 549,
+          "reference": {
+            "book": "JHN",
+            "start": [
+              14,
+              27
+            ],
+            "end": [
+              14,
+              27
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:124",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14024,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 14025,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.46.8-11",
+      "topic": "peace",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          46,
+          8
+        ],
+        "end": [
+          46,
+          11
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留止息战争、安静认识神及神同在的诗篇结尾。",
+      "originalGroupIndices": [
+        550
+      ],
+      "originalGroups": [
+        {
+          "index": 550,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              46,
+              10
+            ],
+            "end": [
+              46,
+              10
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p567:7",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7831,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 7832,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.62.1-8",
+      "topic": "peace",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          62,
+          1
+        ],
+        "end": [
+          62,
+          8
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用仇敌主题整段默默等候神、面对攻击及倾心吐意的诗歌。",
+      "originalGroupIndices": [
+        551,
+        552,
+        553
+      ],
+      "originalGroups": [
+        {
+          "index": 551,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              62,
+              1
+            ],
+            "end": [
+              62,
+              1
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:39",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 552,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              62,
+              2
+            ],
+            "end": [
+              62,
+              2
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:40",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 553,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              62,
+              5
+            ],
+            "end": [
+              62,
+              8
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:41",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7931,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7932,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7933,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 7934,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

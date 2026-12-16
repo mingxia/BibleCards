@@ -1,0 +1,3157 @@
+{
+  "schemaVersion": 1,
+  "status": "reviewed_batch_not_runtime",
+  "sourceCommit": "6aac348d1b4b556c0cc776d7138513e248c47a64",
+  "bibleBlobSha": "1bcc9a9a6b76061ad5052bc5849900b8af442a4d",
+  "indexBase": 0,
+  "reviewScope": "第十六批：逼迫主题50组尚未审核候选（554–624，排除此前已审21组）",
+  "counts": {
+    "originalGroups": 50,
+    "overlapPairs": 0,
+    "approvedPassages": 40,
+    "reusedTopicRelations": 0,
+    "deferredGroups": 2,
+    "uniqueNewPassages": 34
+  },
+  "entries": [
+    {
+      "id": "1JN.3.11-15",
+      "topic": "persecution",
+      "reference": {
+        "book": "1JN",
+        "start": [
+          3,
+          11
+        ],
+        "end": [
+          3,
+          15
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留该隐反例及面对恨意仍彼此相爱的教导。",
+      "originalGroupIndices": [
+        557,
+        558
+      ],
+      "originalGroups": [
+        {
+          "index": 557,
+          "reference": {
+            "book": "1JN",
+            "start": [
+              3,
+              12
+            ],
+            "end": [
+              3,
+              12
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p524:2",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 558,
+          "reference": {
+            "book": "1JN",
+            "start": [
+              3,
+              13
+            ],
+            "end": [
+              3,
+              13
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:124",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15957,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 15958,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "1KI.22.24-28",
+      "topic": "persecution",
+      "reference": {
+        "book": "1KI",
+        "start": [
+          22,
+          24
+        ],
+        "end": [
+          22,
+          28
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留先知米该雅遭羞辱和囚禁、仍坚持其见证的历史叙事。",
+      "originalGroupIndices": [
+        559
+      ],
+      "originalGroups": [
+        {
+          "index": 559,
+          "reference": {
+            "book": "1KI",
+            "start": [
+              22,
+              26
+            ],
+            "end": [
+              22,
+              26
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p531:0",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 5251,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 5252,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 5253,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "1PE.4.1-5",
+      "topic": "persecution",
+      "reference": {
+        "book": "1PE",
+        "start": [
+          4,
+          1
+        ],
+        "end": [
+          4,
+          5
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留基督受苦、改变生活及因此遭毁谤的论述，不鼓励主动寻求伤害。",
+      "originalGroupIndices": [
+        563,
+        564,
+        565
+      ],
+      "originalGroups": [
+        {
+          "index": 563,
+          "reference": {
+            "book": "1PE",
+            "start": [
+              4,
+              1
+            ],
+            "end": [
+              4,
+              1
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p517:92",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 564,
+          "reference": {
+            "book": "1PE",
+            "start": [
+              4,
+              3
+            ],
+            "end": [
+              4,
+              3
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:118",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 565,
+          "reference": {
+            "book": "1PE",
+            "start": [
+              4,
+              4
+            ],
+            "end": [
+              4,
+              4
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:119",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15880,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15881,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15882,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "1PE.4.15-19",
+      "topic": "persecution",
+      "reference": {
+        "book": "1PE",
+        "start": [
+          4,
+          15
+        ],
+        "end": [
+          4,
+          19
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留因作恶受苦与因信仰受苦的区别，以及继续行善的劝勉。",
+      "originalGroupIndices": [
+        570,
+        571
+      ],
+      "originalGroups": [
+        {
+          "index": 570,
+          "reference": {
+            "book": "1PE",
+            "start": [
+              4,
+              16
+            ],
+            "end": [
+              4,
+              16
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:121",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 571,
+          "reference": {
+            "book": "1PE",
+            "start": [
+              4,
+              19
+            ],
+            "end": [
+              4,
+              19
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p567:34",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:p-p516.2:p-p518:122",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15886,
+            "rowIndices": [
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 15887,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15888,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "1PE.5.6-11",
+      "topic": "persecution",
+      "reference": {
+        "book": "1PE",
+        "start": [
+          5,
+          6
+        ],
+        "end": [
+          5,
+          11
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留交托忧虑、警醒及与众信徒共同经历苦难的鼓励。",
+      "originalGroupIndices": [
+        572
+      ],
+      "originalGroups": [
+        {
+          "index": 572,
+          "reference": {
+            "book": "1PE",
+            "start": [
+              5,
+              9
+            ],
+            "end": [
+              5,
+              9
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p517:89",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15893,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15894,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15895,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "1TH.1.5-8",
+      "topic": "persecution",
+      "reference": {
+        "book": "1TH",
+        "start": [
+          1,
+          5
+        ],
+        "end": [
+          1,
+          8
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留帖撒罗尼迦信徒在患难中领受真道的历史见证。",
+      "originalGroupIndices": [
+        573
+      ],
+      "originalGroups": [
+        {
+          "index": 573,
+          "reference": {
+            "book": "1TH",
+            "start": [
+              1,
+              6
+            ],
+            "end": [
+              1,
+              6
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:93",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15439,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 15440,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15441,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "1TH.2.1-4",
+      "topic": "persecution",
+      "reference": {
+        "book": "1TH",
+        "start": [
+          2,
+          1
+        ],
+        "end": [
+          2,
+          4
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留保罗受辱后仍传福音及其动机的自述。",
+      "originalGroupIndices": [
+        574
+      ],
+      "originalGroups": [
+        {
+          "index": 574,
+          "reference": {
+            "book": "1TH",
+            "start": [
+              2,
+              2
+            ],
+            "end": [
+              2,
+              2
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:94",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15443,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15444,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "1TH.2.13-14",
+      "topic": "persecution",
+      "reference": {
+        "book": "1TH",
+        "start": [
+          2,
+          13
+        ],
+        "end": [
+          2,
+          14
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留两地教会遭受苦害的历史比较，不将具体历史冲突泛化为族群定性。",
+      "originalGroupIndices": [
+        575
+      ],
+      "originalGroups": [
+        {
+          "index": 575,
+          "reference": {
+            "book": "1TH",
+            "start": [
+              2,
+              14
+            ],
+            "end": [
+              2,
+              14
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:95",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15449,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 15450,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "1TH.3.1-5",
+      "topic": "persecution",
+      "reference": {
+        "book": "1TH",
+        "start": [
+          3,
+          1
+        ],
+        "end": [
+          3,
+          5
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留差遣提摩太坚固患难中信徒的群体关怀。",
+      "originalGroupIndices": [
+        576
+      ],
+      "originalGroups": [
+        {
+          "index": 576,
+          "reference": {
+            "book": "1TH",
+            "start": [
+              3,
+              3
+            ],
+            "end": [
+              3,
+              3
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p474:0",
+              "reviewFile": "nave-a2-part2",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p567:22",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15454,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15455,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15456,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2CH.16.7-10",
+      "topic": "persecution",
+      "reference": {
+        "book": "2CH",
+        "start": [
+          16,
+          7
+        ],
+        "end": [
+          16,
+          10
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留哈拿尼指出王的错误及遭囚禁的历史因果。",
+      "originalGroupIndices": [
+        577
+      ],
+      "originalGroups": [
+        {
+          "index": 577,
+          "reference": {
+            "book": "2CH",
+            "start": [
+              16,
+              10
+            ],
+            "end": [
+              16,
+              10
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p533:0",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 6355,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 6356,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 6357,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2CH.18.23-27",
+      "topic": "persecution",
+      "reference": {
+        "book": "2CH",
+        "start": [
+          18,
+          23
+        ],
+        "end": [
+          18,
+          27
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留历代志平行记载中米该雅受苦及坚持见证。",
+      "originalGroupIndices": [
+        578
+      ],
+      "originalGroups": [
+        {
+          "index": 578,
+          "reference": {
+            "book": "2CH",
+            "start": [
+              18,
+              26
+            ],
+            "end": [
+              18,
+              26
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p531:1",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 6382,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 6383,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 6384,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2CH.24.19-22",
+      "topic": "persecution",
+      "reference": {
+        "book": "2CH",
+        "start": [
+          24,
+          19
+        ],
+        "end": [
+          24,
+          22
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留撒迦利亚警戒百姓及被害的历史叙事。",
+      "originalGroupIndices": [
+        579
+      ],
+      "originalGroups": [
+        {
+          "index": 579,
+          "reference": {
+            "book": "2CH",
+            "start": [
+              24,
+              21
+            ],
+            "end": [
+              24,
+              21
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p534:0",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 6467,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 6468,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 6469,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2CO.4.7-12",
+      "topic": "persecution",
+      "reference": {
+        "book": "2CO",
+        "start": [
+          4,
+          7
+        ],
+        "end": [
+          4,
+          12
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留瓦器比喻与受逼迫却不被丢弃的完整论述。",
+      "originalGroupIndices": [
+        580
+      ],
+      "originalGroups": [
+        {
+          "index": 580,
+          "reference": {
+            "book": "2CO",
+            "start": [
+              4,
+              9
+            ],
+            "end": [
+              4,
+              9
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-190:5",
+              "reviewFile": "clarke-03",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15096,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 15097,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2CO.6.3-10",
+      "topic": "persecution",
+      "reference": {
+        "book": "2CO",
+        "start": [
+          6,
+          3
+        ],
+        "end": [
+          6,
+          10
+        ]
+      },
+      "decision": "approved",
+      "reason": "合并使徒在患难中的忍耐、恩慈及反差见证。",
+      "originalGroupIndices": [
+        581,
+        582,
+        583
+      ],
+      "originalGroups": [
+        {
+          "index": 581,
+          "reference": {
+            "book": "2CO",
+            "start": [
+              6,
+              4
+            ],
+            "end": [
+              6,
+              4
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:81",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 582,
+          "reference": {
+            "book": "2CO",
+            "start": [
+              6,
+              5
+            ],
+            "end": [
+              6,
+              5
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:82",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 583,
+          "reference": {
+            "book": "2CO",
+            "start": [
+              6,
+              8
+            ],
+            "end": [
+              6,
+              10
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:83",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15112,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 15113,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 15114,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2CO.11.23-29",
+      "topic": "persecution",
+      "reference": {
+        "book": "2CO",
+        "start": [
+          11,
+          23
+        ],
+        "end": [
+          11,
+          29
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留保罗受苦与关怀众教会的自述，不把苦难当作优越性的尺度。",
+      "originalGroupIndices": [
+        584
+      ],
+      "originalGroups": [
+        {
+          "index": 584,
+          "reference": {
+            "book": "2CO",
+            "start": [
+              11,
+              23
+            ],
+            "end": [
+              11,
+              27
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:84",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15173,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15174,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15175,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2TH.1.3-10",
+      "topic": "persecution",
+      "reference": {
+        "book": "2TH",
+        "start": [
+          1,
+          3
+        ],
+        "end": [
+          1,
+          10
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留教会在逼迫中忍耐及末世公义与安息的盼望。",
+      "originalGroupIndices": [
+        585,
+        586,
+        587
+      ],
+      "originalGroups": [
+        {
+          "index": 585,
+          "reference": {
+            "book": "2TH",
+            "start": [
+              1,
+              4
+            ],
+            "end": [
+              1,
+              4
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:s-p2726.5:s-p2727:11",
+              "reviewFile": "nave-a2-part1",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p537:51",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p567:23",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p568:32",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:p-p516.2:p-p518:97",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 586,
+          "reference": {
+            "book": "2TH",
+            "start": [
+              1,
+              5
+            ],
+            "end": [
+              1,
+              5
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:s-p2726.5:s-p2727:12",
+              "reviewFile": "nave-a2-part1",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p537:52",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 587,
+          "reference": {
+            "book": "2TH",
+            "start": [
+              1,
+              7
+            ],
+            "end": [
+              1,
+              7
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:148",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15482,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 15483,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15484,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 15485,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2TI.1.8-14",
+      "topic": "persecution",
+      "reference": {
+        "book": "2TI",
+        "start": [
+          1,
+          8
+        ],
+        "end": [
+          1,
+          14
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用信心主题保罗受苦、福音与持守托付的段落。",
+      "originalGroupIndices": [
+        588
+      ],
+      "originalGroups": [
+        {
+          "index": 588,
+          "reference": {
+            "book": "2TI",
+            "start": [
+              1,
+              8
+            ],
+            "end": [
+              1,
+              8
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:98",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15559,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 15560,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 15561,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15562,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15563,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2TI.3.10-15",
+      "topic": "persecution",
+      "reference": {
+        "book": "2TI",
+        "start": [
+          3,
+          10
+        ],
+        "end": [
+          3,
+          15
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留保罗受逼迫的见证及提摩太持守所学的劝勉。",
+      "originalGroupIndices": [
+        591,
+        592
+      ],
+      "originalGroups": [
+        {
+          "index": 591,
+          "reference": {
+            "book": "2TI",
+            "start": [
+              3,
+              11
+            ],
+            "end": [
+              3,
+              11
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p488:2",
+              "reviewFile": "nave-a2-part2",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 592,
+          "reference": {
+            "book": "2TI",
+            "start": [
+              3,
+              12
+            ],
+            "end": [
+              3,
+              12
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p488:3",
+              "reviewFile": "nave-a2-part2",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:p-p516.2:p-p518:103",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15581,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15582,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 15583,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ACT.4.24-31",
+      "topic": "persecution",
+      "reference": {
+        "book": "ACT",
+        "start": [
+          4,
+          24
+        ],
+        "end": [
+          4,
+          31
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留教会面对敌对时共同祷告的完整叙事，区别历史行动者与当代群体。",
+      "originalGroupIndices": [
+        595
+      ],
+      "originalGroups": [
+        {
+          "index": 595,
+          "reference": {
+            "book": "ACT",
+            "start": [
+              4,
+              27
+            ],
+            "end": [
+              4,
+              27
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p517:87",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14208,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 14209,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 14210,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 14211,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 14212,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ACT.6.8-15",
+      "topic": "persecution",
+      "reference": {
+        "book": "ACT",
+        "start": [
+          6,
+          8
+        ],
+        "end": [
+          6,
+          15
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留司提反遭争辩、虚假指控及在公会作见证的叙事。",
+      "originalGroupIndices": [
+        599
+      ],
+      "originalGroups": [
+        {
+          "index": 599,
+          "reference": {
+            "book": "ACT",
+            "start": [
+              6,
+              9
+            ],
+            "end": [
+              6,
+              15
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p548:0",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14241,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 14242,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 14243,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ACT.7.51-53",
+      "topic": "persecution",
+      "reference": {
+        "book": "ACT",
+        "start": [
+          7,
+          51
+        ],
+        "end": [
+          7,
+          53
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留司提反向当时听众提出的先知受逼迫历史责问，不泛化为族群指责。",
+      "originalGroupIndices": [
+        600
+      ],
+      "originalGroups": [
+        {
+          "index": 600,
+          "reference": {
+            "book": "ACT",
+            "start": [
+              7,
+              52
+            ],
+            "end": [
+              7,
+              52
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p517:88",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14269,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 14270,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ACT.7.54-60",
+      "topic": "persecution",
+      "reference": {
+        "book": "ACT",
+        "start": [
+          7,
+          54
+        ],
+        "end": [
+          7,
+          60
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用饶恕主题司提反受害及为加害者祈祷的段落。",
+      "originalGroupIndices": [
+        601
+      ],
+      "originalGroups": [
+        {
+          "index": 601,
+          "reference": {
+            "book": "ACT",
+            "start": [
+              7,
+              59
+            ],
+            "end": [
+              7,
+              59
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:207",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14271,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 14272,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 14273,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ACT.8.1-5",
+      "topic": "persecution",
+      "reference": {
+        "book": "ACT",
+        "start": [
+          8,
+          1
+        ],
+        "end": [
+          8,
+          5
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用福音主题教会受逼迫、分散与继续传道的叙事。",
+      "originalGroupIndices": [
+        602
+      ],
+      "originalGroups": [
+        {
+          "index": 602,
+          "reference": {
+            "book": "ACT",
+            "start": [
+              8,
+              1
+            ],
+            "end": [
+              8,
+              1
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p549:0",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14274,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 14275,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ACT.9.1-9",
+      "topic": "persecution",
+      "reference": {
+        "book": "ACT",
+        "start": [
+          9,
+          1
+        ],
+        "end": [
+          9,
+          9
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留扫罗逼迫门徒及路上经历转折的叙事。",
+      "originalGroupIndices": [
+        603
+      ],
+      "originalGroups": [
+        {
+          "index": 603,
+          "reference": {
+            "book": "ACT",
+            "start": [
+              9,
+              1
+            ],
+            "end": [
+              9,
+              14
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p549:1",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14291,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 14292,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 14293,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ACT.9.10-16",
+      "topic": "persecution",
+      "reference": {
+        "book": "ACT",
+        "start": [
+          9,
+          10
+        ],
+        "end": [
+          9,
+          16
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留亚拿尼亚的顾虑与扫罗蒙召的后续对话。",
+      "originalGroupIndices": [
+        603
+      ],
+      "originalGroups": [
+        {
+          "index": 603,
+          "reference": {
+            "book": "ACT",
+            "start": [
+              9,
+              1
+            ],
+            "end": [
+              9,
+              14
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p549:1",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14294,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 14295,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 14296,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 14297,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ACT.13.26-31",
+      "topic": "persecution",
+      "reference": {
+        "book": "ACT",
+        "start": [
+          13,
+          26
+        ],
+        "end": [
+          13,
+          31
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留保罗关于耶稣受不公审判与复活的历史宣讲。",
+      "originalGroupIndices": [
+        604
+      ],
+      "originalGroups": [
+        {
+          "index": 604,
+          "reference": {
+            "book": "ACT",
+            "start": [
+              13,
+              27
+            ],
+            "end": [
+              13,
+              29
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p517:89",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14373,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 14374,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 14375,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ACT.28.19-24",
+      "topic": "persecution",
+      "reference": {
+        "book": "ACT",
+        "start": [
+          28,
+          19
+        ],
+        "end": [
+          28,
+          24
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留保罗被囚、教门受毁谤与听众愿意了解的叙事。",
+      "originalGroupIndices": [
+        605
+      ],
+      "originalGroups": [
+        {
+          "index": 605,
+          "reference": {
+            "book": "ACT",
+            "start": [
+              28,
+              22
+            ],
+            "end": [
+              28,
+              22
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:75",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14636,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 14637,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 14638,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 14639,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "COL.1.23-27",
+      "topic": "persecution",
+      "reference": {
+        "book": "COL",
+        "start": [
+          1,
+          23
+        ],
+        "end": [
+          1,
+          27
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留保罗为教会受苦及其职分的论述。",
+      "originalGroupIndices": [
+        606
+      ],
+      "originalGroups": [
+        {
+          "index": 606,
+          "reference": {
+            "book": "COL",
+            "start": [
+              1,
+              24
+            ],
+            "end": [
+              1,
+              24
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:92",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15399,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 15400,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15401,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "DAN.3.8-18",
+      "topic": "persecution",
+      "reference": {
+        "book": "DAN",
+        "start": [
+          3,
+          8
+        ],
+        "end": [
+          3,
+          18
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留三人被控告及不因威胁放弃信仰的对话。",
+      "originalGroupIndices": [
+        607
+      ],
+      "originalGroups": [
+        {
+          "index": 607,
+          "reference": {
+            "book": "DAN",
+            "start": [
+              3,
+              8
+            ],
+            "end": [
+              3,
+              23
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p539:0",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 11603,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 11604,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 11605,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 11606,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 11607,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 11608,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 11609,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "DAN.3.19-26",
+      "topic": "persecution",
+      "reference": {
+        "book": "DAN",
+        "start": [
+          3,
+          19
+        ],
+        "end": [
+          3,
+          26
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留三人遭惩罚及获救的历史叙事，不作为现实免伤保证。",
+      "originalGroupIndices": [
+        607
+      ],
+      "originalGroups": [
+        {
+          "index": 607,
+          "reference": {
+            "book": "DAN",
+            "start": [
+              3,
+              8
+            ],
+            "end": [
+              3,
+              23
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p539:0",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 11610,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 11611,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 11612,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 11613,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 11614,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "GAL.1.11-16",
+      "topic": "persecution",
+      "reference": {
+        "book": "GAL",
+        "start": [
+          1,
+          11
+        ],
+        "end": [
+          1,
+          16
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留保罗承认从前逼迫教会及蒙召的转变。",
+      "originalGroupIndices": [
+        608
+      ],
+      "originalGroups": [
+        {
+          "index": 608,
+          "reference": {
+            "book": "GAL",
+            "start": [
+              1,
+              13
+            ],
+            "end": [
+              1,
+              13
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p549:2",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15207,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15208,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 15209,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "GAL.4.28-31",
+      "topic": "persecution",
+      "reference": {
+        "book": "GAL",
+        "start": [
+          4,
+          28
+        ],
+        "end": [
+          4,
+          31
+        ]
+      },
+      "decision": "deferred",
+      "reason": "保留保罗寓意论证的语境，但不宜脱离完整论证作为一般逼迫主题经文。",
+      "originalGroupIndices": [
+        609
+      ],
+      "originalGroups": [
+        {
+          "index": 609,
+          "reference": {
+            "book": "GAL",
+            "start": [
+              4,
+              29
+            ],
+            "end": [
+              4,
+              29
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:86",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15253,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15254,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "GAL.6.11-15",
+      "topic": "persecution",
+      "reference": {
+        "book": "GAL",
+        "start": [
+          6,
+          11
+        ],
+        "end": [
+          6,
+          15
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留因惧怕逼迫而强迫他人及保罗对外表夸耀的批评。",
+      "originalGroupIndices": [
+        610
+      ],
+      "originalGroups": [
+        {
+          "index": 610,
+          "reference": {
+            "book": "GAL",
+            "start": [
+              6,
+              12
+            ],
+            "end": [
+              6,
+              12
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:87",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15270,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15271,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 15272,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "GAL.6.16-18",
+      "topic": "persecution",
+      "reference": {
+        "book": "GAL",
+        "start": [
+          6,
+          16
+        ],
+        "end": [
+          6,
+          18
+        ]
+      },
+      "decision": "deferred",
+      "reason": "保留书信结尾；印记含义未在本段明确解释，暂缓单独归入逼迫主题。",
+      "originalGroupIndices": [
+        611
+      ],
+      "originalGroups": [
+        {
+          "index": 611,
+          "reference": {
+            "book": "GAL",
+            "start": [
+              6,
+              17
+            ],
+            "end": [
+              6,
+              17
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:88",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15273,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 15274,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 15275,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "GEN.4.5-10",
+      "topic": "persecution",
+      "reference": {
+        "book": "GEN",
+        "start": [
+          4,
+          5
+        ],
+        "end": [
+          4,
+          10
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留该隐杀害亚伯及神追问责任的叙事，与约翰一书的解释相互参照。",
+      "originalGroupIndices": [
+        612
+      ],
+      "originalGroups": [
+        {
+          "index": 612,
+          "reference": {
+            "book": "GEN",
+            "start": [
+              4,
+              8
+            ],
+            "end": [
+              4,
+              8
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p524:0",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 42,
+            "rowIndices": [
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 43,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 44,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 45,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEB.11.32-40",
+      "topic": "persecution",
+      "reference": {
+        "book": "HEB",
+        "start": [
+          11,
+          32
+        ],
+        "end": [
+          11,
+          40
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留信仰见证中获救与未获现世解救的不同经历，不承诺必然免于苦难。",
+      "originalGroupIndices": [
+        617
+      ],
+      "originalGroups": [
+        {
+          "index": 617,
+          "reference": {
+            "book": "HEB",
+            "start": [
+              11,
+              33
+            ],
+            "end": [
+              11,
+              38
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:108",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15751,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15752,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15753,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 15754,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEB.12.1-4",
+      "topic": "persecution",
+      "reference": {
+        "book": "HEB",
+        "start": [
+          12,
+          1
+        ],
+        "end": [
+          12,
+          4
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留忍耐奔跑、仰望基督及不灰心的劝勉。",
+      "originalGroupIndices": [
+        618
+      ],
+      "originalGroups": [
+        {
+          "index": 618,
+          "reference": {
+            "book": "HEB",
+            "start": [
+              12,
+              4
+            ],
+            "end": [
+              12,
+              4
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:110",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15755,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 15756,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15757,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEB.13.11-16",
+      "topic": "persecution",
+      "reference": {
+        "book": "HEB",
+        "start": [
+          13,
+          11
+        ],
+        "end": [
+          13,
+          16
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留基督受苦、忍受凌辱及继续行善的完整论述。",
+      "originalGroupIndices": [
+        619
+      ],
+      "originalGroups": [
+        {
+          "index": 619,
+          "reference": {
+            "book": "HEB",
+            "start": [
+              13,
+              13
+            ],
+            "end": [
+              13,
+              13
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:111",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15776,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 15777,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JER.11.18-21",
+      "topic": "persecution",
+      "reference": {
+        "book": "JER",
+        "start": [
+          11,
+          18
+        ],
+        "end": [
+          11,
+          21
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留耶利米发现谋害、交托案件及遭禁止说预言的历史哀诉。",
+      "originalGroupIndices": [
+        620
+      ],
+      "originalGroups": [
+        {
+          "index": 620,
+          "reference": {
+            "book": "JER",
+            "start": [
+              11,
+              19
+            ],
+            "end": [
+              11,
+              19
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:37",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 9995,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 9996,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 9997,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 9998,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JER.15.10-11",
+      "topic": "persecution",
+      "reference": {
+        "book": "JER",
+        "start": [
+          15,
+          10
+        ],
+        "end": [
+          15,
+          11
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留耶利米遭咒骂的哀诉与神的回应。",
+      "originalGroupIndices": [
+        621
+      ],
+      "originalGroups": [
+        {
+          "index": 621,
+          "reference": {
+            "book": "JER",
+            "start": [
+              15,
+              10
+            ],
+            "end": [
+              15,
+              10
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:38",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:p-p516.2:p-p536:0",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 10051,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JER.18.18-20",
+      "topic": "persecution",
+      "reference": {
+        "book": "JER",
+        "start": [
+          18,
+          18
+        ],
+        "end": [
+          18,
+          20
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留耶利米遭谋害及记念曾为对方代求的哀诉。",
+      "originalGroupIndices": [
+        622
+      ],
+      "originalGroups": [
+        {
+          "index": 622,
+          "reference": {
+            "book": "JER",
+            "start": [
+              18,
+              18
+            ],
+            "end": [
+              18,
+              18
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:39",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 10100,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 10101,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JER.20.7-11",
+      "topic": "persecution",
+      "reference": {
+        "book": "JER",
+        "start": [
+          20,
+          7
+        ],
+        "end": [
+          20,
+          11
+        ]
+      },
+      "decision": "approved",
+      "reason": "合并耶利米受讥刺、内心挣扎及神同在的哀诉。",
+      "originalGroupIndices": [
+        623,
+        624
+      ],
+      "originalGroups": [
+        {
+          "index": 623,
+          "reference": {
+            "book": "JER",
+            "start": [
+              20,
+              7
+            ],
+            "end": [
+              20,
+              7
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:40",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 624,
+          "reference": {
+            "book": "JER",
+            "start": [
+              20,
+              8
+            ],
+            "end": [
+              20,
+              8
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:41",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 10121,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 10122,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 10123,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 10124,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 10125,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

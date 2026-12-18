@@ -1,0 +1,1682 @@
+{
+  "schemaVersion": 1,
+  "status": "reviewed_batch_not_runtime",
+  "sourceCommit": "6aac348d1b4b556c0cc776d7138513e248c47a64",
+  "bibleBlobSha": "1bcc9a9a6b76061ad5052bc5849900b8af442a4d",
+  "indexBase": 0,
+  "reviewScope": "第十八批：逼迫主题最后28组尚未审核候选（681–711，排除此前已审704–706；马可福音、腓立比书、诗篇、启示录）",
+  "counts": {
+    "originalGroups": 28,
+    "overlapPairs": 0,
+    "approvedPassages": 20,
+    "reusedTopicRelations": 0,
+    "deferredGroups": 6,
+    "uniqueNewPassages": 17
+  },
+  "entries": [
+    {
+      "id": "MRK.3.1-7",
+      "topic": "persecution",
+      "reference": {
+        "book": "MRK",
+        "start": [
+          3,
+          1
+        ],
+        "end": [
+          3,
+          7
+        ]
+      },
+      "decision": "deferred",
+      "reason": "与已批准的MAT.12.9-16是同一安息日医治及谋害事件；保留马可独有的刚硬之心及希律一党参与的叙事细节和出处，暂缓第二张同事件主题卡。",
+      "originalGroupIndices": [
+        681
+      ],
+      "originalGroups": [
+        {
+          "index": 681,
+          "reference": {
+            "book": "MRK",
+            "start": [
+              3,
+              6
+            ],
+            "end": [
+              3,
+              6
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p517:28",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 12954,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 12955,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 12956,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 12957,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MRK.11.15-19",
+      "topic": "persecution",
+      "reference": {
+        "book": "MRK",
+        "start": [
+          11,
+          15
+        ],
+        "end": [
+          11,
+          19
+        ]
+      },
+      "decision": "deferred",
+      "reason": "与已批准的LUK.19.45-48为同一洁净圣殿与领袖谋害的历史事件；保留马可独特的措辞及映射，暂缓重复主题卡。",
+      "originalGroupIndices": [
+        682
+      ],
+      "originalGroups": [
+        {
+          "index": 682,
+          "reference": {
+            "book": "MRK",
+            "start": [
+              11,
+              18
+            ],
+            "end": [
+              11,
+              18
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p517:31",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 13111,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 13112,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 13113,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MRK.13.9-13",
+      "topic": "persecution",
+      "reference": {
+        "book": "MRK",
+        "start": [
+          13,
+          9
+        ],
+        "end": [
+          13,
+          13
+        ]
+      },
+      "decision": "deferred",
+      "reason": "与已批准的LUK.21.12-19及MAT.24.9-13为平行末世教导；保留关于圣灵赐话及福音传遍万民的独特表述，暂缓将同一教导再独立制卡。",
+      "originalGroupIndices": [
+        683,
+        684
+      ],
+      "originalGroups": [
+        {
+          "index": 683,
+          "reference": {
+            "book": "MRK",
+            "start": [
+              13,
+              9
+            ],
+            "end": [
+              13,
+              9
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:57",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 684,
+          "reference": {
+            "book": "MRK",
+            "start": [
+              13,
+              11
+            ],
+            "end": [
+              13,
+              13
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:58",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 13145,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 13146,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 13147,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MRK.14.64-65",
+      "topic": "persecution",
+      "reference": {
+        "book": "MRK",
+        "start": [
+          14,
+          64
+        ],
+        "end": [
+          14,
+          65
+        ]
+      },
+      "decision": "deferred",
+      "reason": "与MAT.26.59-68及LUK.22.63-65为公会审讯后同一受辱事件；以前者为主卡，保留马可的出处与映射。",
+      "originalGroupIndices": [
+        685
+      ],
+      "originalGroups": [
+        {
+          "index": 685,
+          "reference": {
+            "book": "MRK",
+            "start": [
+              14,
+              65
+            ],
+            "end": [
+              14,
+              65
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p517:35",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 13186,
+            "rowIndices": [
+              2
+            ]
+          },
+          {
+            "cardId": 13187,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PHP.1.27-30",
+      "topic": "persecution",
+      "reference": {
+        "book": "PHP",
+        "start": [
+          1,
+          27
+        ],
+        "end": [
+          1,
+          30
+        ]
+      },
+      "decision": "approved",
+      "reason": "将齐心持守福音、不因敌意而惧怕及保罗与信徒共同遭遇苦难的劝勉合并；不将受苦本身当作须主动追求的目标。",
+      "originalGroupIndices": [
+        686,
+        687,
+        688
+      ],
+      "originalGroups": [
+        {
+          "index": 686,
+          "reference": {
+            "book": "PHP",
+            "start": [
+              1,
+              28
+            ],
+            "end": [
+              1,
+              28
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:90",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 687,
+          "reference": {
+            "book": "PHP",
+            "start": [
+              1,
+              29
+            ],
+            "end": [
+              1,
+              29
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:s-p2726.5:s-p2727:7",
+              "reviewFile": "nave-a2-part1",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p537:49",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:p-p516.2:p-p518:91",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 688,
+          "reference": {
+            "book": "PHP",
+            "start": [
+              1,
+              30
+            ],
+            "end": [
+              1,
+              30
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p537:50",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15352,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 15353,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.11.1-7",
+      "topic": "persecution",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          11,
+          1
+        ],
+        "end": [
+          11,
+          7
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留遭恶意威胁的正直者投靠耶和华及公义审判的整篇诗意论述，不将诗中句子当现实免受伤害的保证。",
+      "originalGroupIndices": [
+        689
+      ],
+      "originalGroups": [
+        {
+          "index": 689,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              11,
+              2
+            ],
+            "end": [
+              11,
+              2
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:6",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7572,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 7573,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 7574,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.37.32-33",
+      "topic": "persecution",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          37,
+          32
+        ],
+        "end": [
+          37,
+          33
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用已有仇敌主题的完整警句，增加逼迫主题关系；明确所面对的是针对义人的蓄意伤害。",
+      "originalGroupIndices": [
+        690
+      ],
+      "originalGroups": [
+        {
+          "index": 690,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              37,
+              32
+            ],
+            "end": [
+              37,
+              32
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:7",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7766,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.38.18-22",
+      "topic": "persecution",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          38,
+          18
+        ],
+        "end": [
+          38,
+          22
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留诗人承认自身罪孽、遭无理敌意及请求帮助的哀诉，避免把遭敌视等同于自身必然无过。",
+      "originalGroupIndices": [
+        691
+      ],
+      "originalGroups": [
+        {
+          "index": 691,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              38,
+              20
+            ],
+            "end": [
+              38,
+              20
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:8",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7777,
+            "rowIndices": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 7778,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.44.13-19",
+      "topic": "persecution",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          44,
+          13
+        ],
+        "end": [
+          44,
+          19
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留群体受凌辱、毁谤且仍持守约的哀诉；不把诗中群体的经历普遍化为每个信徒的处境。",
+      "originalGroupIndices": [
+        692
+      ],
+      "originalGroups": [
+        {
+          "index": 692,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              44,
+              15
+            ],
+            "end": [
+              44,
+              18
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:11",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7816,
+            "rowIndices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 7817,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.44.20-26",
+      "topic": "persecution",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          44,
+          20
+        ],
+        "end": [
+          44,
+          26
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留忠诚与为信仰受害的哀诉，以及请求神看顾、搭救的结尾，并与罗马书引用相互参照。",
+      "originalGroupIndices": [
+        693
+      ],
+      "originalGroups": [
+        {
+          "index": 693,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              44,
+              22
+            ],
+            "end": [
+              44,
+              22
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:12",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7818,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 7819,
+            "rowIndices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.119.49-52",
+      "topic": "persecution",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          119,
+          49
+        ],
+        "end": [
+          119,
+          52
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用已批准的安慰主题段落，补充在遭侮慢时守住律法并得安慰的逼迫主题关系。",
+      "originalGroupIndices": [
+        694
+      ],
+      "originalGroups": [
+        {
+          "index": 694,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              119,
+              51
+            ],
+            "end": [
+              119,
+              51
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:19",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8376,
+            "rowIndices": [
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 8377,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.119.59-64",
+      "topic": "persecution",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          119,
+          59
+        ],
+        "end": [
+          119,
+          64
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留回转归向法度、恶人阻挠之中的持守及敬畏神者彼此为伴的祷告。",
+      "originalGroupIndices": [
+        695
+      ],
+      "originalGroups": [
+        {
+          "index": 695,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              119,
+              61
+            ],
+            "end": [
+              119,
+              61
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:20",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8379,
+            "rowIndices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 8380,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.119.65-72",
+      "topic": "persecution",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          119,
+          65
+        ],
+        "end": [
+          119,
+          72
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用已批准的属灵成长主题段落，将编造谎言攻击与持守训词的部分归入逼迫主题；区分诗人的自省与他人不当攻击。",
+      "originalGroupIndices": [
+        696
+      ],
+      "originalGroups": [
+        {
+          "index": 696,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              119,
+              69
+            ],
+            "end": [
+              119,
+              69
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:21",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8380,
+            "rowIndices": [
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 8381,
+            "rowIndices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 8382,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.119.78-80",
+      "topic": "persecution",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          119,
+          78
+        ],
+        "end": [
+          119,
+          80
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留无理倾覆下仍默想训词、寻求同伴和内心正直的祈求。",
+      "originalGroupIndices": [
+        697
+      ],
+      "originalGroups": [
+        {
+          "index": 697,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              119,
+              78
+            ],
+            "end": [
+              119,
+              78
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:22",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8384,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.119.81-88",
+      "topic": "persecution",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          119,
+          81
+        ],
+        "end": [
+          119,
+          88
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留完整诗节，从等待安慰、遭无理逼迫及濒临危险，到请求帮助和继续持守训词。",
+      "originalGroupIndices": [
+        698
+      ],
+      "originalGroups": [
+        {
+          "index": 698,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              119,
+              85
+            ],
+            "end": [
+              119,
+              87
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:23",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8384,
+            "rowIndices": [
+              3
+            ]
+          },
+          {
+            "cardId": 8385,
+            "rowIndices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 8386,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.119.92-96",
+      "topic": "persecution",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          119,
+          92
+        ],
+        "end": [
+          119,
+          96
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留在遭灭绝威胁时对神话语的倚靠及求救祷告。",
+      "originalGroupIndices": [
+        699
+      ],
+      "originalGroups": [
+        {
+          "index": 699,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              119,
+              95
+            ],
+            "end": [
+              119,
+              95
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:24",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8387,
+            "rowIndices": [
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 8388,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.119.107-112",
+      "topic": "persecution",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          119,
+          107
+        ],
+        "end": [
+          119,
+          112
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留受苦、生命处于危险和遭设陷阱时不偏离训词的祷告，不暗示应该忽视危险。",
+      "originalGroupIndices": [
+        700
+      ],
+      "originalGroups": [
+        {
+          "index": 700,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              119,
+              110
+            ],
+            "end": [
+              119,
+              110
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:25",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8391,
+            "rowIndices": [
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 8392,
+            "rowIndices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.119.153-160",
+      "topic": "persecution",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          119,
+          153
+        ],
+        "end": [
+          119,
+          160
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留遭众多逼迫、向神求辨屈和救活及坚守法度的完整诗节。",
+      "originalGroupIndices": [
+        701
+      ],
+      "originalGroups": [
+        {
+          "index": 701,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              119,
+              157
+            ],
+            "end": [
+              119,
+              157
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:26",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8403,
+            "rowIndices": [
+              3
+            ]
+          },
+          {
+            "cardId": 8404,
+            "rowIndices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 8405,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.119.161-165",
+      "topic": "persecution",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          119,
+          161
+        ],
+        "end": [
+          119,
+          165
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留面对掌权者无故逼迫仍敬畏神、爱真理与寻求平安的诗歌表达。",
+      "originalGroupIndices": [
+        702
+      ],
+      "originalGroups": [
+        {
+          "index": 702,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              119,
+              161
+            ],
+            "end": [
+              119,
+              161
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:27",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8406,
+            "rowIndices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 8407,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "REV.1.9-11",
+      "topic": "persecution",
+      "reference": {
+        "book": "REV",
+        "start": [
+          1,
+          9
+        ],
+        "end": [
+          1,
+          11
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留约翰在患难、国度、忍耐中与信徒共同有分及其见证的历史书信引言，不补入经文未明确陈述的流放细节。",
+      "originalGroupIndices": [
+        703
+      ],
+      "originalGroups": [
+        {
+          "index": 703,
+          "reference": {
+            "book": "REV",
+            "start": [
+              1,
+              9
+            ],
+            "end": [
+              1,
+              9
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p547:3",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:p-p516.2:p-p551:0",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 16017,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 16018,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "REV.2.12-13",
+      "topic": "persecution",
+      "reference": {
+        "book": "REV",
+        "start": [
+          2,
+          12
+        ],
+        "end": [
+          2,
+          13
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留给别迦摩教会的书信引言与安提帕遭杀害时信徒仍坚守的见证；象征性描述限定于该书信语境。",
+      "originalGroupIndices": [
+        707
+      ],
+      "originalGroups": [
+        {
+          "index": 707,
+          "reference": {
+            "book": "REV",
+            "start": [
+              2,
+              13
+            ],
+            "end": [
+              2,
+              13
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:127",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:p-p516.2:p-p552:0",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 16030,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "REV.6.9-11",
+      "topic": "persecution",
+      "reference": {
+        "book": "REV",
+        "start": [
+          6,
+          9
+        ],
+        "end": [
+          6,
+          11
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留第五印异象中为见证受害者请求公义及等候的完整场景，作为启示文学中的安慰与审判意象。",
+      "originalGroupIndices": [
+        708
+      ],
+      "originalGroups": [
+        {
+          "index": 708,
+          "reference": {
+            "book": "REV",
+            "start": [
+              6,
+              9
+            ],
+            "end": [
+              6,
+              11
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:128",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 16074,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 16075,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "REV.7.13-17",
+      "topic": "persecution",
+      "reference": {
+        "book": "REV",
+        "start": [
+          7,
+          13
+        ],
+        "end": [
+          7,
+          17
+        ]
+      },
+      "decision": "deferred",
+      "reason": "既有hope主题已批准同一段落；大患难在本段未被明确限定为逼迫，暂缓新增逼迫关联，保留来源与映射。",
+      "originalGroupIndices": [
+        709
+      ],
+      "originalGroups": [
+        {
+          "index": 709,
+          "reference": {
+            "book": "REV",
+            "start": [
+              7,
+              13
+            ],
+            "end": [
+              7,
+              17
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:129",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 16086,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 16087,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 16088,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "REV.12.10-12",
+      "topic": "persecution",
+      "reference": {
+        "book": "REV",
+        "start": [
+          12,
+          10
+        ],
+        "end": [
+          12,
+          12
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留异象中控告者被摔下、以羔羊和见证获得胜利的完整宣告；其中殉道措辞不作为现实中寻求死亡或忽视安全的劝勉。",
+      "originalGroupIndices": [
+        710
+      ],
+      "originalGroups": [
+        {
+          "index": 710,
+          "reference": {
+            "book": "REV",
+            "start": [
+              12,
+              11
+            ],
+            "end": [
+              12,
+              11
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:130",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 16133,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 16134,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "REV.20.4-6",
+      "topic": "persecution",
+      "reference": {
+        "book": "REV",
+        "start": [
+          20,
+          4
+        ],
+        "end": [
+          20,
+          6
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留异象中为见证遭害者的复活盼望及其结尾，按启示文学语境阅读，不将象征时序作无条件的现实预言。",
+      "originalGroupIndices": [
+        711
+      ],
+      "originalGroups": [
+        {
+          "index": 711,
+          "reference": {
+            "book": "REV",
+            "start": [
+              20,
+              4
+            ],
+            "end": [
+              20,
+              4
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:132",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 16222,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 16223,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

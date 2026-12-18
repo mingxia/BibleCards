@@ -1,0 +1,1270 @@
+{
+  "schemaVersion": 1,
+  "status": "completed",
+  "sourceCommit": "92b732d5fb283351220a0e015e8282ad86accc20",
+  "bibleBlobSha": "e141ecda73b9df7663d454e676223d609f24d6d7",
+  "historicalReviewScope": "life-circumstances-zh-01 through 20; original review decisions/SHAs preserved. Consumers must apply decision overrides by historical round + topic + ID before building final library.",
+  "sourceAudit": "research/text-integrity/cmn-cu89s-full-audit.json",
+  "mappingValidation": {
+    "reviewEntries": 678,
+    "rowMappings": 3171,
+    "missingOrMismatched": 0,
+    "method": "For each historical entry, reconstruct all source verse rows overlapping its numbered reference and compare exact ordered cardId,rowIndex sequence."
+  },
+  "counts": {
+    "directEntries": 16,
+    "directOriginalGroups": 22,
+    "unchangedApprovedEntries": 15,
+    "changedDeferredToApprovedEntries": 1,
+    "changedDeferredToApprovedOriginalGroups": 2,
+    "adjacentContextEntries": 9
+  },
+  "records": [
+    {
+      "round": "07",
+      "id": "PSA.146.6-8",
+      "topic": "adversity",
+      "decision": "approved",
+      "originalGroupIndices": [
+        76
+      ],
+      "affectedVerses": [
+        {
+          "book": "PSA",
+          "chapter": 146,
+          "label": "7",
+          "cardId": 8519,
+          "rowIndex": 2
+        }
+      ],
+      "previousDecision": "approved",
+      "reason": "恢复释放被囚者一句，与创造主的信实及扶持受压者连贯，原裁决仍成立。",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          146,
+          6
+        ],
+        "end": [
+          146,
+          8
+        ]
+      },
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8519,
+            "rowIndices": [
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 8520,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "round": "08",
+      "id": "2SA.3.32-34",
+      "topic": "bereavement",
+      "decision": "approved",
+      "originalGroupIndices": [
+        148,
+        149
+      ],
+      "affectedVerses": [
+        {
+          "book": "2SA",
+          "chapter": 3,
+          "label": "34",
+          "cardId": 4436,
+          "rowIndex": 1
+        }
+      ],
+      "previousDecision": "approved",
+      "reason": "恢复众人再次哀哭的结尾；押尼珥葬礼哀歌的上下文更完整。",
+      "reference": {
+        "book": "2SA",
+        "start": [
+          3,
+          32
+        ],
+        "end": [
+          3,
+          34
+        ]
+      },
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 4435,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 4436,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "round": "10",
+      "id": "MIC.7.1-9",
+      "topic": "discouragement",
+      "decision": "approved",
+      "originalGroupIndices": [
+        226
+      ],
+      "affectedVerses": [
+        {
+          "book": "MIC",
+          "chapter": 7,
+          "label": "4",
+          "cardId": 12132,
+          "rowIndex": 1
+        }
+      ],
+      "previousDecision": "approved",
+      "reason": "恢复审判日及混乱的续行；保留社会败坏、等候神和自省的整体，不把哀诉孤立为一般保证。",
+      "reference": {
+        "book": "MIC",
+        "start": [
+          7,
+          1
+        ],
+        "end": [
+          7,
+          9
+        ]
+      },
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 12131,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 12132,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 12133,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 12134,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 12135,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "round": "10",
+      "id": "PSA.146.5-10",
+      "topic": "discouragement",
+      "decision": "approved",
+      "originalGroupIndices": [
+        237
+      ],
+      "affectedVerses": [
+        {
+          "book": "PSA",
+          "chapter": 146,
+          "label": "7",
+          "cardId": 8519,
+          "rowIndex": 2
+        },
+        {
+          "book": "PSA",
+          "chapter": 146,
+          "label": "10",
+          "cardId": 8521,
+          "rowIndex": 0
+        }
+      ],
+      "previousDecision": "approved",
+      "reason": "恢复释放被囚者及永远作王的结尾；神的公义和扶持受压者仍为灰心主题依据。",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          146,
+          5
+        ],
+        "end": [
+          146,
+          10
+        ]
+      },
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8519,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 8520,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 8521,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "round": "11",
+      "id": "PSA.146.5-10",
+      "topic": "hope",
+      "decision": "approved",
+      "originalGroupIndices": [
+        309
+      ],
+      "affectedVerses": [
+        {
+          "book": "PSA",
+          "chapter": 146,
+          "label": "7",
+          "cardId": 8519,
+          "rowIndex": 2
+        },
+        {
+          "book": "PSA",
+          "chapter": 146,
+          "label": "10",
+          "cardId": 8521,
+          "rowIndex": 0
+        }
+      ],
+      "previousDecision": "approved",
+      "reason": "恢复神释放被囚者及掌权的赞美；继续复用同一完整诗段。",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          146,
+          5
+        ],
+        "end": [
+          146,
+          10
+        ]
+      },
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8519,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 8520,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 8521,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "round": "12",
+      "id": "PSA.10.1-11",
+      "topic": "injustice",
+      "decision": "approved",
+      "originalGroupIndices": [
+        376,
+        377
+      ],
+      "affectedVerses": [
+        {
+          "book": "PSA",
+          "chapter": 10,
+          "label": "8",
+          "cardId": 7565,
+          "rowIndex": 1
+        }
+      ],
+      "previousDecision": "approved",
+      "reason": "恢复恶人窥探无依者的续行，更完整地呈现恶人欺压，仍是诗人对不公的哀诉。",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          10,
+          1
+        ],
+        "end": [
+          10,
+          11
+        ]
+      },
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7562,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7563,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7564,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7565,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7566,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 7567,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "round": "13",
+      "id": "PSA.146.5-10",
+      "topic": "injustice",
+      "decision": "approved",
+      "originalGroupIndices": [
+        393
+      ],
+      "affectedVerses": [
+        {
+          "book": "PSA",
+          "chapter": 146,
+          "label": "7",
+          "cardId": 8519,
+          "rowIndex": 2
+        },
+        {
+          "book": "PSA",
+          "chapter": 146,
+          "label": "10",
+          "cardId": 8521,
+          "rowIndex": 0
+        }
+      ],
+      "previousDecision": "approved",
+      "reason": "恢复释放被囚者及永远掌权的诗歌结尾；仍支持为受屈者伸冤的主题。",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          146,
+          5
+        ],
+        "end": [
+          146,
+          10
+        ]
+      },
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8519,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 8520,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 8521,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "round": "14",
+      "id": "PSA.146.5-10",
+      "topic": "loneliness",
+      "decision": "approved",
+      "originalGroupIndices": [
+        457
+      ],
+      "affectedVerses": [
+        {
+          "book": "PSA",
+          "chapter": 146,
+          "label": "7",
+          "cardId": 8519,
+          "rowIndex": 2
+        },
+        {
+          "book": "PSA",
+          "chapter": 146,
+          "label": "10",
+          "cardId": 8521,
+          "rowIndex": 0
+        }
+      ],
+      "previousDecision": "approved",
+      "reason": "恢复释放与赞美结尾；仍保留扶持寄居者和孤儿寡妇的上下文，不把诗篇理解为否定人的孤独。",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          146,
+          5
+        ],
+        "end": [
+          146,
+          10
+        ]
+      },
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8519,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 8520,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 8521,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "round": "14",
+      "id": "ISA.58.9-12",
+      "topic": "neighbor-love",
+      "decision": "approved",
+      "originalGroupIndices": [
+        490
+      ],
+      "affectedVerses": [
+        {
+          "book": "ISA",
+          "chapter": 58,
+          "label": "9",
+          "cardId": 9696,
+          "rowIndex": 1
+        }
+      ],
+      "previousDecision": "approved",
+      "reason": "恢复除掉重轭、指摘和恶言的续行；慈悲行动及群体修复的条件更清晰，不能将应许脱离条件。",
+      "reference": {
+        "book": "ISA",
+        "start": [
+          58,
+          9
+        ],
+        "end": [
+          58,
+          12
+        ]
+      },
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 9696,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 9697,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 9698,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 9699,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "round": "15",
+      "id": "PSA.148.11-14",
+      "topic": "old-age",
+      "decision": "approved",
+      "originalGroupIndices": [
+        518,
+        519
+      ],
+      "affectedVerses": [
+        {
+          "book": "PSA",
+          "chapter": 148,
+          "label": "14",
+          "cardId": 8535,
+          "rowIndex": 1
+        }
+      ],
+      "previousDecision": "approved",
+      "reason": "恢复与神相近百姓的赞美结尾；各年龄共同礼赞的上下文完整。",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          148,
+          11
+        ],
+        "end": [
+          148,
+          14
+        ]
+      },
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8533,
+            "rowIndices": [
+              4
+            ]
+          },
+          {
+            "cardId": 8534,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 8535,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "round": "15",
+      "id": "PSA.146.5-10",
+      "topic": "orphans-widows",
+      "decision": "approved",
+      "originalGroupIndices": [
+        547
+      ],
+      "affectedVerses": [
+        {
+          "book": "PSA",
+          "chapter": 146,
+          "label": "7",
+          "cardId": 8519,
+          "rowIndex": 2
+        },
+        {
+          "book": "PSA",
+          "chapter": 146,
+          "label": "10",
+          "cardId": 8521,
+          "rowIndex": 0
+        }
+      ],
+      "previousDecision": "approved",
+      "reason": "恢复释放被囚者与神永远作王；第9节照顾孤儿寡妇仍明确，复用同一段落。",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          146,
+          5
+        ],
+        "end": [
+          146,
+          10
+        ]
+      },
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8519,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 8520,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 8521,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "round": "17",
+      "id": "JHN.16.1-4",
+      "topic": "persecution",
+      "decision": "approved",
+      "originalGroupIndices": [
+        647,
+        648
+      ],
+      "affectedVerses": [
+        {
+          "book": "JHN",
+          "chapter": 16,
+          "label": "4",
+          "cardId": 14041,
+          "rowIndex": 0
+        }
+      ],
+      "previousDecision": "approved",
+      "reason": "第4节恢复了下一段开端耶稣此前与门徒同在的说明；保留整个编号经文，不拆句，原先预告逼迫的目的仍清楚。",
+      "reference": {
+        "book": "JHN",
+        "start": [
+          16,
+          1
+        ],
+        "end": [
+          16,
+          4
+        ]
+      },
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14040,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 14041,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "round": "19",
+      "id": "HAB.3.17-19",
+      "topic": "poverty",
+      "decision": "approved",
+      "originalGroupIndices": [
+        736
+      ],
+      "affectedVerses": [
+        {
+          "book": "HAB",
+          "chapter": 3,
+          "label": "19",
+          "cardId": 12203,
+          "rowIndex": 0
+        }
+      ],
+      "previousDecision": "approved",
+      "reason": "恢复交付伶长的诗歌附记，不改变粮食与牲畜损失中向神信靠的意思。",
+      "reference": {
+        "book": "HAB",
+        "start": [
+          3,
+          17
+        ],
+        "end": [
+          3,
+          19
+        ]
+      },
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 12202,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 12203,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "round": "19",
+      "id": "PSA.113.5-9",
+      "topic": "poverty",
+      "decision": "approved",
+      "originalGroupIndices": [
+        764,
+        765
+      ],
+      "affectedVerses": [
+        {
+          "book": "PSA",
+          "chapter": 113,
+          "label": "9",
+          "cardId": 8329,
+          "rowIndex": 3
+        }
+      ],
+      "previousDecision": "approved",
+      "reason": "恢复不能生育者的喜乐及赞美结尾；诗篇肯定扶持贫寒人，不解读成所有人将得物质富裕或生育。",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          113,
+          5
+        ],
+        "end": [
+          113,
+          9
+        ]
+      },
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8328,
+            "rowIndices": [
+              3
+            ]
+          },
+          {
+            "cardId": 8329,
+            "rowIndices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "round": "19",
+      "id": "PSA.146.5-10",
+      "topic": "poverty",
+      "decision": "approved",
+      "originalGroupIndices": [
+        767
+      ],
+      "affectedVerses": [
+        {
+          "book": "PSA",
+          "chapter": 146,
+          "label": "7",
+          "cardId": 8519,
+          "rowIndex": 2
+        },
+        {
+          "book": "PSA",
+          "chapter": 146,
+          "label": "10",
+          "cardId": 8521,
+          "rowIndex": 0
+        }
+      ],
+      "previousDecision": "approved",
+      "reason": "恢复释放被囚者和赞美，供应饥饿者与扶持受压者的理由完整。",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          146,
+          5
+        ],
+        "end": [
+          146,
+          10
+        ]
+      },
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8519,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 8520,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 8521,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "round": "20",
+      "id": "PSA.61.1-4",
+      "topic": "prayer",
+      "decision": "approved",
+      "originalGroupIndices": [
+        811,
+        812
+      ],
+      "affectedVerses": [
+        {
+          "book": "PSA",
+          "chapter": 61,
+          "label": "2",
+          "cardId": 7927,
+          "rowIndex": 1
+        }
+      ],
+      "previousDecision": "deferred",
+      "reason": "已恢复第2节向神求领到更高磐石的完整祈求，与第1节呼求、第3–4节投靠的脉络一致；此前暂缓仅因缺句，现改为批准。",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          61,
+          1
+        ],
+        "end": [
+          61,
+          4
+        ]
+      },
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7927,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7928,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      "overrideEntry": {
+        "id": "PSA.61.1-4",
+        "topic": "prayer",
+        "reference": {
+          "book": "PSA",
+          "start": [
+            61,
+            1
+          ],
+          "end": [
+            61,
+            4
+          ]
+        },
+        "decision": "approved",
+        "reason": "已恢复第2节向神求领到更高磐石的完整祈求，与第1节呼求、第3–4节投靠的脉络一致；此前暂缓仅因缺句，现改为批准。",
+        "originalGroupIndices": [
+          811,
+          812
+        ],
+        "originalGroups": [
+          {
+            "index": 811,
+            "reference": {
+              "book": "PSA",
+              "start": [
+                61,
+                1
+              ],
+              "end": [
+                61,
+                1
+              ]
+            },
+            "sources": [
+              {
+                "id": "nave:a-p468.12:a-p561:88",
+                "reviewFile": "nave-a2-part5",
+                "referenceIndex": 0
+              }
+            ]
+          },
+          {
+            "index": 812,
+            "reference": {
+              "book": "PSA",
+              "start": [
+                61,
+                2
+              ],
+              "end": [
+                61,
+                2
+              ]
+            },
+            "sources": [
+              {
+                "id": "nave:a-p468.12:a-p561:89",
+                "reviewFile": "nave-a2-part5",
+                "referenceIndex": 0
+              }
+            ]
+          }
+        ],
+        "zhMapping": {
+          "slices": [
+            {
+              "cardId": 7927,
+              "rowIndices": [
+                0,
+                1
+              ]
+            },
+            {
+              "cardId": 7928,
+              "rowIndices": [
+                0,
+                1
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "adjacentContextChecks": [
+    {
+      "round": 5,
+      "id": "PSA.27.10-10",
+      "topic": "loneliness",
+      "decision": "approved",
+      "reason": "第9节完整的求神不要离弃祷告加强第10节父母离弃与神收留的对比，维持原独立诗句。",
+      "hit": [
+        {
+          "label": "9",
+          "chapter": 27,
+          "text": "不要向我掩面。 不要发怒赶逐仆人， 你向来是帮助我的。 救我的 神啊，不要丢掉我， 也不要离弃我。"
+        }
+      ],
+      "previousDecision": "approved"
+    },
+    {
+      "round": 6,
+      "id": "ACT.14.21-23",
+      "topic": "adversity",
+      "decision": "approved",
+      "reason": "第20节恢复往特庇去的背景，第21–23节读作连续的远行、坚固门徒与交托主的叙事；保留原段，不改动引文。",
+      "hit": [
+        {
+          "label": "20",
+          "chapter": 14,
+          "text": "门徒正围着他，他就起来，走进城去。 第二天，同巴拿巴往特庇去，"
+        }
+      ],
+      "previousDecision": "approved"
+    },
+    {
+      "round": 8,
+      "id": "HEB.2.9-10",
+      "topic": "atonement",
+      "decision": "approved",
+      "reason": "第8节完整交代尚未见万物都服从，与第9节见耶稣受死得荣耀的对照一致。",
+      "hit": [
+        {
+          "label": "8",
+          "chapter": 2,
+          "text": "叫万物都服在他的脚下。 既叫万物都服他，就没有剩下一样不服他的。只是如今我们还不见万物都服他。"
+        }
+      ],
+      "previousDecision": "approved"
+    },
+    {
+      "round": 8,
+      "id": "HEB.2.14-15",
+      "topic": "atonement",
+      "decision": "approved",
+      "reason": "第13节恢复与神所赐儿女的引文，为下文同有血肉之体提供背景，14–15节仍是完整因果论述。",
+      "hit": [
+        {
+          "label": "13",
+          "chapter": 2,
+          "text": "又说： 我要倚赖他； 又说： 看哪，我与 神所给我的儿女。"
+        }
+      ],
+      "previousDecision": "approved"
+    },
+    {
+      "round": 9,
+      "id": "PSA.147.2-3",
+      "topic": "comfort",
+      "decision": "approved",
+      "reason": "第1节恢复赞美的起句，重建耶路撒冷及医治伤心者的主题不变。",
+      "hit": [
+        {
+          "label": "1",
+          "chapter": 147,
+          "text": "你们要赞美耶和华！ 因歌颂我们的 神为善为美； 赞美的话是合宜的。"
+        }
+      ],
+      "previousDecision": "approved"
+    },
+    {
+      "round": 12,
+      "id": "EXO.22.25-27",
+      "topic": "injustice",
+      "decision": "approved",
+      "reason": "第29节是献初熟物与头生者的下一条律例，不改变25–27节借贷与衣物归还的怜悯上下文。",
+      "hit": [
+        {
+          "label": "29",
+          "chapter": 22,
+          "text": "「你要从你庄稼中的谷和酒榨中滴出来的酒拿来献上，不可迟延。 「你要将头生的儿子归给我。"
+        }
+      ],
+      "previousDecision": "approved"
+    },
+    {
+      "round": 13,
+      "id": "ISA.58.5-7",
+      "topic": "justice",
+      "decision": "approved",
+      "reason": "第9节恢复禁食与除重轭指摘的联系，5–7节真实禁食和关怀弱者的独立段仍成立。",
+      "hit": [
+        {
+          "label": "9",
+          "chapter": 58,
+          "text": "那时你求告，耶和华必应允； 你呼求，他必说：我在这里。 你若从你中间除掉重轭 和指摘人的指头，并发恶言的事，"
+        }
+      ],
+      "previousDecision": "approved"
+    },
+    {
+      "round": 14,
+      "id": "ISA.58.5-7",
+      "topic": "neighbor-love",
+      "decision": "approved",
+      "reason": "第9节恢复祈求获应允及除恶的条件，5–7节爱邻舍的主题仍成立。",
+      "hit": [
+        {
+          "label": "9",
+          "chapter": 58,
+          "text": "那时你求告，耶和华必应允； 你呼求，他必说：我在这里。 你若从你中间除掉重轭 和指摘人的指头，并发恶言的事，"
+        }
+      ],
+      "previousDecision": "approved"
+    },
+    {
+      "round": 20,
+      "id": "PSA.27.11-12",
+      "topic": "prayer",
+      "decision": "approved",
+      "reason": "第9节恢复不被神离弃的求告，与10–12节的信靠和求指导相接；11–12节所选原映射仍正确。",
+      "hit": [
+        {
+          "label": "9",
+          "chapter": 27,
+          "text": "不要向我掩面。 不要发怒赶逐仆人， 你向来是帮助我的。 救我的 神啊，不要丢掉我， 也不要离弃我。"
+        }
+      ],
+      "previousDecision": "approved"
+    }
+  ],
+  "decisionOverrides": [
+    {
+      "round": "20",
+      "topic": "prayer",
+      "id": "PSA.61.1-4",
+      "previousDecision": "deferred",
+      "entry": {
+        "id": "PSA.61.1-4",
+        "topic": "prayer",
+        "reference": {
+          "book": "PSA",
+          "start": [
+            61,
+            1
+          ],
+          "end": [
+            61,
+            4
+          ]
+        },
+        "decision": "approved",
+        "reason": "已恢复第2节向神求领到更高磐石的完整祈求，与第1节呼求、第3–4节投靠的脉络一致；此前暂缓仅因缺句，现改为批准。",
+        "originalGroupIndices": [
+          811,
+          812
+        ],
+        "originalGroups": [
+          {
+            "index": 811,
+            "reference": {
+              "book": "PSA",
+              "start": [
+                61,
+                1
+              ],
+              "end": [
+                61,
+                1
+              ]
+            },
+            "sources": [
+              {
+                "id": "nave:a-p468.12:a-p561:88",
+                "reviewFile": "nave-a2-part5",
+                "referenceIndex": 0
+              }
+            ]
+          },
+          {
+            "index": 812,
+            "reference": {
+              "book": "PSA",
+              "start": [
+                61,
+                2
+              ],
+              "end": [
+                61,
+                2
+              ]
+            },
+            "sources": [
+              {
+                "id": "nave:a-p468.12:a-p561:89",
+                "reviewFile": "nave-a2-part5",
+                "referenceIndex": 0
+              }
+            ]
+          }
+        ],
+        "zhMapping": {
+          "slices": [
+            {
+              "cardId": 7927,
+              "rowIndices": [
+                0,
+                1
+              ]
+            },
+            {
+              "cardId": 7928,
+              "rowIndices": [
+                0,
+                1
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "note": "Adjacent context scope: corrected rows within two numbered verses before or after an existing passage in the same chapter. Not a new full semantic review of every historical entry. No candidate group counted twice."
+}

@@ -1,1 +1,11 @@
 export function splitText(text: string): string[];
+export type BibleCard = [number,number,string,string,number,number,boolean,[string,string][]];
+export type BibleData = {books:[string,string][];cards:BibleCard[]};
+export type ReadingTarget = number|string;
+export type Topic = {id:string;label:string;category:string;passageIds:string[]};
+export type Passage = {id:string;reference:{book:string;start:[number,number];end:[number,number]};first:{cardId:number;rowIndex:number;chapter:number;lo:number;hi:number};last:{cardId:number;rowIndex:number;chapter:number;lo:number;hi:number};mark:string;card:BibleCard};
+export type ResolvedLibrary = {topics:Topic[];passages:Map<string,Passage>};
+export function resolveTopicLibrary(bible:BibleData, library:unknown):ResolvedLibrary;
+export function readingCard(bible:BibleData, library:ResolvedLibrary|null, target:ReadingTarget):BibleCard|undefined;
+export function sequentialTarget(bible:BibleData, library:ResolvedLibrary|null,target:ReadingTarget,step:1|-1):{target:number;anchor:number};
+export function continuousTarget(bible:BibleData,library:ResolvedLibrary|null,target:ReadingTarget,scope:string):ReadingTarget|null;

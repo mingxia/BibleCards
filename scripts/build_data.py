@@ -4,28 +4,12 @@ Run with --source /path/to/legacy-assets. Never replace original archives.
 """
 import argparse, json, re, shutil
 from pathlib import Path
-from collections import defaultdict, Counter
+from collections import defaultdict
 from audit_bible_text import load_source, analyze, sha256
 
 # The exact original cmn-cu89s archive used for the verified Chinese data.
 # A source-edition update requires an explicit new integrity audit.
 VERIFIED_USFM_SHA256 = '28a26d8503e9622d96260557eb77e4751de57f542098e4c2df0b20e5a96fd92f'
-
-PICKS={
- 'FAITH':('信心','信仰与生命'),'GRACE OF GOD':('神的恩典','信仰与生命'), 'FORGIVENESS':('饶恕','与人相处'),
- 'HOPE':('盼望','平安与盼望'), 'PEACE':('平安','平安与盼望'), 'JOY':('喜乐','平安与盼望'),
- 'PRAYER':('祷告','祷告与灵修'), 'PRAISE':('赞美','祷告与灵修'), 'THANKFULNESS':('感恩','祷告与灵修'),
- 'MEDITATION':('默想','祷告与灵修'), 'INTERCESSION':('代祷','祷告与灵修'), 'WAITING':('等候','祷告与灵修'),
- 'DISEASE':('疾病与健康','人生的难处'), 'OLD AGE':('年老','人生的难处'), 'SUFFERING':('苦难','人生的难处'),
- 'SORROW':('忧伤','人生的难处'),'BEREAVEMENT':('失去亲人','人生的难处'), 'TROUBLE':('困难','人生的难处'),
- 'FAMILY':('家庭','家庭与亲情'), 'CHILDREN':('子女','家庭与亲情'), 'PARENTS':('父母','家庭与亲情'),
- 'MARRIAGE':('婚姻','家庭与亲情'), 'MOTHER':('母亲','家庭与亲情'), 'FRIENDSHIP':('友谊','与人相处'),
- 'LOVE':('爱','与人相处'), 'KINDNESS':('恩慈','与人相处'), 'MERCY':('怜悯','与人相处'),
- 'PATIENCE':('忍耐','品格与成长'), 'HUMILITY':('谦卑','品格与成长'), 'WISDOM':('智慧','品格与成长'),
- 'CONTENTMENT':('知足','品格与成长'),'COURAGE':('勇气','品格与成长'), 'HONESTY':('诚实','品格与成长'),
- 'DILIGENCE':('勤勉','品格与成长'),'TEMPERANCE':('节制','品格与成长'), 'PERSEVERANCE':('坚忍','品格与成长'),
- 'REST':('安息','平安与盼望'), 'BLESSING':('祝福','平安与盼望')
-}
 
 def load(p):
     with p.open(encoding='utf8') as f:return json.load(f)
@@ -66,45 +50,21 @@ def main():
     if unresolved or not after['verseOrderMatches'] or not after['bookOrderMatches']:
         raise ValueError('Source text reconciliation failed; no runtime data written')
     print(json.dumps({'bible_text_repaired_rows':len(differences),'bible_text_differences':after['nonWhitespaceDifferenceRows']},ensure_ascii=False))
+    # The reviewed topic library binds exact verse-row addresses to a verified
+    # Bible blob. Legacy rebuilds must never silently invalidate that binding.
+    topic_library=root/'public/data/topic-library.json'
+    if topic_library.exists():
+        from build_topic_library import git_blob_sha, VERIFIED_BIBLE_BLOB
+        pinned=load(topic_library)['localization']['bibleBlobSha']
+        candidate=json.dumps(bible,ensure_ascii=False,separators=(',',':')).encode('utf8')
+        if pinned!=VERIFIED_BIBLE_BLOB or git_blob_sha(candidate)!=pinned:
+            raise ValueError('Rebuilt Bible would invalidate reviewed topic library; no runtime data written')
     save(root/'public/data/bible-cards.json',bible)
-    bookcodes=[b[0] for b in bible['books']];lookup=defaultdict(list);chaptercards=defaultdict(list)
+    bookcodes=[b[0] for b in bible['books']];lookup=defaultdict(list)
     for i,c in enumerate(bible['cards']):
         book=bookcodes[c[0]];ch=c[1]
-        chaptercards[book,ch].append(i)
         for verse,text in c[7]:
             for v in verses_from_label(verse):lookup[book,ch,v].append(i)
-
-    def map_ref(r):
-        book=r.get('book');start=r.get('start');end=r.get('end');res=[]
-        if book not in bookcodes or not start:return res
-        ch,vs=start
-        if not vs:return chaptercards.get((book,ch),[])
-        if end:
-            endch,endvs=end
-            if not endvs:endvs=200
-        else:endch,endvs=ch,vs
-        if endch<ch or endch>ch+10:return []
-        for chap in range(ch,endch+1):
-            lo=vs if chap==ch else 1;hi=endvs if chap==endch else 200
-            for verse in range(lo,min(hi,200)+1):res+=lookup.get((book,chap,verse),[])
-        return list(dict.fromkeys(res))
-
-    nave=load(src/'nave-round10.json');review=load(src/'nave-round11-review.json')
-    selected=[];all_by_name=defaultdict(list)
-    for t in nave['topics']:all_by_name[t['topic']].append(t)
-    for eng,(label,category) in PICKS.items():
-        for t in all_by_name.get(eng,[]):
-            ids=[];n=0;missing=0
-            for p in t['paragraphs']:
-                for ref in p.get('references',[]):
-                    r=ref.get('normalized') or {};n+=1
-                    indexes=map_ref(r)
-                    if not indexes:missing+=1
-                    ids.extend(indexes)
-            ids=list(dict.fromkeys(ids));
-            if not ids:continue
-            selected.append({'id':t['id'],'english':eng,'label':label,'category':category,'cardIds':ids,'referenceCount':n,'unmappedReferences':missing,'source':'Nave’s Topical Bible','status':'provisional_curated'})
-    save(root/'public/data/topics.json',selected)
 
     daily=load(src/'daily-light-round4.json');daily_entries=[];unmapped_daily=0
     for e in daily['entries']:
@@ -125,6 +85,6 @@ def main():
         p=src/name
         if p.exists():shutil.copy2(p,root/'research/sources'/p.name)
     (root/'research/sources').joinpath('ORIGIN.md').write_text('Original source files are kept for reproducibility. Check source-specific rights before public distribution.\n',encoding='utf8')
-    print(json.dumps({'bible_books':len(bible['books']),'bible_cards':len(bible['cards']),'topic_records':len(selected),'unique_topic_names':len(PICKS),'daily_entries':len(daily_entries),'unmapped_daily_verse_refs':unmapped_daily,'selected_topic_unmapped_ref_total':sum(t['unmappedReferences'] for t in selected)},ensure_ascii=False,indent=2))
+    print(json.dumps({'bible_books':len(bible['books']),'bible_cards':len(bible['cards']),'daily_entries':len(daily_entries),'unmapped_daily_verse_refs':unmapped_daily},ensure_ascii=False,indent=2))
 
 if __name__=='__main__':main()

@@ -1,0 +1,2678 @@
+{
+  "schemaVersion": 1,
+  "sourceArchive": "cmn-cu89s_usfm.zip",
+  "sourceArchiveSha256": "28a26d8503e9622d96260557eb77e4751de57f542098e4c2df0b20e5a96fd92f",
+  "originalBibleGitBlobSha": "1bcc9a9a6b76061ad5052bc5849900b8af442a4d",
+  "scope": "Numbered source verse text, including combined verse labels. Excludes unnumbered headings, speaker labels, cross-references, footnotes and presentation whitespace.",
+  "independentParserAgreement": true,
+  "nonverseMarkerCounts": {
+    "h": 66,
+    "toc1": 66,
+    "toc2": 66,
+    "mt1": 66,
+    "r": 618,
+    "b": 1291,
+    "ms1": 5,
+    "d": 116,
+    "sp": 33,
+    "s2": 7,
+    "toc3": 4
+  },
+  "before": {
+    "sourceBooks": 66,
+    "databaseBooks": 66,
+    "sourceChapters": 1189,
+    "databaseChapters": 1189,
+    "sourceRows": 31021,
+    "databaseRows": 31021,
+    "sourceNumberedVersePositions": 31092,
+    "cards": 16255,
+    "exactTextRows": 30783,
+    "whitespaceOnlyRows": 92,
+    "nonWhitespaceDifferenceRows": 146,
+    "missingRows": [],
+    "extraRows": [],
+    "duplicateRows": [],
+    "bookOrderMatches": true,
+    "verseOrderMatches": true,
+    "affectedBooks": 45,
+    "affectedCards": 146,
+    "kindCounts": {
+      "missing_suffix": 146
+    },
+    "missingCharactersExcludingWhitespace": 2575,
+    "byBook": {
+      "GEN": 3,
+      "EXO": 3,
+      "LEV": 1,
+      "NUM": 1,
+      "DEU": 2,
+      "JOS": 1,
+      "JDG": 3,
+      "1SA": 3,
+      "2SA": 7,
+      "1KI": 3,
+      "2KI": 3,
+      "1CH": 3,
+      "2CH": 4,
+      "EZR": 1,
+      "NEH": 1,
+      "EST": 1,
+      "JOB": 2,
+      "PSA": 34,
+      "PRO": 1,
+      "ISA": 7,
+      "JER": 8,
+      "EZK": 10,
+      "DAN": 2,
+      "HOS": 1,
+      "JOL": 1,
+      "MIC": 1,
+      "NAM": 3,
+      "HAB": 1,
+      "ZEC": 1,
+      "MAT": 3,
+      "MRK": 2,
+      "LUK": 3,
+      "JHN": 4,
+      "ACT": 4,
+      "ROM": 1,
+      "1CO": 2,
+      "2CO": 1,
+      "EPH": 1,
+      "1TI": 2,
+      "HEB": 3,
+      "JAS": 1,
+      "1PE": 1,
+      "2PE": 1,
+      "1JN": 1,
+      "REV": 4
+    }
+  },
+  "repair": {
+    "changedRows": 146,
+    "cardIdsAndRowIndicesPreserved": true,
+    "unchangedOtherFields": true,
+    "candidateGitBlobSha": "e141ecda73b9df7663d454e676223d609f24d6d7"
+  },
+  "after": {
+    "sourceBooks": 66,
+    "databaseBooks": 66,
+    "sourceChapters": 1189,
+    "databaseChapters": 1189,
+    "sourceRows": 31021,
+    "databaseRows": 31021,
+    "sourceNumberedVersePositions": 31092,
+    "cards": 16255,
+    "exactTextRows": 30929,
+    "whitespaceOnlyRows": 92,
+    "nonWhitespaceDifferenceRows": 0,
+    "missingRows": [],
+    "extraRows": [],
+    "duplicateRows": [],
+    "bookOrderMatches": true,
+    "verseOrderMatches": true,
+    "affectedBooks": 0,
+    "affectedCards": 0,
+    "kindCounts": {},
+    "missingCharactersExcludingWhitespace": 0,
+    "byBook": {}
+  },
+  "differences": [
+    {
+      "book": "GEN",
+      "chapter": 35,
+      "verseLabel": "22",
+      "cardId": 523,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "以色列住在那地的时候，吕便去与他父亲的妾辟拉同寝，以色列也听见了。",
+      "sourceText": "以色列住在那地的时候，吕便去与他父亲的妾辟拉同寝，以色列也听见了。 雅各共有十二个儿子。",
+      "missingNonWhitespaceCharacters": 10,
+      "sourceLocation": {
+        "file": "02-GENcmn-cu89s.usfm",
+        "line": 1334
+      }
+    },
+    {
+      "book": "GEN",
+      "chapter": 37,
+      "verseLabel": "2",
+      "cardId": 547,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "雅各的记略如下。",
+      "sourceText": "雅各的记略如下。 约瑟十七岁与他哥哥们一同牧羊。他是个童子，与他父亲的妾辟拉、悉帕的儿子们常在一处。约瑟将他哥哥们的恶行报给他们的父亲。",
+      "missingNonWhitespaceCharacters": 59,
+      "sourceLocation": {
+        "file": "02-GENcmn-cu89s.usfm",
+        "line": 1402
+      }
+    },
+    {
+      "book": "GEN",
+      "chapter": 39,
+      "verseLabel": "6",
+      "cardId": 585,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "波提乏将一切所有的都交在约瑟的手中，除了自己所吃的饭，别的事一概不知。",
+      "sourceText": "波提乏将一切所有的都交在约瑟的手中，除了自己所吃的饭，别的事一概不知。 约瑟原来秀雅俊美。",
+      "missingNonWhitespaceCharacters": 9,
+      "sourceLocation": {
+        "file": "02-GENcmn-cu89s.usfm",
+        "line": 1486
+      }
+    },
+    {
+      "book": "EXO",
+      "chapter": 15,
+      "verseLabel": "25",
+      "cardId": 1013,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "摩西呼求耶和华，耶和华指示他一棵树。他把树丢在水里，水就变甜了。",
+      "sourceText": "摩西呼求耶和华，耶和华指示他一棵树。他把树丢在水里，水就变甜了。 耶和华在那里为他们定了律例、典章，在那里试验他们；",
+      "missingNonWhitespaceCharacters": 25,
+      "sourceLocation": {
+        "file": "03-EXOcmn-cu89s.usfm",
+        "line": 558
+      }
+    },
+    {
+      "book": "EXO",
+      "chapter": 22,
+      "verseLabel": "29",
+      "cardId": 1131,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "「你要从你庄稼中的谷和酒榨中滴出来的酒拿来献上，不可迟延。",
+      "sourceText": "「你要从你庄稼中的谷和酒榨中滴出来的酒拿来献上，不可迟延。 「你要将头生的儿子归给我。",
+      "missingNonWhitespaceCharacters": 13,
+      "sourceLocation": {
+        "file": "03-EXOcmn-cu89s.usfm",
+        "line": 828
+      }
+    },
+    {
+      "book": "EXO",
+      "chapter": 23,
+      "verseLabel": "19",
+      "cardId": 1144,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "「地里首先初熟之物要送到耶和华—你 神的殿。",
+      "sourceText": "「地里首先初熟之物要送到耶和华—你 神的殿。 「不可用山羊羔母的奶煮山羊羔。」",
+      "missingNonWhitespaceCharacters": 16,
+      "sourceLocation": {
+        "file": "03-EXOcmn-cu89s.usfm",
+        "line": 863
+      }
+    },
+    {
+      "book": "LEV",
+      "chapter": 16,
+      "verseLabel": "34",
+      "cardId": 1655,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "这要作你们永远的定例—就是因以色列人一切的罪，要一年一次为他们赎罪。」",
+      "sourceText": "这要作你们永远的定例—就是因以色列人一切的罪，要一年一次为他们赎罪。」 于是，亚伦照耶和华所吩咐摩西的行了。",
+      "missingNonWhitespaceCharacters": 18,
+      "sourceLocation": {
+        "file": "04-LEVcmn-cu89s.usfm",
+        "line": 603
+      }
+    },
+    {
+      "book": "NUM",
+      "chapter": 21,
+      "verseLabel": "18",
+      "cardId": 2223,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "这井是首领和民中的尊贵人 用圭用杖所挖所掘的。",
+      "sourceText": "这井是首领和民中的尊贵人 用圭用杖所挖所掘的。 以色列人从旷野往玛他拿去，",
+      "missingNonWhitespaceCharacters": 13,
+      "sourceLocation": {
+        "file": "05-NUMcmn-cu89s.usfm",
+        "line": 916
+      }
+    },
+    {
+      "book": "DEU",
+      "chapter": 10,
+      "verseLabel": "5",
+      "cardId": 2663,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "我转身下山，将这版放在我所做的柜中，现今还在那里，正如耶和华所吩咐我的。」",
+      "sourceText": "我转身下山，将这版放在我所做的柜中，现今还在那里，正如耶和华所吩咐我的。」 （",
+      "missingNonWhitespaceCharacters": 1,
+      "sourceLocation": {
+        "file": "06-DEUcmn-cu89s.usfm",
+        "line": 379
+      }
+    },
+    {
+      "book": "DEU",
+      "chapter": 14,
+      "verseLabel": "21",
+      "cardId": 2727,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "「凡自死的，你们都不可吃，可以给你城里寄居的吃，或卖与外人吃，因为你是归耶和华—你 神为圣洁的民。",
+      "sourceText": "「凡自死的，你们都不可吃，可以给你城里寄居的吃，或卖与外人吃，因为你是归耶和华—你 神为圣洁的民。 「不可用山羊羔母的奶煮山羊羔。」",
+      "missingNonWhitespaceCharacters": 16,
+      "sourceLocation": {
+        "file": "06-DEUcmn-cu89s.usfm",
+        "line": 522
+      }
+    },
+    {
+      "book": "JOS",
+      "chapter": 10,
+      "verseLabel": "13",
+      "cardId": 3193,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "于是日头停留，月亮止住， 直等国民向敌人报仇。",
+      "sourceText": "于是日头停留，月亮止住， 直等国民向敌人报仇。 这事岂不是写在雅煞珥书上吗？日头在天当中停住，不急速下落，约有一日之久。",
+      "missingNonWhitespaceCharacters": 36,
+      "sourceLocation": {
+        "file": "07-JOScmn-cu89s.usfm",
+        "line": 291
+      }
+    },
+    {
+      "book": "JDG",
+      "chapter": 5,
+      "verseLabel": "31",
+      "cardId": 3525,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "耶和华啊， 愿你的仇敌都这样灭亡！ 愿爱你的人如日头出现，光辉烈烈！",
+      "sourceText": "耶和华啊， 愿你的仇敌都这样灭亡！ 愿爱你的人如日头出现，光辉烈烈！ 这样，国中太平四十年。",
+      "missingNonWhitespaceCharacters": 11,
+      "sourceLocation": {
+        "file": "08-JDGcmn-cu89s.usfm",
+        "line": 291
+      }
+    },
+    {
+      "book": "JDG",
+      "chapter": 14,
+      "verseLabel": "14",
+      "cardId": 3697,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "参孙对他们说： 吃的从吃者出来； 甜的从强者出来。",
+      "sourceText": "参孙对他们说： 吃的从吃者出来； 甜的从强者出来。 他们三日不能猜出谜语的意思。",
+      "missingNonWhitespaceCharacters": 14,
+      "sourceLocation": {
+        "file": "08-JDGcmn-cu89s.usfm",
+        "line": 638
+      }
+    },
+    {
+      "book": "JDG",
+      "chapter": 14,
+      "verseLabel": "18",
+      "cardId": 3700,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "到第七天，日头未落以前，那城里的人对参孙说： 有什么比蜜还甜呢？ 有什么比狮子还强呢？",
+      "sourceText": "到第七天，日头未落以前，那城里的人对参孙说： 有什么比蜜还甜呢？ 有什么比狮子还强呢？ 参孙对他们说： 你们若非用我的母牛犊耕地， 就猜不出我谜语的意思来。",
+      "missingNonWhitespaceCharacters": 32,
+      "sourceLocation": {
+        "file": "08-JDGcmn-cu89s.usfm",
+        "line": 646
+      }
+    },
+    {
+      "book": "1SA",
+      "chapter": 9,
+      "verseLabel": "24",
+      "cardId": 4008,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "厨役就把收存的腿拿来，摆在扫罗面前，撒母耳说：「这是所留下的，放在你面前。吃吧！因我请百姓的时候，特意为你存留这肉到此时。」",
+      "sourceText": "厨役就把收存的腿拿来，摆在扫罗面前，撒母耳说：「这是所留下的，放在你面前。吃吧！因我请百姓的时候，特意为你存留这肉到此时。」 当日，扫罗就与撒母耳同席。",
+      "missingNonWhitespaceCharacters": 13,
+      "sourceLocation": {
+        "file": "10-1SAcmn-cu89s.usfm",
+        "line": 298
+      }
+    },
+    {
+      "book": "1SA",
+      "chapter": 21,
+      "verseLabel": "6",
+      "cardId": 4225,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "祭司就拿圣饼给他；因为在那里没有别样饼，只有更换新饼，从耶和华面前撤下来的陈设饼。",
+      "sourceText": "祭司就拿圣饼给他；因为在那里没有别样饼，只有更换新饼，从耶和华面前撤下来的陈设饼。 （",
+      "missingNonWhitespaceCharacters": 1,
+      "sourceLocation": {
+        "file": "10-1SAcmn-cu89s.usfm",
+        "line": 750
+      }
+    },
+    {
+      "book": "1SA",
+      "chapter": 25,
+      "verseLabel": "1",
+      "cardId": 4277,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "撒母耳死了，以色列众人聚集，为他哀哭，将他葬在拉玛—他自己的坟墓里。",
+      "sourceText": "撒母耳死了，以色列众人聚集，为他哀哭，将他葬在拉玛—他自己的坟墓里。 大卫起身，下到巴兰的旷野。",
+      "missingNonWhitespaceCharacters": 13,
+      "sourceLocation": {
+        "file": "10-1SAcmn-cu89s.usfm",
+        "line": 856
+      }
+    },
+    {
+      "book": "2SA",
+      "chapter": 2,
+      "verseLabel": "4",
+      "cardId": 4397,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "犹大人来到希伯 ，在那里膏大卫作犹大家的王。",
+      "sourceText": "犹大人来到希伯 ，在那里膏大卫作犹大家的王。 有人告诉大卫说：「葬埋扫罗的是基列·雅比人。」",
+      "missingNonWhitespaceCharacters": 23,
+      "sourceLocation": {
+        "file": "11-2SAcmn-cu89s.usfm",
+        "line": 74
+      }
+    },
+    {
+      "book": "2SA",
+      "chapter": 3,
+      "verseLabel": "34",
+      "cardId": 4436,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "你手未曾捆绑，脚未曾锁住。 你死，如人死在罪孽之辈手下一样。",
+      "sourceText": "你手未曾捆绑，脚未曾锁住。 你死，如人死在罪孽之辈手下一样。 于是众民又为押尼珥哀哭。",
+      "missingNonWhitespaceCharacters": 12,
+      "sourceLocation": {
+        "file": "11-2SAcmn-cu89s.usfm",
+        "line": 152
+      }
+    },
+    {
+      "book": "2SA",
+      "chapter": 12,
+      "verseLabel": "15",
+      "cardId": 4546,
+      "rowIndex": 2,
+      "kind": "missing_suffix",
+      "oldText": "拿单就回家去了。",
+      "sourceText": "拿单就回家去了。 耶和华击打乌利亚妻给大卫所生的孩子，使他得重病。",
+      "missingNonWhitespaceCharacters": 24,
+      "sourceLocation": {
+        "file": "11-2SAcmn-cu89s.usfm",
+        "line": 402
+      }
+    },
+    {
+      "book": "2SA",
+      "chapter": 13,
+      "verseLabel": "34",
+      "cardId": 4578,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "押沙龙逃跑了。",
+      "sourceText": "押沙龙逃跑了。 守望的少年人举目观看，见有许多人从山坡的路上来。",
+      "missingNonWhitespaceCharacters": 24,
+      "sourceLocation": {
+        "file": "11-2SAcmn-cu89s.usfm",
+        "line": 466
+      }
+    },
+    {
+      "book": "2SA",
+      "chapter": 19,
+      "verseLabel": "8",
+      "cardId": 4686,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "于是王起来，坐在城门口。众民听说王坐在城门口，就都到王面前。",
+      "sourceText": "于是王起来，坐在城门口。众民听说王坐在城门口，就都到王面前。 以色列人已经逃跑，各回各家去了。",
+      "missingNonWhitespaceCharacters": 16,
+      "sourceLocation": {
+        "file": "11-2SAcmn-cu89s.usfm",
+        "line": 678
+      }
+    },
+    {
+      "book": "2SA",
+      "chapter": 19,
+      "verseLabel": "18",
+      "cardId": 4691,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "有摆渡船过去，渡王的家眷，任王使用。",
+      "sourceText": "有摆渡船过去，渡王的家眷，任王使用。 王要过约旦河的时候，基拉的儿子示每就俯伏在王面前，",
+      "missingNonWhitespaceCharacters": 25,
+      "sourceLocation": {
+        "file": "11-2SAcmn-cu89s.usfm",
+        "line": 691
+      }
+    },
+    {
+      "book": "2SA",
+      "chapter": 19,
+      "verseLabel": "43",
+      "cardId": 4706,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "以色列人回答犹大人说：「按支派，我们与王有十分的情分；在大卫身上，我们也比你们更有情分。你们为何藐视我们，请王回来不先与我们商量呢？」",
+      "sourceText": "以色列人回答犹大人说：「按支派，我们与王有十分的情分；在大卫身上，我们也比你们更有情分。你们为何藐视我们，请王回来不先与我们商量呢？」 但犹大人的话比以色列人的话更硬。",
+      "missingNonWhitespaceCharacters": 16,
+      "sourceLocation": {
+        "file": "11-2SAcmn-cu89s.usfm",
+        "line": 721
+      }
+    },
+    {
+      "book": "1KI",
+      "chapter": 12,
+      "verseLabel": "16",
+      "cardId": 5046,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "以色列众民见王不依从他们，就对王说： 我们与大卫有什么分儿呢？ 与耶西的儿子并没有关涉。 以色列人哪，各回各家去吧！ 大卫家啊，自己顾自己吧！",
+      "sourceText": "以色列众民见王不依从他们，就对王说： 我们与大卫有什么分儿呢？ 与耶西的儿子并没有关涉。 以色列人哪，各回各家去吧！ 大卫家啊，自己顾自己吧！ 于是，以色列人都回自己家里去了，",
+      "missingNonWhitespaceCharacters": 16,
+      "sourceLocation": {
+        "file": "12-1KIcmn-cu89s.usfm",
+        "line": 580
+      }
+    },
+    {
+      "book": "1KI",
+      "chapter": 20,
+      "verseLabel": "30",
+      "cardId": 5207,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "其余的逃入亚弗城；城墙塌倒，压死剩下的二万七千人。",
+      "sourceText": "其余的逃入亚弗城；城墙塌倒，压死剩下的二万七千人。 便·哈达也逃入城，藏在严密的屋子里。",
+      "missingNonWhitespaceCharacters": 18,
+      "sourceLocation": {
+        "file": "12-1KIcmn-cu89s.usfm",
+        "line": 919
+      }
+    },
+    {
+      "book": "1KI",
+      "chapter": 21,
+      "verseLabel": "24",
+      "cardId": 5232,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "凡属亚哈的人，死在城中的必被狗吃，死在田野的必被空中的鸟吃。』」",
+      "sourceText": "凡属亚哈的人，死在城中的必被狗吃，死在田野的必被空中的鸟吃。』」 （",
+      "missingNonWhitespaceCharacters": 1,
+      "sourceLocation": {
+        "file": "12-1KIcmn-cu89s.usfm",
+        "line": 965
+      }
+    },
+    {
+      "book": "2KI",
+      "chapter": 4,
+      "verseLabel": "25",
+      "cardId": 5328,
+      "rowIndex": 2,
+      "kind": "missing_suffix",
+      "oldText": "妇人就往迦密山去见神人。",
+      "sourceText": "妇人就往迦密山去见神人。 神人远远地看见她，对仆人基哈西说：「看哪，书念的妇人来了！",
+      "missingNonWhitespaceCharacters": 29,
+      "sourceLocation": {
+        "file": "13-2KIcmn-cu89s.usfm",
+        "line": 128
+      }
+    },
+    {
+      "book": "2KI",
+      "chapter": 5,
+      "verseLabel": "19",
+      "cardId": 5353,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "以利沙对他说：「你可以平平安安地回去！」",
+      "sourceText": "以利沙对他说：「你可以平平安安地回去！」 乃缦就离开他去了；走了不远，",
+      "missingNonWhitespaceCharacters": 14,
+      "sourceLocation": {
+        "file": "13-2KIcmn-cu89s.usfm",
+        "line": 174
+      }
+    },
+    {
+      "book": "2KI",
+      "chapter": 10,
+      "verseLabel": "24",
+      "cardId": 5459,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "耶户和约拿达进去，献平安祭和燔祭。",
+      "sourceText": "耶户和约拿达进去，献平安祭和燔祭。 耶户先安派八十人在庙外，吩咐说：「我将这些人交在你们手中，若有一人脱逃，谁放的必叫他偿命！」",
+      "missingNonWhitespaceCharacters": 46,
+      "sourceLocation": {
+        "file": "13-2KIcmn-cu89s.usfm",
+        "line": 365
+      }
+    },
+    {
+      "book": "1CH",
+      "chapter": 4,
+      "verseLabel": "20",
+      "cardId": 5780,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "示门的儿子是暗嫩、林拿、便·哈南、提伦。",
+      "sourceText": "示门的儿子是暗嫩、林拿、便·哈南、提伦。 以示的儿子是梭黑与便·梭黑。",
+      "missingNonWhitespaceCharacters": 14,
+      "sourceLocation": {
+        "file": "14-1CHcmn-cu89s.usfm",
+        "line": 192
+      }
+    },
+    {
+      "book": "1CH",
+      "chapter": 6,
+      "verseLabel": "33",
+      "cardId": 5815,
+      "rowIndex": 2,
+      "kind": "missing_suffix",
+      "oldText": "供职的人和他们的子孙记在下面：",
+      "sourceText": "供职的人和他们的子孙记在下面： 哥辖的子孙中有歌唱的希幔。希幔是约珥的儿子；约珥是撒母耳的儿子；",
+      "missingNonWhitespaceCharacters": 32,
+      "sourceLocation": {
+        "file": "14-1CHcmn-cu89s.usfm",
+        "line": 289
+      }
+    },
+    {
+      "book": "1CH",
+      "chapter": 12,
+      "verseLabel": "18",
+      "cardId": 5926,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "那时 神的灵感动那三十个勇士的首领亚玛撒，他就说： 大卫啊，我们是归于你的！ 耶西的儿子啊，我们是帮助你的！ 愿你平平安安， 愿帮助你的也都平安！ 因为你的 神帮助你。",
+      "sourceText": "那时 神的灵感动那三十个勇士的首领亚玛撒，他就说： 大卫啊，我们是归于你的！ 耶西的儿子啊，我们是帮助你的！ 愿你平平安安， 愿帮助你的也都平安！ 因为你的 神帮助你。 大卫就收留他们，立他们作军长。",
+      "missingNonWhitespaceCharacters": 15,
+      "sourceLocation": {
+        "file": "14-1CHcmn-cu89s.usfm",
+        "line": 588
+      }
+    },
+    {
+      "book": "2CH",
+      "chapter": 5,
+      "verseLabel": "13",
+      "cardId": 6217,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "吹号的、歌唱的都一齐发声，声合为一，赞美感谢耶和华。吹号、敲钹，用各种乐器，扬声赞美耶和华说： 耶和华本为善， 他的慈爱永远长存！",
+      "sourceText": "吹号的、歌唱的都一齐发声，声合为一，赞美感谢耶和华。吹号、敲钹，用各种乐器，扬声赞美耶和华说： 耶和华本为善， 他的慈爱永远长存！ 那时，耶和华的殿有云充满，",
+      "missingNonWhitespaceCharacters": 13,
+      "sourceLocation": {
+        "file": "15-2CHcmn-cu89s.usfm",
+        "line": 122
+      }
+    },
+    {
+      "book": "2CH",
+      "chapter": 10,
+      "verseLabel": "16",
+      "cardId": 6296,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "以色列众民见王不依从他们，就对王说： 我们与大卫有什么分儿呢？ 与耶西的儿子并没有关涉！ 以色列人哪，各回各家去吧！ 大卫家啊，自己顾自己吧！",
+      "sourceText": "以色列众民见王不依从他们，就对王说： 我们与大卫有什么分儿呢？ 与耶西的儿子并没有关涉！ 以色列人哪，各回各家去吧！ 大卫家啊，自己顾自己吧！ 于是，以色列众人都回自己家里去了。",
+      "missingNonWhitespaceCharacters": 17,
+      "sourceLocation": {
+        "file": "15-2CHcmn-cu89s.usfm",
+        "line": 315
+      }
+    },
+    {
+      "book": "2CH",
+      "chapter": 13,
+      "verseLabel": "2",
+      "cardId": 6320,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "在耶路撒冷作王三年。他母亲名叫米该亚，是基比亚人乌列的女儿。",
+      "sourceText": "在耶路撒冷作王三年。他母亲名叫米该亚，是基比亚人乌列的女儿。 亚比雅常与耶罗波安争战。",
+      "missingNonWhitespaceCharacters": 12,
+      "sourceLocation": {
+        "file": "15-2CHcmn-cu89s.usfm",
+        "line": 379
+      }
+    },
+    {
+      "book": "2CH",
+      "chapter": 24,
+      "verseLabel": "14",
+      "cardId": 6464,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "工程完了，他们就把其余的银子拿到王与耶何耶大面前，用以制造耶和华殿供奉所用的器皿和调羹，并金银的器皿。",
+      "sourceText": "工程完了，他们就把其余的银子拿到王与耶何耶大面前，用以制造耶和华殿供奉所用的器皿和调羹，并金银的器皿。 耶何耶大在世的时候，众人常在耶和华殿里献燔祭。",
+      "missingNonWhitespaceCharacters": 23,
+      "sourceLocation": {
+        "file": "15-2CHcmn-cu89s.usfm",
+        "line": 687
+      }
+    },
+    {
+      "book": "EZR",
+      "chapter": 3,
+      "verseLabel": "11",
+      "cardId": 6713,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "他们彼此唱和，赞美称谢耶和华说： 他本为善， 他向以色列人永发慈爱。",
+      "sourceText": "他们彼此唱和，赞美称谢耶和华说： 他本为善， 他向以色列人永发慈爱。 他们赞美耶和华的时候，众民大声呼喊，因耶和华殿的根基已经立定。",
+      "missingNonWhitespaceCharacters": 31,
+      "sourceLocation": {
+        "file": "16-EZRcmn-cu89s.usfm",
+        "line": 118
+      }
+    },
+    {
+      "book": "NEH",
+      "chapter": 1,
+      "verseLabel": "1",
+      "cardId": 6829,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "哈迦利亚的儿子尼希米的言语如下：",
+      "sourceText": "哈迦利亚的儿子尼希米的言语如下： 亚达薛西王二十年基斯流月，我在书珊城的宫中。",
+      "missingNonWhitespaceCharacters": 22,
+      "sourceLocation": {
+        "file": "17-NEHcmn-cu89s.usfm",
+        "line": 8
+      }
+    },
+    {
+      "book": "EST",
+      "chapter": 7,
+      "verseLabel": "6",
+      "cardId": 7121,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "以斯帖说：「仇人敌人就是这恶人哈曼！」",
+      "sourceText": "以斯帖说：「仇人敌人就是这恶人哈曼！」 哈曼在王和王后面前就甚惊惶。",
+      "missingNonWhitespaceCharacters": 14,
+      "sourceLocation": {
+        "file": "18-ESTcmn-cu89s.usfm",
+        "line": 141
+      }
+    },
+    {
+      "book": "JOB",
+      "chapter": 31,
+      "verseLabel": "40",
+      "cardId": 7405,
+      "rowIndex": 2,
+      "kind": "missing_suffix",
+      "oldText": "愿这地长蒺藜代替麦子， 长恶草代替大麦。",
+      "sourceText": "愿这地长蒺藜代替麦子， 长恶草代替大麦。 约伯的话说完了。",
+      "missingNonWhitespaceCharacters": 8,
+      "sourceLocation": {
+        "file": "19-JOBcmn-cu89s.usfm",
+        "line": 2360
+      }
+    },
+    {
+      "book": "JOB",
+      "chapter": 32,
+      "verseLabel": "6",
+      "cardId": 7408,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "布西人巴拉迦的儿子以利户回答说：",
+      "sourceText": "布西人巴拉迦的儿子以利户回答说： 我年轻，你们老迈； 因此我退让，不敢向你们陈说我的意见。",
+      "missingNonWhitespaceCharacters": 27,
+      "sourceLocation": {
+        "file": "19-JOBcmn-cu89s.usfm",
+        "line": 2373
+      }
+    },
+    {
+      "book": "PSA",
+      "chapter": 8,
+      "verseLabel": "1",
+      "cardId": 7547,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "耶和华—我们的主啊， 你的名在全地何其美！",
+      "sourceText": "耶和华—我们的主啊， 你的名在全地何其美！ 你将你的荣耀彰显于天。",
+      "missingNonWhitespaceCharacters": 11,
+      "sourceLocation": {
+        "file": "20-PSAcmn-cu89s.usfm",
+        "line": 283
+      }
+    },
+    {
+      "book": "PSA",
+      "chapter": 10,
+      "verseLabel": "8",
+      "cardId": 7565,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "他在村庄埋伏等候； 他在隐密处杀害无辜的人。",
+      "sourceText": "他在村庄埋伏等候； 他在隐密处杀害无辜的人。 他的眼睛窥探无倚无靠的人；",
+      "missingNonWhitespaceCharacters": 13,
+      "sourceLocation": {
+        "file": "20-PSAcmn-cu89s.usfm",
+        "line": 413
+      }
+    },
+    {
+      "book": "PSA",
+      "chapter": 15,
+      "verseLabel": "5",
+      "cardId": 7590,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "他不放债取利， 不受贿赂以害无辜。",
+      "sourceText": "他不放债取利， 不受贿赂以害无辜。 行这些事的人必永不动摇。",
+      "missingNonWhitespaceCharacters": 12,
+      "sourceLocation": {
+        "file": "20-PSAcmn-cu89s.usfm",
+        "line": 589
+      }
+    },
+    {
+      "book": "PSA",
+      "chapter": 19,
+      "verseLabel": "4",
+      "cardId": 7625,
+      "rowIndex": 3,
+      "kind": "missing_suffix",
+      "oldText": "它的量带通遍天下， 它的言语传到地极。",
+      "sourceText": "它的量带通遍天下， 它的言语传到地极。 神在其间为太阳安设帐幕；",
+      "missingNonWhitespaceCharacters": 12,
+      "sourceLocation": {
+        "file": "20-PSAcmn-cu89s.usfm",
+        "line": 878
+      }
+    },
+    {
+      "book": "PSA",
+      "chapter": 27,
+      "verseLabel": "9",
+      "cardId": 7680,
+      "rowIndex": 2,
+      "kind": "missing_suffix",
+      "oldText": "不要向我掩面。",
+      "sourceText": "不要向我掩面。 不要发怒赶逐仆人， 你向来是帮助我的。 救我的 神啊，不要丢掉我， 也不要离弃我。",
+      "missingNonWhitespaceCharacters": 37,
+      "sourceLocation": {
+        "file": "20-PSAcmn-cu89s.usfm",
+        "line": 1321
+      }
+    },
+    {
+      "book": "PSA",
+      "chapter": 61,
+      "verseLabel": "2",
+      "cardId": 7927,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "我心里发昏的时候， 我要从地极求告你。",
+      "sourceText": "我心里发昏的时候， 我要从地极求告你。 求你领我到那比我更高的磐石！",
+      "missingNonWhitespaceCharacters": 14,
+      "sourceLocation": {
+        "file": "20-PSAcmn-cu89s.usfm",
+        "line": 3279
+      }
+    },
+    {
+      "book": "PSA",
+      "chapter": 68,
+      "verseLabel": "35",
+      "cardId": 7977,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "神啊，你从圣所显为可畏； 以色列的 神是那将力量权能赐给他百姓的。",
+      "sourceText": "神啊，你从圣所显为可畏； 以色列的 神是那将力量权能赐给他百姓的。 神是应当称颂的！",
+      "missingNonWhitespaceCharacters": 8,
+      "sourceLocation": {
+        "file": "20-PSAcmn-cu89s.usfm",
+        "line": 3697
+      }
+    },
+    {
+      "book": "PSA",
+      "chapter": 81,
+      "verseLabel": "5",
+      "cardId": 8093,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "他去攻击埃及地的时候， 在约瑟中间立此为证。",
+      "sourceText": "他去攻击埃及地的时候， 在约瑟中间立此为证。 我在那里听见我所不明白的言语：",
+      "missingNonWhitespaceCharacters": 15,
+      "sourceLocation": {
+        "file": "20-PSAcmn-cu89s.usfm",
+        "line": 4689
+      }
+    },
+    {
+      "book": "PSA",
+      "chapter": 95,
+      "verseLabel": "7",
+      "cardId": 8193,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "因为他是我们的 神； 我们是他草场的羊，是他手下的民。",
+      "sourceText": "因为他是我们的 神； 我们是他草场的羊，是他手下的民。 惟愿你们今天听他的话：",
+      "missingNonWhitespaceCharacters": 11,
+      "sourceLocation": {
+        "file": "20-PSAcmn-cu89s.usfm",
+        "line": 5510
+      }
+    },
+    {
+      "book": "PSA",
+      "chapter": 101,
+      "verseLabel": "2",
+      "cardId": 8218,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "我要用智慧行完全的道。 你几时到我这里来呢？",
+      "sourceText": "我要用智慧行完全的道。 你几时到我这里来呢？ 我要存完全的心行在我家中。",
+      "missingNonWhitespaceCharacters": 13,
+      "sourceLocation": {
+        "file": "20-PSAcmn-cu89s.usfm",
+        "line": 5708
+      }
+    },
+    {
+      "book": "PSA",
+      "chapter": 103,
+      "verseLabel": "22",
+      "cardId": 8242,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "你们一切被他造的， 在他所治理的各处， 都要称颂耶和华！",
+      "sourceText": "你们一切被他造的， 在他所治理的各处， 都要称颂耶和华！ 我的心哪，你要称颂耶和华！",
+      "missingNonWhitespaceCharacters": 13,
+      "sourceLocation": {
+        "file": "20-PSAcmn-cu89s.usfm",
+        "line": 5898
+      }
+    },
+    {
+      "book": "PSA",
+      "chapter": 104,
+      "verseLabel": "35",
+      "cardId": 8253,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "愿罪人从世上消灭！ 愿恶人归于无有！",
+      "sourceText": "愿罪人从世上消灭！ 愿恶人归于无有！ 我的心哪，要称颂耶和华！ 你们要赞美耶和华！",
+      "missingNonWhitespaceCharacters": 21,
+      "sourceLocation": {
+        "file": "20-PSAcmn-cu89s.usfm",
+        "line": 6017
+      }
+    },
+    {
+      "book": "PSA",
+      "chapter": 105,
+      "verseLabel": "45",
+      "cardId": 8267,
+      "rowIndex": 2,
+      "kind": "missing_suffix",
+      "oldText": "好使他们遵他的律例， 守他的律法。",
+      "sourceText": "好使他们遵他的律例， 守他的律法。 你们要赞美耶和华！",
+      "missingNonWhitespaceCharacters": 9,
+      "sourceLocation": {
+        "file": "20-PSAcmn-cu89s.usfm",
+        "line": 6163
+      }
+    },
+    {
+      "book": "PSA",
+      "chapter": 106,
+      "verseLabel": "48",
+      "cardId": 8284,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "耶和华—以色列的 神是应当称颂的， 从亘古直到永远。 愿众民都说：阿们！",
+      "sourceText": "耶和华—以色列的 神是应当称颂的， 从亘古直到永远。 愿众民都说：阿们！ 你们要赞美耶和华！",
+      "missingNonWhitespaceCharacters": 9,
+      "sourceLocation": {
+        "file": "20-PSAcmn-cu89s.usfm",
+        "line": 6330
+      }
+    },
+    {
+      "book": "PSA",
+      "chapter": 111,
+      "verseLabel": "1",
+      "cardId": 8319,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "你们要赞美耶和华！",
+      "sourceText": "你们要赞美耶和华！ 我要在正直人的大会中，并公会中， 一心称谢耶和华。",
+      "missingNonWhitespaceCharacters": 24,
+      "sourceLocation": {
+        "file": "20-PSAcmn-cu89s.usfm",
+        "line": 6655
+      }
+    },
+    {
+      "book": "PSA",
+      "chapter": 112,
+      "verseLabel": "1",
+      "cardId": 8323,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "你们要赞美耶和华！",
+      "sourceText": "你们要赞美耶和华！ 敬畏耶和华，甚喜爱他命令的， 这人便为有福！",
+      "missingNonWhitespaceCharacters": 21,
+      "sourceLocation": {
+        "file": "20-PSAcmn-cu89s.usfm",
+        "line": 6690
+      }
+    },
+    {
+      "book": "PSA",
+      "chapter": 113,
+      "verseLabel": "1",
+      "cardId": 8327,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "你们要赞美耶和华！",
+      "sourceText": "你们要赞美耶和华！ 耶和华的仆人哪，你们要赞美， 赞美耶和华的名！",
+      "missingNonWhitespaceCharacters": 22,
+      "sourceLocation": {
+        "file": "20-PSAcmn-cu89s.usfm",
+        "line": 6724
+      }
+    },
+    {
+      "book": "PSA",
+      "chapter": 113,
+      "verseLabel": "9",
+      "cardId": 8329,
+      "rowIndex": 3,
+      "kind": "missing_suffix",
+      "oldText": "他使不能生育的妇人安居家中， 为多子的乐母。",
+      "sourceText": "他使不能生育的妇人安居家中， 为多子的乐母。 你们要赞美耶和华！",
+      "missingNonWhitespaceCharacters": 9,
+      "sourceLocation": {
+        "file": "20-PSAcmn-cu89s.usfm",
+        "line": 6750
+      }
+    },
+    {
+      "book": "PSA",
+      "chapter": 115,
+      "verseLabel": "18",
+      "cardId": 8340,
+      "rowIndex": 2,
+      "kind": "missing_suffix",
+      "oldText": "但我们要称颂耶和华， 从今时直到永远。",
+      "sourceText": "但我们要称颂耶和华， 从今时直到永远。 你们要赞美耶和华！",
+      "missingNonWhitespaceCharacters": 9,
+      "sourceLocation": {
+        "file": "20-PSAcmn-cu89s.usfm",
+        "line": 6843
+      }
+    },
+    {
+      "book": "PSA",
+      "chapter": 116,
+      "verseLabel": "18-19",
+      "cardId": 8347,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "我要在他众民面前， 在耶和华殿的院内， 在耶路撒冷当中， 向耶和华还我的愿。",
+      "sourceText": "我要在他众民面前， 在耶和华殿的院内， 在耶路撒冷当中， 向耶和华还我的愿。 你们要赞美耶和华！",
+      "missingNonWhitespaceCharacters": 9,
+      "sourceLocation": {
+        "file": "20-PSAcmn-cu89s.usfm",
+        "line": 6904
+      }
+    },
+    {
+      "book": "PSA",
+      "chapter": 117,
+      "verseLabel": "2",
+      "cardId": 8348,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "因为他向我们大施慈爱； 耶和华的诚实存到永远。",
+      "sourceText": "因为他向我们大施慈爱； 耶和华的诚实存到永远。 你们要赞美耶和华！",
+      "missingNonWhitespaceCharacters": 9,
+      "sourceLocation": {
+        "file": "20-PSAcmn-cu89s.usfm",
+        "line": 6915
+      }
+    },
+    {
+      "book": "PSA",
+      "chapter": 125,
+      "verseLabel": "5",
+      "cardId": 8426,
+      "rowIndex": 2,
+      "kind": "missing_suffix",
+      "oldText": "至于那偏行弯曲道路的人， 耶和华必使他和作恶的人一同出去受刑。",
+      "sourceText": "至于那偏行弯曲道路的人， 耶和华必使他和作恶的人一同出去受刑。 愿平安归于以色列！",
+      "missingNonWhitespaceCharacters": 9,
+      "sourceLocation": {
+        "file": "20-PSAcmn-cu89s.usfm",
+        "line": 7685
+      }
+    },
+    {
+      "book": "PSA",
+      "chapter": 128,
+      "verseLabel": "6",
+      "cardId": 8433,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "愿你看见你儿女的儿女！",
+      "sourceText": "愿你看见你儿女的儿女！ 愿平安归于以色列！",
+      "missingNonWhitespaceCharacters": 9,
+      "sourceLocation": {
+        "file": "20-PSAcmn-cu89s.usfm",
+        "line": 7753
+      }
+    },
+    {
+      "book": "PSA",
+      "chapter": 135,
+      "verseLabel": "21",
+      "cardId": 8459,
+      "rowIndex": 2,
+      "kind": "missing_suffix",
+      "oldText": "住在耶路撒冷的耶和华 该从锡安受称颂。",
+      "sourceText": "住在耶路撒冷的耶和华 该从锡安受称颂。 你们要赞美耶和华！",
+      "missingNonWhitespaceCharacters": 9,
+      "sourceLocation": {
+        "file": "20-PSAcmn-cu89s.usfm",
+        "line": 7981
+      }
+    },
+    {
+      "book": "PSA",
+      "chapter": 142,
+      "verseLabel": "3",
+      "cardId": 8494,
+      "rowIndex": 2,
+      "kind": "missing_suffix",
+      "oldText": "我的灵在我里面发昏的时候， 你知道我的道路。",
+      "sourceText": "我的灵在我里面发昏的时候， 你知道我的道路。 在我行的路上， 敌人为我暗设网罗。",
+      "missingNonWhitespaceCharacters": 16,
+      "sourceLocation": {
+        "file": "20-PSAcmn-cu89s.usfm",
+        "line": 8307
+      }
+    },
+    {
+      "book": "PSA",
+      "chapter": 146,
+      "verseLabel": "7",
+      "cardId": 8519,
+      "rowIndex": 2,
+      "kind": "missing_suffix",
+      "oldText": "他为受屈的伸冤， 赐食物与饥饿的。",
+      "sourceText": "他为受屈的伸冤， 赐食物与饥饿的。 耶和华释放被囚的；",
+      "missingNonWhitespaceCharacters": 9,
+      "sourceLocation": {
+        "file": "20-PSAcmn-cu89s.usfm",
+        "line": 8538
+      }
+    },
+    {
+      "book": "PSA",
+      "chapter": 146,
+      "verseLabel": "10",
+      "cardId": 8521,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "耶和华要作王，直到永远！ 锡安哪，你的 神要作王，直到万代！",
+      "sourceText": "耶和华要作王，直到永远！ 锡安哪，你的 神要作王，直到万代！ 你们要赞美耶和华！",
+      "missingNonWhitespaceCharacters": 9,
+      "sourceLocation": {
+        "file": "20-PSAcmn-cu89s.usfm",
+        "line": 8552
+      }
+    },
+    {
+      "book": "PSA",
+      "chapter": 147,
+      "verseLabel": "1",
+      "cardId": 8522,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "你们要赞美耶和华！",
+      "sourceText": "你们要赞美耶和华！ 因歌颂我们的 神为善为美； 赞美的话是合宜的。",
+      "missingNonWhitespaceCharacters": 21,
+      "sourceLocation": {
+        "file": "20-PSAcmn-cu89s.usfm",
+        "line": 8558
+      }
+    },
+    {
+      "book": "PSA",
+      "chapter": 147,
+      "verseLabel": "20",
+      "cardId": 8529,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "别国他都没有这样待过； 至于他的典章，他们向来没有知道。",
+      "sourceText": "别国他都没有这样待过； 至于他的典章，他们向来没有知道。 你们要赞美耶和华！",
+      "missingNonWhitespaceCharacters": 9,
+      "sourceLocation": {
+        "file": "20-PSAcmn-cu89s.usfm",
+        "line": 8620
+      }
+    },
+    {
+      "book": "PSA",
+      "chapter": 148,
+      "verseLabel": "14",
+      "cardId": 8535,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "他将他百姓的角高举， 因此他一切圣民以色列人， 就是与他相近的百姓，都赞美他！",
+      "sourceText": "他将他百姓的角高举， 因此他一切圣民以色列人， 就是与他相近的百姓，都赞美他！ 你们要赞美耶和华！",
+      "missingNonWhitespaceCharacters": 9,
+      "sourceLocation": {
+        "file": "20-PSAcmn-cu89s.usfm",
+        "line": 8672
+      }
+    },
+    {
+      "book": "PSA",
+      "chapter": 149,
+      "verseLabel": "1",
+      "cardId": 8536,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "你们要赞美耶和华！",
+      "sourceText": "你们要赞美耶和华！ 向耶和华唱新歌， 在圣民的会中赞美他！",
+      "missingNonWhitespaceCharacters": 18,
+      "sourceLocation": {
+        "file": "20-PSAcmn-cu89s.usfm",
+        "line": 8679
+      }
+    },
+    {
+      "book": "PSA",
+      "chapter": 149,
+      "verseLabel": "9",
+      "cardId": 8539,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "要在他们身上施行所记录的审判。 他的圣民都有这荣耀。",
+      "sourceText": "要在他们身上施行所记录的审判。 他的圣民都有这荣耀。 你们要赞美耶和华！",
+      "missingNonWhitespaceCharacters": 9,
+      "sourceLocation": {
+        "file": "20-PSAcmn-cu89s.usfm",
+        "line": 8705
+      }
+    },
+    {
+      "book": "PSA",
+      "chapter": 150,
+      "verseLabel": "1",
+      "cardId": 8540,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "你们要赞美耶和华！",
+      "sourceText": "你们要赞美耶和华！ 在 神的圣所赞美他！ 在他显能力的穹苍赞美他！",
+      "missingNonWhitespaceCharacters": 21,
+      "sourceLocation": {
+        "file": "20-PSAcmn-cu89s.usfm",
+        "line": 8711
+      }
+    },
+    {
+      "book": "PSA",
+      "chapter": 150,
+      "verseLabel": "6",
+      "cardId": 8542,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "凡有气息的都要赞美耶和华！",
+      "sourceText": "凡有气息的都要赞美耶和华！ 你们要赞美耶和华！",
+      "missingNonWhitespaceCharacters": 9,
+      "sourceLocation": {
+        "file": "20-PSAcmn-cu89s.usfm",
+        "line": 8728
+      }
+    },
+    {
+      "book": "PRO",
+      "chapter": 24,
+      "verseLabel": "23",
+      "cardId": 8758,
+      "rowIndex": 2,
+      "kind": "missing_suffix",
+      "oldText": "以下也是智慧人的箴言：",
+      "sourceText": "以下也是智慧人的箴言： 审判时看人情面是不好的。",
+      "missingNonWhitespaceCharacters": 12,
+      "sourceLocation": {
+        "file": "21-PROcmn-cu89s.usfm",
+        "line": 2212
+      }
+    },
+    {
+      "book": "ISA",
+      "chapter": 7,
+      "verseLabel": "8",
+      "cardId": 9077,
+      "rowIndex": 2,
+      "kind": "missing_suffix",
+      "oldText": "原来亚兰的首城是大马士革； 大马士革的首领是利汛。",
+      "sourceText": "原来亚兰的首城是大马士革； 大马士革的首领是利汛。 （六十五年之内，以法莲必然破坏，不再成为国民。）",
+      "missingNonWhitespaceCharacters": 24,
+      "sourceLocation": {
+        "file": "24-ISAcmn-cu89s.usfm",
+        "line": 533
+      }
+    },
+    {
+      "book": "ISA",
+      "chapter": 9,
+      "verseLabel": "1",
+      "cardId": 9100,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "但那受过痛苦的必不再见幽暗。",
+      "sourceText": "但那受过痛苦的必不再见幽暗。 从前 神使西布伦地和拿弗他利地被藐视，末后却使这沿海的路，约旦河外，外邦人的加利利地得着荣耀。",
+      "missingNonWhitespaceCharacters": 46,
+      "sourceLocation": {
+        "file": "24-ISAcmn-cu89s.usfm",
+        "line": 600
+      }
+    },
+    {
+      "book": "ISA",
+      "chapter": 14,
+      "verseLabel": "20",
+      "cardId": 9165,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "你不得与君王同葬； 因为你败坏你的国，杀戮你的民。",
+      "sourceText": "你不得与君王同葬； 因为你败坏你的国，杀戮你的民。 恶人后裔的名，必永不提说。",
+      "missingNonWhitespaceCharacters": 13,
+      "sourceLocation": {
+        "file": "24-ISAcmn-cu89s.usfm",
+        "line": 1086
+      }
+    },
+    {
+      "book": "ISA",
+      "chapter": 22,
+      "verseLabel": "8",
+      "cardId": 9237,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "他去掉犹大的遮盖。",
+      "sourceText": "他去掉犹大的遮盖。 那日，你就仰望林库内的军器。",
+      "missingNonWhitespaceCharacters": 14,
+      "sourceLocation": {
+        "file": "24-ISAcmn-cu89s.usfm",
+        "line": 1534
+      }
+    },
+    {
+      "book": "ISA",
+      "chapter": 23,
+      "verseLabel": "12",
+      "cardId": 9253,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "他又说：受欺压西顿的居民哪， 你必不得再欢乐。 起来！过到基提去； 就是在那里也不得安歇。",
+      "sourceText": "他又说：受欺压西顿的居民哪， 你必不得再欢乐。 起来！过到基提去； 就是在那里也不得安歇。 （",
+      "missingNonWhitespaceCharacters": 1,
+      "sourceLocation": {
+        "file": "24-ISAcmn-cu89s.usfm",
+        "line": 1615
+      }
+    },
+    {
+      "book": "ISA",
+      "chapter": 58,
+      "verseLabel": "9",
+      "cardId": 9696,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "那时你求告，耶和华必应允； 你呼求，他必说：我在这里。",
+      "sourceText": "那时你求告，耶和华必应允； 你呼求，他必说：我在这里。 你若从你中间除掉重轭 和指摘人的指头，并发恶言的事，",
+      "missingNonWhitespaceCharacters": 25,
+      "sourceLocation": {
+        "file": "24-ISAcmn-cu89s.usfm",
+        "line": 4659
+      }
+    },
+    {
+      "book": "ISA",
+      "chapter": 63,
+      "verseLabel": "1",
+      "cardId": 9747,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "这从以东的波斯拉来， 穿红衣服， 装扮华美， 能力广大， 大步行走的是谁呢？",
+      "sourceText": "这从以东的波斯拉来， 穿红衣服， 装扮华美， 能力广大， 大步行走的是谁呢？ 就是我， 是凭公义说话， 以大能施行拯救。",
+      "missingNonWhitespaceCharacters": 19,
+      "sourceLocation": {
+        "file": "24-ISAcmn-cu89s.usfm",
+        "line": 5029
+      }
+    },
+    {
+      "book": "JER",
+      "chapter": 2,
+      "verseLabel": "20",
+      "cardId": 9825,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "我在古时折断你的轭，解开你的绳索。 你说：我必不事奉耶和华；",
+      "sourceText": "我在古时折断你的轭，解开你的绳索。 你说：我必不事奉耶和华； 因为你在各高冈上、各青翠树下屈身行淫。",
+      "missingNonWhitespaceCharacters": 19,
+      "sourceLocation": {
+        "file": "25-JERcmn-cu89s.usfm",
+        "line": 131
+      }
+    },
+    {
+      "book": "JER",
+      "chapter": 10,
+      "verseLabel": "10",
+      "cardId": 9973,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "惟耶和华是真 神， 是活 神，是永远的王。 他一发怒，大地震动； 他一恼恨，列国都担当不起。",
+      "sourceText": "惟耶和华是真 神， 是活 神，是永远的王。 他一发怒，大地震动； 他一恼恨，列国都担当不起。 （",
+      "missingNonWhitespaceCharacters": 1,
+      "sourceLocation": {
+        "file": "25-JERcmn-cu89s.usfm",
+        "line": 1010
+      }
+    },
+    {
+      "book": "JER",
+      "chapter": 26,
+      "verseLabel": "19",
+      "cardId": 10224,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "犹大王希西家和犹大众人岂是把他治死呢？希西家岂不是敬畏耶和华、恳求他的恩吗？耶和华就后悔，不把自己所说的灾祸降与他们。若治死这人，我们就作了大恶，自害己命。」",
+      "sourceText": "犹大王希西家和犹大众人岂是把他治死呢？希西家岂不是敬畏耶和华、恳求他的恩吗？耶和华就后悔，不把自己所说的灾祸降与他们。若治死这人，我们就作了大恶，自害己命。」 （",
+      "missingNonWhitespaceCharacters": 1,
+      "sourceLocation": {
+        "file": "25-JERcmn-cu89s.usfm",
+        "line": 2065
+      }
+    },
+    {
+      "book": "JER",
+      "chapter": 33,
+      "verseLabel": "11",
+      "cardId": 10354,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "必再听见有欢喜和快乐的声音、新郎和新妇的声音，并听见有人说： 要称谢万军之耶和华， 因耶和华本为善； 他的慈爱永远长存！",
+      "sourceText": "必再听见有欢喜和快乐的声音、新郎和新妇的声音，并听见有人说： 要称谢万军之耶和华， 因耶和华本为善； 他的慈爱永远长存！ 又有奉感谢祭到耶和华殿中之人的声音；因为我必使这地被掳的人归回，和起初一样。这是耶和华说的。」",
+      "missingNonWhitespaceCharacters": 47,
+      "sourceLocation": {
+        "file": "25-JERcmn-cu89s.usfm",
+        "line": 2487
+      }
+    },
+    {
+      "book": "JER",
+      "chapter": 48,
+      "verseLabel": "9",
+      "cardId": 10565,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "要将翅膀给摩押， 使她可以飞去。 她的城邑必致荒凉， 无人居住。",
+      "sourceText": "要将翅膀给摩押， 使她可以飞去。 她的城邑必致荒凉， 无人居住。 （",
+      "missingNonWhitespaceCharacters": 1,
+      "sourceLocation": {
+        "file": "25-JERcmn-cu89s.usfm",
+        "line": 3007
+      }
+    },
+    {
+      "book": "JER",
+      "chapter": 49,
+      "verseLabel": "7",
+      "cardId": 10591,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "论以东。万军之耶和华如此说：",
+      "sourceText": "论以东。万军之耶和华如此说： 提幔中再没有智慧吗？ 明哲人不再有谋略吗？ 他们的智慧尽归无有吗？",
+      "missingNonWhitespaceCharacters": 31,
+      "sourceLocation": {
+        "file": "25-JERcmn-cu89s.usfm",
+        "line": 3176
+      }
+    },
+    {
+      "book": "JER",
+      "chapter": 50,
+      "verseLabel": "27",
+      "cardId": 10631,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "要杀她的一切牛犊， 使他们下去遭遇杀戮。 他们有祸了， 因为追讨他们的日子已经来到。",
+      "sourceText": "要杀她的一切牛犊， 使他们下去遭遇杀戮。 他们有祸了， 因为追讨他们的日子已经来到。 （",
+      "missingNonWhitespaceCharacters": 1,
+      "sourceLocation": {
+        "file": "25-JERcmn-cu89s.usfm",
+        "line": 3374
+      }
+    },
+    {
+      "book": "JER",
+      "chapter": 51,
+      "verseLabel": "11",
+      "cardId": 10652,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "你们要磨尖了箭头， 抓住盾牌。",
+      "sourceText": "你们要磨尖了箭头， 抓住盾牌。 耶和华定意攻击巴比伦，将她毁灭，所以激动了米底亚君王的心；因这是耶和华报仇，就是为自己的殿报仇。",
+      "missingNonWhitespaceCharacters": 48,
+      "sourceLocation": {
+        "file": "25-JERcmn-cu89s.usfm",
+        "line": 3485
+      }
+    },
+    {
+      "book": "EZK",
+      "chapter": 1,
+      "verseLabel": "28",
+      "cardId": 10813,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "下雨的日子，云中虹的形状怎样，周围光辉的形状也是怎样。",
+      "sourceText": "下雨的日子，云中虹的形状怎样，周围光辉的形状也是怎样。 这就是耶和华荣耀的形象。我一看见就俯伏在地，又听见一位说话的声音。",
+      "missingNonWhitespaceCharacters": 33,
+      "sourceLocation": {
+        "file": "27-EZKcmn-cu89s.usfm",
+        "line": 40
+      }
+    },
+    {
+      "book": "EZK",
+      "chapter": 10,
+      "verseLabel": "2",
+      "cardId": 10905,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "主对那穿细麻衣的人说：「你进去，在旋转的轮内基路伯以下，从基路伯中间将火炭取满两手，撒在城上。」",
+      "sourceText": "主对那穿细麻衣的人说：「你进去，在旋转的轮内基路伯以下，从基路伯中间将火炭取满两手，撒在城上。」 我就见他进去。",
+      "missingNonWhitespaceCharacters": 7,
+      "sourceLocation": {
+        "file": "27-EZKcmn-cu89s.usfm",
+        "line": 225
+      }
+    },
+    {
+      "book": "EZK",
+      "chapter": 19,
+      "verseLabel": "14",
+      "cardId": 11063,
+      "rowIndex": 2,
+      "kind": "missing_suffix",
+      "oldText": "火也从它枝干中发出， 烧灭果子， 以致没有坚固的枝干可做掌权者的杖。",
+      "sourceText": "火也从它枝干中发出， 烧灭果子， 以致没有坚固的枝干可做掌权者的杖。 这是哀歌，也必用以作哀歌。",
+      "missingNonWhitespaceCharacters": 13,
+      "sourceLocation": {
+        "file": "27-EZKcmn-cu89s.usfm",
+        "line": 580
+      }
+    },
+    {
+      "book": "EZK",
+      "chapter": 20,
+      "verseLabel": "8",
+      "cardId": 11068,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "他们却悖逆我，不肯听从我，不抛弃他们眼所喜爱那可憎之物，不离弃埃及的偶像。",
+      "sourceText": "他们却悖逆我，不肯听从我，不抛弃他们眼所喜爱那可憎之物，不离弃埃及的偶像。 「我就说，我要将我的忿怒倾在他们身上，在埃及地向他们成就我怒中所定的。",
+      "missingNonWhitespaceCharacters": 35,
+      "sourceLocation": {
+        "file": "27-EZKcmn-cu89s.usfm",
+        "line": 594
+      }
+    },
+    {
+      "book": "EZK",
+      "chapter": 20,
+      "verseLabel": "13",
+      "cardId": 11071,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "以色列家却在旷野悖逆我，不顺从我的律例，厌弃我的典章（人若遵行就必因此活着），大大干犯我的安息日。",
+      "sourceText": "以色列家却在旷野悖逆我，不顺从我的律例，厌弃我的典章（人若遵行就必因此活着），大大干犯我的安息日。 「我就说，要在旷野将我的忿怒倾在他们身上，灭绝他们。",
+      "missingNonWhitespaceCharacters": 26,
+      "sourceLocation": {
+        "file": "27-EZKcmn-cu89s.usfm",
+        "line": 600
+      }
+    },
+    {
+      "book": "EZK",
+      "chapter": 20,
+      "verseLabel": "21",
+      "cardId": 11075,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "只是他们的儿女悖逆我，不顺从我的律例，也不谨守遵行我的典章（人若遵行就必因此活着），干犯我的安息日。",
+      "sourceText": "只是他们的儿女悖逆我，不顺从我的律例，也不谨守遵行我的典章（人若遵行就必因此活着），干犯我的安息日。 「我就说，要将我的忿怒倾在他们身上，在旷野向他们成就我怒中所定的。",
+      "missingNonWhitespaceCharacters": 33,
+      "sourceLocation": {
+        "file": "27-EZKcmn-cu89s.usfm",
+        "line": 610
+      }
+    },
+    {
+      "book": "EZK",
+      "chapter": 21,
+      "verseLabel": "10",
+      "cardId": 11099,
+      "rowIndex": 2,
+      "kind": "missing_suffix",
+      "oldText": "磨快为要行杀戮， 擦亮为要像闪电。",
+      "sourceText": "磨快为要行杀戮， 擦亮为要像闪电。 我们岂可快乐吗？罚我子的杖藐视各树。",
+      "missingNonWhitespaceCharacters": 18,
+      "sourceLocation": {
+        "file": "27-EZKcmn-cu89s.usfm",
+        "line": 661
+      }
+    },
+    {
+      "book": "EZK",
+      "chapter": 29,
+      "verseLabel": "9",
+      "cardId": 11229,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "埃及地必荒废凄凉，他们就知道我是耶和华。",
+      "sourceText": "埃及地必荒废凄凉，他们就知道我是耶和华。 「因为法老说：『这河是我的，是我所造的』，",
+      "missingNonWhitespaceCharacters": 21,
+      "sourceLocation": {
+        "file": "27-EZKcmn-cu89s.usfm",
+        "line": 1114
+      }
+    },
+    {
+      "book": "EZK",
+      "chapter": 31,
+      "verseLabel": "18",
+      "cardId": 11265,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "在这样荣耀威势上，在伊甸园诸树中，谁能与你相比呢？然而你要与伊甸的诸树一同下到阴府，在未受割礼的人中，与被杀的人一同躺卧。",
+      "sourceText": "在这样荣耀威势上，在伊甸园诸树中，谁能与你相比呢？然而你要与伊甸的诸树一同下到阴府，在未受割礼的人中，与被杀的人一同躺卧。 「法老和他的群众乃是如此。这是主耶和华说的。」",
+      "missingNonWhitespaceCharacters": 23,
+      "sourceLocation": {
+        "file": "27-EZKcmn-cu89s.usfm",
+        "line": 1262
+      }
+    },
+    {
+      "book": "EZK",
+      "chapter": 47,
+      "verseLabel": "6",
+      "cardId": 11527,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "他对我说：「人子啊，你看见了什么？」",
+      "sourceText": "他对我说：「人子啊，你看见了什么？」 他就带我回到河边。",
+      "missingNonWhitespaceCharacters": 9,
+      "sourceLocation": {
+        "file": "27-EZKcmn-cu89s.usfm",
+        "line": 1857
+      }
+    },
+    {
+      "book": "DAN",
+      "chapter": 7,
+      "verseLabel": "2",
+      "cardId": 11682,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "但以理说：",
+      "sourceText": "但以理说： 我夜里见异象，看见天的四风陡起，刮在大海之上。",
+      "missingNonWhitespaceCharacters": 23,
+      "sourceLocation": {
+        "file": "28-DANcmn-cu89s.usfm",
+        "line": 279
+      }
+    },
+    {
+      "book": "DAN",
+      "chapter": 11,
+      "verseLabel": "2",
+      "cardId": 11746,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "现在我将真事指示你：",
+      "sourceText": "现在我将真事指示你： 「波斯还有三王兴起，第四王必富足远胜诸王。他因富足成为强盛，就必激动大众攻击希腊国。",
+      "missingNonWhitespaceCharacters": 42,
+      "sourceLocation": {
+        "file": "28-DANcmn-cu89s.usfm",
+        "line": 446
+      }
+    },
+    {
+      "book": "HOS",
+      "chapter": 4,
+      "verseLabel": "13",
+      "cardId": 11813,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "在各山顶，各高冈的橡树、 杨树、栗树之下，献祭烧香， 因为树影美好。",
+      "sourceText": "在各山顶，各高冈的橡树、 杨树、栗树之下，献祭烧香， 因为树影美好。 所以，你们的女儿淫乱， 你们的新妇行淫。",
+      "missingNonWhitespaceCharacters": 19,
+      "sourceLocation": {
+        "file": "29-HOScmn-cu89s.usfm",
+        "line": 171
+      }
+    },
+    {
+      "book": "JOL",
+      "chapter": 3,
+      "verseLabel": "11",
+      "cardId": 11941,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "四围的列国啊， 你们要速速地来， 一同聚集。",
+      "sourceText": "四围的列国啊， 你们要速速地来， 一同聚集。 耶和华啊， 求你使你的大能者降临。",
+      "missingNonWhitespaceCharacters": 16,
+      "sourceLocation": {
+        "file": "30-JOLcmn-cu89s.usfm",
+        "line": 273
+      }
+    },
+    {
+      "book": "MIC",
+      "chapter": 7,
+      "verseLabel": "4",
+      "cardId": 12132,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "他们最好的，不过是蒺藜； 最正直的，不过是荆棘篱笆。",
+      "sourceText": "他们最好的，不过是蒺藜； 最正直的，不过是荆棘篱笆。 你守望者说，降罚的日子已经来到。 他们必扰乱不安。",
+      "missingNonWhitespaceCharacters": 24,
+      "sourceLocation": {
+        "file": "34-MICcmn-cu89s.usfm",
+        "line": 433
+      }
+    },
+    {
+      "book": "NAM",
+      "chapter": 1,
+      "verseLabel": "3",
+      "cardId": 12143,
+      "rowIndex": 2,
+      "kind": "missing_suffix",
+      "oldText": "耶和华不轻易发怒，大有能力， 万不以有罪的为无罪。",
+      "sourceText": "耶和华不轻易发怒，大有能力， 万不以有罪的为无罪。 他乘旋风和暴风而来， 云彩为他脚下的尘土。",
+      "missingNonWhitespaceCharacters": 20,
+      "sourceLocation": {
+        "file": "35-NAMcmn-cu89s.usfm",
+        "line": 15
+      }
+    },
+    {
+      "book": "NAM",
+      "chapter": 2,
+      "verseLabel": "1",
+      "cardId": 12151,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "尼尼微啊，那打碎邦国的上来攻击你。 你要看守保障，谨防道路， 使腰强壮，大大勉力。",
+      "sourceText": "尼尼微啊，那打碎邦国的上来攻击你。 你要看守保障，谨防道路， 使腰强壮，大大勉力。 （",
+      "missingNonWhitespaceCharacters": 1,
+      "sourceLocation": {
+        "file": "35-NAMcmn-cu89s.usfm",
+        "line": 78
+      }
+    },
+    {
+      "book": "NAM",
+      "chapter": 3,
+      "verseLabel": "15",
+      "cardId": 12168,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "在那里，火必烧灭你； 刀必杀戮你， 吞灭你如同蝻子。",
+      "sourceText": "在那里，火必烧灭你； 刀必杀戮你， 吞灭你如同蝻子。 任你加增人数多如蝻子， 多如蝗虫吧！",
+      "missingNonWhitespaceCharacters": 17,
+      "sourceLocation": {
+        "file": "35-NAMcmn-cu89s.usfm",
+        "line": 197
+      }
+    },
+    {
+      "book": "HAB",
+      "chapter": 3,
+      "verseLabel": "19",
+      "cardId": 12203,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "主耶和华是我的力量； 他使我的脚快如母鹿的蹄， 又使我稳行在高处。",
+      "sourceText": "主耶和华是我的力量； 他使我的脚快如母鹿的蹄， 又使我稳行在高处。 这歌交与伶长，用丝弦的乐器。",
+      "missingNonWhitespaceCharacters": 14,
+      "sourceLocation": {
+        "file": "36-HABcmn-cu89s.usfm",
+        "line": 247
+      }
+    },
+    {
+      "book": "ZEC",
+      "chapter": 12,
+      "verseLabel": "1",
+      "cardId": 12365,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "耶和华论以色列的默示。",
+      "sourceText": "耶和华论以色列的默示。 铺张诸天、建立地基、造人里面之灵的耶和华说：",
+      "missingNonWhitespaceCharacters": 22,
+      "sourceLocation": {
+        "file": "39-ZECcmn-cu89s.usfm",
+        "line": 345
+      }
+    },
+    {
+      "book": "MAT",
+      "chapter": 1,
+      "verseLabel": "6",
+      "cardId": 12438,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "耶西生大卫王。",
+      "sourceText": "耶西生大卫王。 大卫从乌利亚的妻子生所罗门；",
+      "missingNonWhitespaceCharacters": 14,
+      "sourceLocation": {
+        "file": "70-MATcmn-cu89s.usfm",
+        "line": 16
+      }
+    },
+    {
+      "book": "MAT",
+      "chapter": 1,
+      "verseLabel": "23",
+      "cardId": 12446,
+      "rowIndex": 2,
+      "kind": "missing_suffix",
+      "oldText": "说： 必有童女怀孕生子； 人要称他的名为以马内利。",
+      "sourceText": "说： 必有童女怀孕生子； 人要称他的名为以马内利。 （以马内利翻出来就是「 神与我们同在」。）",
+      "missingNonWhitespaceCharacters": 20,
+      "sourceLocation": {
+        "file": "70-MATcmn-cu89s.usfm",
+        "line": 38
+      }
+    },
+    {
+      "book": "MAT",
+      "chapter": 21,
+      "verseLabel": "42",
+      "cardId": 12773,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "耶稣说：「经上写着： 匠人所弃的石头 已作了房角的头块石头。 这是主所做的， 在我们眼中看为希奇。",
+      "sourceText": "耶稣说：「经上写着： 匠人所弃的石头 已作了房角的头块石头。 这是主所做的， 在我们眼中看为希奇。 这经你们没有念过吗？",
+      "missingNonWhitespaceCharacters": 10,
+      "sourceLocation": {
+        "file": "70-MATcmn-cu89s.usfm",
+        "line": 1067
+      }
+    },
+    {
+      "book": "MRK",
+      "chapter": 5,
+      "verseLabel": "24",
+      "cardId": 12996,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "耶稣就和他同去。",
+      "sourceText": "耶稣就和他同去。 有许多人跟随拥挤他。",
+      "missingNonWhitespaceCharacters": 10,
+      "sourceLocation": {
+        "file": "71-MRKcmn-cu89s.usfm",
+        "line": 248
+      }
+    },
+    {
+      "book": "MRK",
+      "chapter": 12,
+      "verseLabel": "11",
+      "cardId": 13124,
+      "rowIndex": 2,
+      "kind": "missing_suffix",
+      "oldText": "这是主所做的， 在我们眼中看为希奇。",
+      "sourceText": "这是主所做的， 在我们眼中看为希奇。 这经你们没有念过吗？」",
+      "missingNonWhitespaceCharacters": 11,
+      "sourceLocation": {
+        "file": "71-MRKcmn-cu89s.usfm",
+        "line": 635
+      }
+    },
+    {
+      "book": "LUK",
+      "chapter": 8,
+      "verseLabel": "42",
+      "cardId": 13409,
+      "rowIndex": 2,
+      "kind": "missing_suffix",
+      "oldText": "因他有一个独生女儿，约有十二岁，快要死了。",
+      "sourceText": "因他有一个独生女儿，约有十二岁，快要死了。 耶稣去的时候，众人拥挤他。",
+      "missingNonWhitespaceCharacters": 13,
+      "sourceLocation": {
+        "file": "72-LUKcmn-cu89s.usfm",
+        "line": 591
+      }
+    },
+    {
+      "book": "LUK",
+      "chapter": 9,
+      "verseLabel": "43",
+      "cardId": 13437,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "众人都诧异 神的大能。",
+      "sourceText": "众人都诧异 神的大能。 耶稣所做的一切事，众人正希奇的时候，耶稣对门徒说：",
+      "missingNonWhitespaceCharacters": 25,
+      "sourceLocation": {
+        "file": "72-LUKcmn-cu89s.usfm",
+        "line": 665
+      }
+    },
+    {
+      "book": "LUK",
+      "chapter": 20,
+      "verseLabel": "17",
+      "cardId": 13645,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "耶稣看着他们说：「经上记着： 匠人所弃的石头 已作了房角的头块石头。",
+      "sourceText": "耶稣看着他们说：「经上记着： 匠人所弃的石头 已作了房角的头块石头。 这是什么意思呢？",
+      "missingNonWhitespaceCharacters": 8,
+      "sourceLocation": {
+        "file": "72-LUKcmn-cu89s.usfm",
+        "line": 1255
+      }
+    },
+    {
+      "book": "JHN",
+      "chapter": 12,
+      "verseLabel": "36",
+      "cardId": 13988,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "你们应当趁着有光，信从这光，使你们成为光明之子。」",
+      "sourceText": "你们应当趁着有光，信从这光，使你们成为光明之子。」 耶稣说了这话，就离开他们隐藏了。",
+      "missingNonWhitespaceCharacters": 16,
+      "sourceLocation": {
+        "file": "73-JHNcmn-cu89s.usfm",
+        "line": 672
+      }
+    },
+    {
+      "book": "JHN",
+      "chapter": 16,
+      "verseLabel": "4",
+      "cardId": 14041,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "我将这事告诉你们，是叫你们到了时候可以想起我对你们说过了。」",
+      "sourceText": "我将这事告诉你们，是叫你们到了时候可以想起我对你们说过了。」 「我起先没有将这事告诉你们，因为我与你们同在。",
+      "missingNonWhitespaceCharacters": 23,
+      "sourceLocation": {
+        "file": "73-JHNcmn-cu89s.usfm",
+        "line": 814
+      }
+    },
+    {
+      "book": "JHN",
+      "chapter": 18,
+      "verseLabel": "38",
+      "cardId": 14088,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "彼拉多说：「真理是什么呢？」",
+      "sourceText": "彼拉多说：「真理是什么呢？」 说了这话，又出来到犹太人那里，对他们说：「我查不出他有什么罪来。",
+      "missingNonWhitespaceCharacters": 32,
+      "sourceLocation": {
+        "file": "73-JHNcmn-cu89s.usfm",
+        "line": 926
+      }
+    },
+    {
+      "book": "JHN",
+      "chapter": 19,
+      "verseLabel": "24",
+      "cardId": 14103,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "他们就彼此说：「我们不要撕开，只要拈阄，看谁得着。」这要应验经上的话说： 他们分了我的外衣， 为我的里衣拈阄。",
+      "sourceText": "他们就彼此说：「我们不要撕开，只要拈阄，看谁得着。」这要应验经上的话说： 他们分了我的外衣， 为我的里衣拈阄。 兵丁果然做了这事。",
+      "missingNonWhitespaceCharacters": 9,
+      "sourceLocation": {
+        "file": "73-JHNcmn-cu89s.usfm",
+        "line": 961
+      }
+    },
+    {
+      "book": "ACT",
+      "chapter": 1,
+      "verseLabel": "20",
+      "cardId": 14156,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "因为诗篇上写着，说： 愿他的住处变为荒场， 无人在内居住；",
+      "sourceText": "因为诗篇上写着，说： 愿他的住处变为荒场， 无人在内居住； 又说： 愿别人得他的职分。",
+      "missingNonWhitespaceCharacters": 12,
+      "sourceLocation": {
+        "file": "74-ACTcmn-cu89s.usfm",
+        "line": 30
+      }
+    },
+    {
+      "book": "ACT",
+      "chapter": 9,
+      "verseLabel": "19",
+      "cardId": 14298,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "吃过饭就健壮了。",
+      "sourceText": "吃过饭就健壮了。 扫罗和大马士革的门徒同住了些日子，",
+      "missingNonWhitespaceCharacters": 17,
+      "sourceLocation": {
+        "file": "74-ACTcmn-cu89s.usfm",
+        "line": 433
+      }
+    },
+    {
+      "book": "ACT",
+      "chapter": 10,
+      "verseLabel": "23",
+      "cardId": 14321,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "彼得就请他们进去，住了一宿。",
+      "sourceText": "彼得就请他们进去，住了一宿。 次日，起身和他们同去，还有约帕的几个弟兄同着他去；",
+      "missingNonWhitespaceCharacters": 25,
+      "sourceLocation": {
+        "file": "74-ACTcmn-cu89s.usfm",
+        "line": 490
+      }
+    },
+    {
+      "book": "ACT",
+      "chapter": 14,
+      "verseLabel": "20",
+      "cardId": 14395,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "门徒正围着他，他就起来，走进城去。",
+      "sourceText": "门徒正围着他，他就起来，走进城去。 第二天，同巴拿巴往特庇去，",
+      "missingNonWhitespaceCharacters": 13,
+      "sourceLocation": {
+        "file": "74-ACTcmn-cu89s.usfm",
+        "line": 680
+      }
+    },
+    {
+      "book": "ROM",
+      "chapter": 10,
+      "verseLabel": "8",
+      "cardId": 14775,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "他到底怎么说呢？他说： 这道离你不远， 正在你口里，在你心里—",
+      "sourceText": "他到底怎么说呢？他说： 这道离你不远， 正在你口里，在你心里— （就是我们所传信主的道。）",
+      "missingNonWhitespaceCharacters": 13,
+      "sourceLocation": {
+        "file": "75-ROMcmn-cu89s.usfm",
+        "line": 354
+      }
+    },
+    {
+      "book": "1CO",
+      "chapter": 9,
+      "verseLabel": "12",
+      "cardId": 14949,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "若别人在你们身上有这权柄，何况我们呢？",
+      "sourceText": "若别人在你们身上有这权柄，何况我们呢？ 然而，我们没有用过这权柄，倒凡事忍受，免得基督的福音被阻隔。",
+      "missingNonWhitespaceCharacters": 30,
+      "sourceLocation": {
+        "file": "76-1COcmn-cu89s.usfm",
+        "line": 237
+      }
+    },
+    {
+      "book": "1CO",
+      "chapter": 12,
+      "verseLabel": "31",
+      "cardId": 14997,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "你们要切切地求那更大的恩赐。",
+      "sourceText": "你们要切切地求那更大的恩赐。 我现今把最妙的道指示你们。",
+      "missingNonWhitespaceCharacters": 13,
+      "sourceLocation": {
+        "file": "76-1COcmn-cu89s.usfm",
+        "line": 367
+      }
+    },
+    {
+      "book": "2CO",
+      "chapter": 7,
+      "verseLabel": "13",
+      "cardId": 15128,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "故此，我们得了安慰。",
+      "sourceText": "故此，我们得了安慰。 并且在安慰之中，因你们众人使提多心里畅快欢喜，我们就更加欢喜了。",
+      "missingNonWhitespaceCharacters": 32,
+      "sourceLocation": {
+        "file": "77-2COcmn-cu89s.usfm",
+        "line": 177
+      }
+    },
+    {
+      "book": "EPH",
+      "chapter": 4,
+      "verseLabel": "8",
+      "cardId": 15308,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "所以经上说： 他升上高天的时候，掳掠了仇敌， 将各样的恩赐赏给人。",
+      "sourceText": "所以经上说： 他升上高天的时候，掳掠了仇敌， 将各样的恩赐赏给人。 （",
+      "missingNonWhitespaceCharacters": 1,
+      "sourceLocation": {
+        "file": "79-EPHcmn-cu89s.usfm",
+        "line": 94
+      }
+    },
+    {
+      "book": "1TI",
+      "chapter": 6,
+      "verseLabel": "2",
+      "cardId": 15546,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "仆人有信道的主人，不可因为与他是弟兄就轻看他；更要加意服事他；因为得服事之益处的，是信道蒙爱的。",
+      "sourceText": "仆人有信道的主人，不可因为与他是弟兄就轻看他；更要加意服事他；因为得服事之益处的，是信道蒙爱的。 你要以此教训人，劝勉人。",
+      "missingNonWhitespaceCharacters": 12,
+      "sourceLocation": {
+        "file": "84-1TIcmn-cu89s.usfm",
+        "line": 129
+      }
+    },
+    {
+      "book": "1TI",
+      "chapter": 6,
+      "verseLabel": "21",
+      "cardId": 15555,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "已经有人自称有这学问，就偏离了真道。",
+      "sourceText": "已经有人自称有这学问，就偏离了真道。 愿恩惠常与你们同在！",
+      "missingNonWhitespaceCharacters": 10,
+      "sourceLocation": {
+        "file": "84-1TIcmn-cu89s.usfm",
+        "line": 152
+      }
+    },
+    {
+      "book": "HEB",
+      "chapter": 1,
+      "verseLabel": "5",
+      "cardId": 15628,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "所有的天使， 神从来对哪一个说： 你是我的儿子， 我今日生你？",
+      "sourceText": "所有的天使， 神从来对哪一个说： 你是我的儿子， 我今日生你？ 又指着哪一个说： 我要作他的父， 他要作我的子？",
+      "missingNonWhitespaceCharacters": 22,
+      "sourceLocation": {
+        "file": "88-HEBcmn-cu89s.usfm",
+        "line": 13
+      }
+    },
+    {
+      "book": "HEB",
+      "chapter": 2,
+      "verseLabel": "8",
+      "cardId": 15639,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "叫万物都服在他的脚下。",
+      "sourceText": "叫万物都服在他的脚下。 既叫万物都服他，就没有剩下一样不服他的。只是如今我们还不见万物都服他。",
+      "missingNonWhitespaceCharacters": 35,
+      "sourceLocation": {
+        "file": "88-HEBcmn-cu89s.usfm",
+        "line": 67
+      }
+    },
+    {
+      "book": "HEB",
+      "chapter": 2,
+      "verseLabel": "13",
+      "cardId": 15643,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "又说： 我要倚赖他；",
+      "sourceText": "又说： 我要倚赖他； 又说： 看哪，我与 神所给我的儿女。",
+      "missingNonWhitespaceCharacters": 16,
+      "sourceLocation": {
+        "file": "88-HEBcmn-cu89s.usfm",
+        "line": 76
+      }
+    },
+    {
+      "book": "JAS",
+      "chapter": 3,
+      "verseLabel": "5",
+      "cardId": 15812,
+      "rowIndex": 2,
+      "kind": "missing_suffix",
+      "oldText": "这样，舌头在百体里也是最小的，却能说大话。",
+      "sourceText": "这样，舌头在百体里也是最小的，却能说大话。 看哪，最小的火能点着最大的树林。",
+      "missingNonWhitespaceCharacters": 16,
+      "sourceLocation": {
+        "file": "89-JAScmn-cu89s.usfm",
+        "line": 80
+      }
+    },
+    {
+      "book": "1PE",
+      "chapter": 1,
+      "verseLabel": "25",
+      "cardId": 15853,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "惟有主的道是永存的。",
+      "sourceText": "惟有主的道是永存的。 所传给你们的福音就是这道。",
+      "missingNonWhitespaceCharacters": 13,
+      "sourceLocation": {
+        "file": "90-1PEcmn-cu89s.usfm",
+        "line": 41
+      }
+    },
+    {
+      "book": "2PE",
+      "chapter": 2,
+      "verseLabel": "10",
+      "cardId": 15914,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "那些随肉身、纵污秽的情欲、轻慢主治之人的，更是如此。",
+      "sourceText": "那些随肉身、纵污秽的情欲、轻慢主治之人的，更是如此。 他们胆大任性，毁谤在尊位的，也不知惧怕。",
+      "missingNonWhitespaceCharacters": 20,
+      "sourceLocation": {
+        "file": "91-2PEcmn-cu89s.usfm",
+        "line": 44
+      }
+    },
+    {
+      "book": "1JN",
+      "chapter": 4,
+      "verseLabel": "16",
+      "cardId": 15970,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "神爱我们的心，我们也知道也信。",
+      "sourceText": "神爱我们的心，我们也知道也信。 神就是爱；住在爱里面的，就是住在 神里面， 神也住在他里面。",
+      "missingNonWhitespaceCharacters": 28,
+      "sourceLocation": {
+        "file": "92-1JNcmn-cu89s.usfm",
+        "line": 117
+      }
+    },
+    {
+      "book": "REV",
+      "chapter": 1,
+      "verseLabel": "5",
+      "cardId": 16014,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "并那诚实作见证的、从死里首先复活、为世上君王元首的耶稣基督，有恩惠、平安归与你们！",
+      "sourceText": "并那诚实作见证的、从死里首先复活、为世上君王元首的耶稣基督，有恩惠、平安归与你们！ 他爱我们，用自己的血使我们脱离罪恶，",
+      "missingNonWhitespaceCharacters": 18,
+      "sourceLocation": {
+        "file": "96-REVcmn-cu89s.usfm",
+        "line": 13
+      }
+    },
+    {
+      "book": "REV",
+      "chapter": 4,
+      "verseLabel": "6",
+      "cardId": 16057,
+      "rowIndex": 1,
+      "kind": "missing_suffix",
+      "oldText": "宝座前好像一个玻璃海，如同水晶。",
+      "sourceText": "宝座前好像一个玻璃海，如同水晶。 宝座中和宝座周围有四个活物，前后遍体都满了眼睛。",
+      "missingNonWhitespaceCharacters": 24,
+      "sourceLocation": {
+        "file": "96-REVcmn-cu89s.usfm",
+        "line": 106
+      }
+    },
+    {
+      "book": "REV",
+      "chapter": 17,
+      "verseLabel": "6",
+      "cardId": 16183,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "我又看见那女人喝醉了圣徒的血和为耶稣作见证之人的血。",
+      "sourceText": "我又看见那女人喝醉了圣徒的血和为耶稣作见证之人的血。 我看见她，就大大地希奇。",
+      "missingNonWhitespaceCharacters": 12,
+      "sourceLocation": {
+        "file": "96-REVcmn-cu89s.usfm",
+        "line": 448
+      }
+    },
+    {
+      "book": "REV",
+      "chapter": 18,
+      "verseLabel": "17",
+      "cardId": 16200,
+      "rowIndex": 0,
+      "kind": "missing_suffix",
+      "oldText": "一时之间，这么大的富厚就归于无有了。",
+      "sourceText": "一时之间，这么大的富厚就归于无有了。 凡船主和坐船往各处去的，并众水手，连所有靠海为业的，都远远地站着，",
+      "missingNonWhitespaceCharacters": 33,
+      "sourceLocation": {
+        "file": "96-REVcmn-cu89s.usfm",
+        "line": 521
+      }
+    }
+  ],
+  "sourceDetails": {
+    "edition": "cmn-cu89s, 新标点和合本（简体）",
+    "sourceArchiveDate": "2026-11-10 (archive copr.htm)",
+    "sourcePage": "https://ebible.org/details.php?id=cmn-cu89s",
+    "publicDomainClaim": "Original archive copr.htm credits eBible.org and labels the downloaded source Public Domain; attribution retained.",
+    "sourceSelection": "User's previously saved original USFM archive; exact archive SHA256 above."
+  },
+  "finding": "All 146 mismatched numbered verse rows are strict prefixes of the source text after whitespace-only normalization. This is consistent with legacy import dropping verse continuations across paragraph/blank/poetry markers; exact historical parser not located. 136 rows lack non-punctuation content and 10 lack punctuation only.",
+  "topicReviewImpact": {
+    "pr": 4,
+    "headSha": "0454e6aaf09c475966a683ef5ad88d68191e9f2b",
+    "scope": "Direct intersection of changed cardId/rowIndex with all review archives 01–20; nearby contextual effects not exhaustively semantically re-reviewed yet.",
+    "entries": 16,
+    "originalGroups": 22,
+    "byDecision": {
+      "approved": 15,
+      "deferred": 1
+    },
+    "status": "recheck_topic_context_after_repair_merge",
+    "records": [
+      {
+        "round": "07",
+        "id": "PSA.146.6-8",
+        "topic": "adversity",
+        "decision": "approved",
+        "originalGroupIndices": [
+          76
+        ],
+        "affectedVerses": [
+          {
+            "book": "PSA",
+            "chapter": 146,
+            "label": "7",
+            "cardId": 8519,
+            "rowIndex": 2
+          }
+        ]
+      },
+      {
+        "round": "08",
+        "id": "2SA.3.32-34",
+        "topic": "bereavement",
+        "decision": "approved",
+        "originalGroupIndices": [
+          148,
+          149
+        ],
+        "affectedVerses": [
+          {
+            "book": "2SA",
+            "chapter": 3,
+            "label": "34",
+            "cardId": 4436,
+            "rowIndex": 1
+          }
+        ]
+      },
+      {
+        "round": "10",
+        "id": "MIC.7.1-9",
+        "topic": "discouragement",
+        "decision": "approved",
+        "originalGroupIndices": [
+          226
+        ],
+        "affectedVerses": [
+          {
+            "book": "MIC",
+            "chapter": 7,
+            "label": "4",
+            "cardId": 12132,
+            "rowIndex": 1
+          }
+        ]
+      },
+      {
+        "round": "10",
+        "id": "PSA.146.5-10",
+        "topic": "discouragement",
+        "decision": "approved",
+        "originalGroupIndices": [
+          237
+        ],
+        "affectedVerses": [
+          {
+            "book": "PSA",
+            "chapter": 146,
+            "label": "7",
+            "cardId": 8519,
+            "rowIndex": 2
+          },
+          {
+            "book": "PSA",
+            "chapter": 146,
+            "label": "10",
+            "cardId": 8521,
+            "rowIndex": 0
+          }
+        ]
+      },
+      {
+        "round": "11",
+        "id": "PSA.146.5-10",
+        "topic": "hope",
+        "decision": "approved",
+        "originalGroupIndices": [
+          309
+        ],
+        "affectedVerses": [
+          {
+            "book": "PSA",
+            "chapter": 146,
+            "label": "7",
+            "cardId": 8519,
+            "rowIndex": 2
+          },
+          {
+            "book": "PSA",
+            "chapter": 146,
+            "label": "10",
+            "cardId": 8521,
+            "rowIndex": 0
+          }
+        ]
+      },
+      {
+        "round": "12",
+        "id": "PSA.10.1-11",
+        "topic": "injustice",
+        "decision": "approved",
+        "originalGroupIndices": [
+          376,
+          377
+        ],
+        "affectedVerses": [
+          {
+            "book": "PSA",
+            "chapter": 10,
+            "label": "8",
+            "cardId": 7565,
+            "rowIndex": 1
+          }
+        ]
+      },
+      {
+        "round": "13",
+        "id": "PSA.146.5-10",
+        "topic": "injustice",
+        "decision": "approved",
+        "originalGroupIndices": [
+          393
+        ],
+        "affectedVerses": [
+          {
+            "book": "PSA",
+            "chapter": 146,
+            "label": "7",
+            "cardId": 8519,
+            "rowIndex": 2
+          },
+          {
+            "book": "PSA",
+            "chapter": 146,
+            "label": "10",
+            "cardId": 8521,
+            "rowIndex": 0
+          }
+        ]
+      },
+      {
+        "round": "14",
+        "id": "PSA.146.5-10",
+        "topic": "loneliness",
+        "decision": "approved",
+        "originalGroupIndices": [
+          457
+        ],
+        "affectedVerses": [
+          {
+            "book": "PSA",
+            "chapter": 146,
+            "label": "7",
+            "cardId": 8519,
+            "rowIndex": 2
+          },
+          {
+            "book": "PSA",
+            "chapter": 146,
+            "label": "10",
+            "cardId": 8521,
+            "rowIndex": 0
+          }
+        ]
+      },
+      {
+        "round": "14",
+        "id": "ISA.58.9-12",
+        "topic": "neighbor-love",
+        "decision": "approved",
+        "originalGroupIndices": [
+          490
+        ],
+        "affectedVerses": [
+          {
+            "book": "ISA",
+            "chapter": 58,
+            "label": "9",
+            "cardId": 9696,
+            "rowIndex": 1
+          }
+        ]
+      },
+      {
+        "round": "15",
+        "id": "PSA.148.11-14",
+        "topic": "old-age",
+        "decision": "approved",
+        "originalGroupIndices": [
+          518,
+          519
+        ],
+        "affectedVerses": [
+          {
+            "book": "PSA",
+            "chapter": 148,
+            "label": "14",
+            "cardId": 8535,
+            "rowIndex": 1
+          }
+        ]
+      },
+      {
+        "round": "15",
+        "id": "PSA.146.5-10",
+        "topic": "orphans-widows",
+        "decision": "approved",
+        "originalGroupIndices": [
+          547
+        ],
+        "affectedVerses": [
+          {
+            "book": "PSA",
+            "chapter": 146,
+            "label": "7",
+            "cardId": 8519,
+            "rowIndex": 2
+          },
+          {
+            "book": "PSA",
+            "chapter": 146,
+            "label": "10",
+            "cardId": 8521,
+            "rowIndex": 0
+          }
+        ]
+      },
+      {
+        "round": "17",
+        "id": "JHN.16.1-4",
+        "topic": "persecution",
+        "decision": "approved",
+        "originalGroupIndices": [
+          647,
+          648
+        ],
+        "affectedVerses": [
+          {
+            "book": "JHN",
+            "chapter": 16,
+            "label": "4",
+            "cardId": 14041,
+            "rowIndex": 0
+          }
+        ]
+      },
+      {
+        "round": "19",
+        "id": "HAB.3.17-19",
+        "topic": "poverty",
+        "decision": "approved",
+        "originalGroupIndices": [
+          736
+        ],
+        "affectedVerses": [
+          {
+            "book": "HAB",
+            "chapter": 3,
+            "label": "19",
+            "cardId": 12203,
+            "rowIndex": 0
+          }
+        ]
+      },
+      {
+        "round": "19",
+        "id": "PSA.113.5-9",
+        "topic": "poverty",
+        "decision": "approved",
+        "originalGroupIndices": [
+          764,
+          765
+        ],
+        "affectedVerses": [
+          {
+            "book": "PSA",
+            "chapter": 113,
+            "label": "9",
+            "cardId": 8329,
+            "rowIndex": 3
+          }
+        ]
+      },
+      {
+        "round": "19",
+        "id": "PSA.146.5-10",
+        "topic": "poverty",
+        "decision": "approved",
+        "originalGroupIndices": [
+          767
+        ],
+        "affectedVerses": [
+          {
+            "book": "PSA",
+            "chapter": 146,
+            "label": "7",
+            "cardId": 8519,
+            "rowIndex": 2
+          },
+          {
+            "book": "PSA",
+            "chapter": 146,
+            "label": "10",
+            "cardId": 8521,
+            "rowIndex": 0
+          }
+        ]
+      },
+      {
+        "round": "20",
+        "id": "PSA.61.1-4",
+        "topic": "prayer",
+        "decision": "deferred",
+        "originalGroupIndices": [
+          811,
+          812
+        ],
+        "affectedVerses": [
+          {
+            "book": "PSA",
+            "chapter": 61,
+            "label": "2",
+            "cardId": 7927,
+            "rowIndex": 1
+          }
+        ]
+      }
+    ]
+  },
+  "followUp": [
+    "Merge this isolated repair before generating final theme runtime data.",
+    "Bring corrected base into PR #4 without overwriting research, recheck all affected thematic entries including PSA.61.1-4; distinguish historical review source hash from corrected source hash.",
+    "Validate all mapping addresses against the corrected Bible blob; card IDs and row indices did not change.",
+    "Validate audio/reader behavior and consider separately preserving unnumbered Psalm titles and source footnotes if desired. No claim is made here about unnumbered metadata or audio.",
+    "Prevent future legacy rebuilds from dropping continuation lines by requiring original-source audit."
+  ]
+}

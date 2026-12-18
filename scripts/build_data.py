@@ -3,9 +3,13 @@
 Run with --source /path/to/legacy-assets. Never replace original archives.
 """
 import argparse, json, re, shutil
-from bs4 import BeautifulSoup
 from pathlib import Path
 from collections import defaultdict, Counter
+from audit_bible_text import load_source, analyze, sha256
+
+# The exact original cmn-cu89s archive used for the verified Chinese data.
+# A source-edition update requires an explicit new integrity audit.
+VERIFIED_USFM_SHA256 = '28a26d8503e9622d96260557eb77e4751de57f542098e4c2df0b20e5a96fd92f'
 
 PICKS={
  'FAITH':('信心','信仰与生命'),'GRACE OF GOD':('神的恩典','信仰与生命'), 'FORGIVENESS':('饶恕','与人相处'),
@@ -37,12 +41,31 @@ def verses_from_label(s):
     return a
 
 def main():
-    parser=argparse.ArgumentParser();parser.add_argument('--source',type=Path,required=True);parser.add_argument('--output',type=Path,default=Path(__file__).resolve().parents[1]);o=parser.parse_args();src=o.source;root=o.output
+    parser=argparse.ArgumentParser();parser.add_argument('--source',type=Path,required=True);parser.add_argument('--output',type=Path,default=Path(__file__).resolve().parents[1]);parser.add_argument('--usfm',type=Path,help='Original verified cmn-cu89s_usfm.zip (defaults to <source>/cmn-cu89s_usfm.zip)');o=parser.parse_args();src=o.source;root=o.output
+    usfm=o.usfm or (src/'cmn-cu89s_usfm.zip')
+    if not usfm.is_file():raise FileNotFoundError('必须提供经核验的原始 cmn-cu89s_usfm.zip；拒绝重建未经全文比对的圣经数据')
+    if sha256(usfm)!=VERIFIED_USFM_SHA256:raise ValueError('USFM archive hash differs from the verified source; audit the new edition before rebuilding')
+    source_rows,source_positions,source_books,source_chapters,_=load_source(usfm)
+    from bs4 import BeautifulSoup
     htmls=list(src.glob('听读圣经-V6.7-*.html'))
     if not htmls:raise FileNotFoundError('缺少 V6.7 中文圣经源 HTML')
     soup=BeautifulSoup(htmls[0].read_text(encoding='utf8'),'html.parser')
     bible=json.loads(soup.select_one('#bibleData').string)
     assert len(bible['books'])==66 and len(bible['cards'])==16255
+    # Legacy HTML may contain truncated verse tails. Verify against the pinned USFM
+    # before writing any runtime data, then restore only proven missing suffixes.
+    before,differences=analyze(bible,source_rows,source_positions,source_books,source_chapters)
+    if any(before[k] for k in ('missingRows','extraRows','duplicateRows')) or not before['verseOrderMatches'] or not before['bookOrderMatches']:
+        raise ValueError('Legacy Bible labels/order differ from original USFM; refuse to rebuild')
+    for d in differences:
+        if d['kind']!='missing_suffix':raise ValueError('Unexpected verse text discrepancy; refuse automatic repair')
+        row=bible['cards'][d['cardId']][7][d['rowIndex']]
+        if row!=[d['verseLabel'],d['oldText']]:raise ValueError('Mapped row identity changed')
+        row[1]=d['sourceText']
+    after,unresolved=analyze(bible,source_rows,source_positions,source_books,source_chapters)
+    if unresolved or not after['verseOrderMatches'] or not after['bookOrderMatches']:
+        raise ValueError('Source text reconciliation failed; no runtime data written')
+    print(json.dumps({'bible_text_repaired_rows':len(differences),'bible_text_differences':after['nonWhitespaceDifferenceRows']},ensure_ascii=False))
     save(root/'public/data/bible-cards.json',bible)
     bookcodes=[b[0] for b in bible['books']];lookup=defaultdict(list);chaptercards=defaultdict(list)
     for i,c in enumerate(bible['cards']):

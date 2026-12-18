@@ -1,8 +1,8 @@
 /* BibleCards: offline-first app shell + verified public data. No analytics or remote tracking. */
-const CACHE = 'biblecards-1.0.0-alpha-20261215-1';
+const CACHE = 'biblecards-1.0.0-alpha-topic-v1';
 const ROOT_ASSETS = [
   '/', '/manifest.webmanifest', '/icons/icon.svg', '/icons/maskable.svg',
-  '/data/bible-cards.json', '/data/daily.json', '/data/topics.json'
+  '/data/bible-cards.json', '/data/daily.json', '/data/topic-library.json'
 ];
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
@@ -14,7 +14,10 @@ self.addEventListener('install', event => {
     const assets = Array.from(html.matchAll(/(?:src|href)="([^"\s]*\/_next\/static\/[^"\s]+)"/g), m => m[1]);
     const list = [...new Set([...ROOT_ASSETS.slice(1), ...assets])];
     await Promise.all(list.map(async url => {
-      try {const r=await fetch(url,{cache:'reload'}); if(r.ok) await cache.put(url,r)} catch {}
+      const r=await fetch(url,{cache:'reload'});
+      if(!r.ok)throw new Error('Unable to precache '+url);
+      if(url.startsWith('/data/')&&!r.headers.get('content-type')?.includes('json'))throw new Error('Expected JSON: '+url);
+      await cache.put(url,r)
     }));
     await self.skipWaiting();
   })());
@@ -36,7 +39,7 @@ self.addEventListener('fetch', event => {
       const cached=await cache.match(key);
       if(cached)return cached;
       try{const response=await fetch(req);if(response.ok)await cache.put(key,response.clone());return response}
-      catch{return await cache.match('/') || Response.error()}
+      catch{return req.mode==='navigate'?(await cache.match('/') || Response.error()):Response.error()}
     }
     try{const response=await fetch(req);if(response.ok)await cache.put(req,response.clone());return response}
     catch{return await cache.match(req) || Response.error()}

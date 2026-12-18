@@ -69,7 +69,7 @@ export default function Page(){
   const historyRef=useRef<Record<string,number>>({});
   const positionRef=useRef({target:0 as ReadingTarget,scope:'all',context:{kind:'normal'} as Context});
   const recentRef=useRef<ReadingTarget[]>([]);
-  const swipeRef=useRef<{x:number;y:number;time:number}|null>(null);
+  const swipeRef=useRef<{x:number;y:number;time:number;longText:boolean;scrollTop:number;scrollLimit:number}|null>(null);
   const timerRef=useRef<number|undefined>(undefined);
   const passage=typeof target==='string'?library?.passages.get(target):undefined;
   const current = bible?readingCard(bible,library,target):undefined;
@@ -106,6 +106,7 @@ export default function Page(){
   const activeAnchor=reading&&currentVerse>=0?currentVerse:anchor;
   const pageNumber=Math.max(0,pages.findIndex(p=>p.includes(activeAnchor)));
   const visible=pages[pageNumber]??lines.map((_,i)=>i);
+  useLayoutEffect(()=>{if(viewportRef.current)viewportRef.current.scrollTop=0},[current,pageNumber,context.kind]);
   const backCard=queued===null||!bible?null:readingCard(bible,library,queued);
   useEffect(()=>()=>{window.clearTimeout(moveTimer.current);window.clearTimeout(returnTimer.current)},[]);
   const activeTopic = topics.find(t=>t.id===scope);
@@ -271,11 +272,31 @@ export default function Page(){
     if(reading&&currentVerse===i&&!paused){tokenRef.current++;commitStudy();try{speechSynthesis.cancel()}catch{}utterRef.current=null;setPaused(true);return}
     speak(target,i,reading&&continuous);
   };
-  const onSwipeStart=(e:React.TouchEvent)=>{const p=e.touches[0];if(e.touches.length!==1||movingRef.current){swipeRef.current=null;return}if(p)swipeRef.current={x:p.clientX,y:p.clientY,time:Date.now()}};
+  // A sentence can exceed the viewport at the largest font size. In that
+  // case a vertical drag scrolls that sentence before it can turn the card.
+  const onSwipeStart=(e:React.TouchEvent)=>{
+    const p=e.touches[0],root=viewportRef.current;
+    if(e.touches.length!==1||movingRef.current||!p){swipeRef.current=null;return}
+    const limit=root?Math.max(0,root.scrollHeight-root.clientHeight):0;
+    swipeRef.current={x:p.clientX,y:p.clientY,time:Date.now(),longText:!!root&&root.contains(e.target as Node)&&limit>2,scrollTop:root?.scrollTop??0,scrollLimit:limit};
+  };
+  const onSwipeMove=(e:React.TouchEvent)=>{
+    const origin=swipeRef.current,p=e.touches[0],root=viewportRef.current;
+    if(!origin||!p||!root||!origin.longText||e.touches.length!==1)return;
+    const dx=p.clientX-origin.x,dy=p.clientY-origin.y;
+    if(Math.abs(dy)>Math.abs(dx)*1.85&&Math.abs(dy)>8)root.scrollTop=Math.max(0,Math.min(origin.scrollLimit,origin.scrollTop-dy));
+  };
   const onSwipeEnd=(e:React.TouchEvent)=>{
     const origin=swipeRef.current;const p=e.changedTouches[0];swipeRef.current=null;
-    if(!origin||!p||Date.now()-origin.time>1300)return;
+    if(!origin||!p)return;
     const dx=p.clientX-origin.x,dy=p.clientY-origin.y;
+    if(origin.longText&&Math.abs(dy)>Math.abs(dx)*1.85&&Math.abs(dy)>8){
+      if((dy<0&&origin.scrollTop<origin.scrollLimit-2)||(dy>0&&origin.scrollTop>2)){
+        if(viewportRef.current)viewportRef.current.scrollTop=Math.max(0,Math.min(origin.scrollLimit,origin.scrollTop-dy));
+        return;
+      }
+    }
+    if(Date.now()-origin.time>1300)return;
     if(Math.abs(dx)>=65&&Math.abs(dx)>Math.abs(dy)*1.65)nextCard(dx<0?'left':'right');
     else if(Math.abs(dy)>=85&&Math.abs(dy)>Math.abs(dx)*1.85)nextCard(dy<0?'up':'down');
   };
@@ -347,7 +368,7 @@ export default function Page(){
     {canPrompt&&<div className="banner" role="status"><strong>{morningDue?'早上好，今日晨读已经准备好。':'晚上好，今日晚读已经准备好。'}</strong><div className="action-row"><button className="solidbtn" onClick={()=>startDaily(morningDue?'morning':'evening')}>开始{morningDue?'晨读':'晚读'}</button><button className="outlinebtn" onClick={()=>setFirstEntry(false)}>稍后再说</button></div></div>}
     <section className="reading" aria-label="圣经阅读区域">
       <div className="edge-card" aria-hidden="true">{backCard&&context.kind==='normal'&&<><strong>{typeof queued==='string'?library?.passages.get(queued)?.mark:`${bible.books[backCard[0]][1]} ${backCard[1]}:${backCard[2]}`}</strong><p>{backCard[7][0]?.[1]}</p></>}</div>
-      <article className={`card ${anim}`} style={{'--verse-size':`${fontSize}px`} as React.CSSProperties} onTouchStart={onSwipeStart} onTouchEnd={onSwipeEnd} onTouchCancel={()=>{swipeRef.current=null}}>
+      <article className={`card ${anim}`} style={{'--verse-size':`${fontSize}px`} as React.CSSProperties} onTouchStart={onSwipeStart} onTouchMove={onSwipeMove} onTouchEnd={onSwipeEnd} onTouchCancel={()=>{swipeRef.current=null}}>
         <div className="card-head"><div className="reference">{mark}</div><div className="card-controls">
           <button className={`seg ${reading&&!continuous?'active':''}`} onClick={()=>reading&&!continuous?stopSpeech():speak(target,anchor,false)} aria-label="单读本卡">单读</button>
           <button className={`seg ${reading&&continuous?'active':''}`} onClick={()=>reading&&continuous?stopSpeech():speak(target,anchor,true)} aria-label="连续朗读">连读</button>

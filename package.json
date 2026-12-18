@@ -12,7 +12,10 @@
     "test:topics": "python3 scripts/build_topic_library.py --check && python3 -m unittest discover -s tests -p test_topic_library.py",
     "test:data": "python3 tests/check_data.py && npm run test:topics",
     "check:release": "npm run test:data && npm run test:reader && npm run lint && npm run build && node scripts/check-export.mjs",
-    "test:reader": "node tests/reader-core.test.mjs"
+    "test:reader": "node tests/reader-core.test.mjs",
+    "test:browser": "python3 tests/browser_acceptance.py",
+    "audit:daily": "python3 scripts/audit_daily_precision.py",
+    "check:publication": "python3 scripts/audit_daily_precision.py --require-exact && npm run check:release && npm run test:browser"
   },
   "dependencies": {
     "next": "^15.5.0",

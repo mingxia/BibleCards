@@ -1,5 +1,5 @@
 /* BibleCards: offline-first app shell + verified public data. No analytics or remote tracking. */
-const CACHE = 'biblecards-1.0.0-alpha-topic-v1';
+const CACHE = 'biblecards-1.0.0-alpha-acceptance1';
 const ROOT_ASSETS = [
   '/', '/manifest.webmanifest', '/icons/icon.svg', '/icons/maskable.svg',
   '/data/bible-cards.json', '/data/daily.json', '/data/topic-library.json'

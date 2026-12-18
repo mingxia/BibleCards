@@ -12,4 +12,4 @@
 .immersive .header{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:6px}.immersive .brand-main{display:block;font-size:clamp(13px,3.5vw,19px);white-space:nowrap}.immersive .header-actions{justify-self:end}.header-status{text-align:center;white-space:nowrap}.verse.located{background:var(--shade)}
 
 /* 3D: sentence-level playback and pagination */
-.verse[role=button]{cursor:pointer}.verse[role=button]:focus-visible{outline:2px solid var(--accent);outline-offset:2px}.verses{touch-action:none}.verses:has(.verse:only-child){touch-action:pan-y}
+.verse[role=button]{cursor:pointer}.verse[role=button]:focus-visible{outline:2px solid var(--accent);outline-offset:2px}.verses{touch-action:none}/* Touch scrolling is handled by the reader only on oversize pages. */

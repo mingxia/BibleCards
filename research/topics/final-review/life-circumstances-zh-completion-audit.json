@@ -1,0 +1,799 @@
+{
+  "schemaVersion": 1,
+  "status": "completed_context_review_not_runtime",
+  "sourceCommit": "6bda41d3536630d359cc02afbdf09d8be30d83ac",
+  "bibleBlobSha": "e141ecda73b9df7663d454e676223d609f24d6d7",
+  "scope": "全部943组life-circumstances全局候选、94对重叠组、另14条Clarke非连续引用，以及经独立准入审核的25条慷慨补充引用；原始候选及前22轮审核档案永久保留。补充引用不重新计入943组全局候选。",
+  "inputFiles": {
+    "rounds": "research/topics/final-review/life-circumstances-zh-01.json through -22.json",
+    "sourceGroups": "research/topics/integration/life-circumstances-global-01.json through -07.json",
+    "overlapInventory": "research/topics/integration/life-circumstances-global-overlaps.json",
+    "historicalDecisionOverrides": "research/text-integrity/cmn-cu89s-topic-recheck-01.json",
+    "generositySupplement": "research/topics/final-review/life-circumstances-zh-supplement-generosity-01.json"
+  },
+  "beforeReconciliation": {
+    "totalGroups": 943,
+    "reviewedGroups": 943,
+    "missing": [],
+    "extraIndices": [],
+    "crossRoundDuplicateGroups": [
+      [
+        245,
+        [
+          2,
+          10
+        ]
+      ],
+      [
+        246,
+        [
+          2,
+          10
+        ]
+      ],
+      [
+        249,
+        [
+          2,
+          10
+        ]
+      ],
+      [
+        250,
+        [
+          2,
+          10
+        ]
+      ],
+      [
+        269,
+        [
+          2,
+          10
+        ]
+      ],
+      [
+        270,
+        [
+          2,
+          10
+        ]
+      ],
+      [
+        319,
+        [
+          2,
+          11
+        ]
+      ],
+      [
+        320,
+        [
+          2,
+          11
+        ]
+      ],
+      [
+        321,
+        [
+          2,
+          11
+        ]
+      ]
+    ],
+    "entries": 750,
+    "rowMappings": 3599,
+    "invalidMappingsOrGroups": [],
+    "entryDecisions": {
+      "approved": 719,
+      "reuse_approved": 6,
+      "deferred": 25
+    },
+    "groupStatuses": {
+      "approved": 911,
+      "reuse_approved": 3,
+      "deferred": 29
+    },
+    "uniqueApprovedRelations": 717,
+    "uniqueApprovedPassages": 607,
+    "duplicateApprovedRelations": [
+      [
+        "doubt/MAT.8.23-27",
+        [
+          2,
+          10
+        ]
+      ],
+      [
+        "enemies/MAT.5.43-48",
+        [
+          2,
+          10
+        ]
+      ]
+    ],
+    "unresolvedReuse": [],
+    "overlapPairs": 94,
+    "overlapPairsBothReviewed": 94,
+    "reviewedPendingReferenceIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "pendingTopicDecisions": {
+      "generosity": 25
+    }
+  },
+  "duplicateReviewSuppressions": [
+    {
+      "topic": "doubt",
+      "id": "MAT.8.23-27",
+      "round": 10,
+      "keep": {
+        "round": 2,
+        "id": "MAT.8.23-27"
+      },
+      "groups": [
+        245,
+        246
+      ],
+      "reason": "同一经文、主题及来源组，保留较早完整裁决；第二次复核只作历史证据，不再产生独立关系。"
+    },
+    {
+      "topic": "doubt",
+      "id": "MAT.14.28-33",
+      "round": 2,
+      "keep": {
+        "round": 10,
+        "id": "MAT.14.25-33"
+      },
+      "groups": [
+        249,
+        250
+      ],
+      "reason": "保留第10轮较完整段落，从耶稣在水面上走与门徒惧怕起，到彼得获救和门徒认信；短段落祷告主题另有独立裁决，不取消。"
+    },
+    {
+      "topic": "enemies",
+      "id": "MAT.5.43-48",
+      "round": 10,
+      "keep": {
+        "round": 2,
+        "id": "MAT.5.43-48"
+      },
+      "groups": [
+        269,
+        270
+      ],
+      "reason": "两轮同主题同段落同原始组，保留第2轮，不重复生成。"
+    },
+    {
+      "topic": "illness",
+      "id": "ISA.38.1-9",
+      "round": 2,
+      "keep": {
+        "round": 11,
+        "id": "ISA.38.1-8"
+      },
+      "groups": [
+        319,
+        320,
+        321
+      ],
+      "reason": "第1–8节构成希西家患病、祷告、神应允与兆头的完整叙事；第9节开始介绍另一首诗（痊愈后作诗），单独留在前段会产生悬置的引语。保留第11轮1–8节，明确该历史事件不是普遍延寿应许。"
+    }
+  ],
+  "overlappingPassageReplacements": [
+    {
+      "topic": "persecution",
+      "remove": [
+        {
+          "round": 3,
+          "id": "1PE.4.12-16"
+        },
+        {
+          "round": 16,
+          "id": "1PE.4.15-19"
+        }
+      ],
+      "entry": {
+        "id": "1PE.4.12-19",
+        "topic": "persecution",
+        "reference": {
+          "book": "1PE",
+          "start": [
+            4,
+            12
+          ],
+          "end": [
+            4,
+            19
+          ]
+        },
+        "decision": "approved",
+        "reason": "归并第3轮与第16轮彼此重叠的两段为完整书信段落，保留因信仰受苦与因作恶受苦的区别、自省及继续行善的劝勉，避免15–16节重复；不将追求苦痛、默许伤害或放弃安全求助理解为信仰要求。",
+        "originalGroupIndices": [
+          566,
+          567,
+          568,
+          569,
+          570,
+          571
+        ],
+        "originalGroups": [
+          {
+            "index": 566,
+            "reference": {
+              "book": "1PE",
+              "start": [
+                4,
+                12
+              ],
+              "end": [
+                4,
+                12
+              ]
+            },
+            "sources": [
+              {
+                "id": "nave:a-p468.12:a-p567:32",
+                "reviewFile": "nave-a2-part6",
+                "referenceIndex": 0
+              }
+            ]
+          },
+          {
+            "index": 567,
+            "reference": {
+              "book": "1PE",
+              "start": [
+                4,
+                12
+              ],
+              "end": [
+                4,
+                14
+              ]
+            },
+            "sources": [
+              {
+                "id": "clarke:CL-190:8",
+                "reviewFile": "clarke-03",
+                "referenceIndex": 0
+              },
+              {
+                "id": "nave:a-p468.12:a-p534:168",
+                "reviewFile": "nave-a2-part4",
+                "referenceIndex": 0
+              },
+              {
+                "id": "nave:p-p516.2:p-p518:120",
+                "reviewFile": "nave-a5",
+                "referenceIndex": 0
+              }
+            ]
+          },
+          {
+            "index": 568,
+            "reference": {
+              "book": "1PE",
+              "start": [
+                4,
+                13
+              ],
+              "end": [
+                4,
+                13
+              ]
+            },
+            "sources": [
+              {
+                "id": "nave:s-p2726.5:s-p2727:15",
+                "reviewFile": "nave-a2-part1",
+                "referenceIndex": 0
+              },
+              {
+                "id": "nave:a-p468.12:a-p487:5",
+                "reviewFile": "nave-a2-part2",
+                "referenceIndex": 0
+              },
+              {
+                "id": "nave:a-p468.12:a-p567:33",
+                "reviewFile": "nave-a2-part6",
+                "referenceIndex": 0
+              }
+            ]
+          },
+          {
+            "index": 569,
+            "reference": {
+              "book": "1PE",
+              "start": [
+                4,
+                14
+              ],
+              "end": [
+                4,
+                14
+              ]
+            },
+            "sources": [
+              {
+                "id": "clarke:CL-031:3",
+                "reviewFile": "clarke-02",
+                "referenceIndex": 0
+              },
+              {
+                "id": "nave:s-p2726.5:s-p2727:16",
+                "reviewFile": "nave-a2-part1",
+                "referenceIndex": 0
+              },
+              {
+                "id": "nave:a-p468.12:a-p487:6",
+                "reviewFile": "nave-a2-part2",
+                "referenceIndex": 0
+              },
+              {
+                "id": "nave:a-p468.12:a-p523:45",
+                "reviewFile": "nave-a2-part3",
+                "referenceIndex": 0
+              }
+            ]
+          },
+          {
+            "index": 570,
+            "reference": {
+              "book": "1PE",
+              "start": [
+                4,
+                16
+              ],
+              "end": [
+                4,
+                16
+              ]
+            },
+            "sources": [
+              {
+                "id": "nave:p-p516.2:p-p518:121",
+                "reviewFile": "nave-a5",
+                "referenceIndex": 0
+              }
+            ]
+          },
+          {
+            "index": 571,
+            "reference": {
+              "book": "1PE",
+              "start": [
+                4,
+                19
+              ],
+              "end": [
+                4,
+                19
+              ]
+            },
+            "sources": [
+              {
+                "id": "nave:a-p468.12:a-p567:34",
+                "reviewFile": "nave-a2-part6",
+                "referenceIndex": 0
+              },
+              {
+                "id": "nave:p-p516.2:p-p518:122",
+                "reviewFile": "nave-a5",
+                "referenceIndex": 0
+              }
+            ]
+          }
+        ],
+        "zhMapping": {
+          "slices": [
+            {
+              "cardId": 15885,
+              "rowIndices": [
+                0,
+                1
+              ]
+            },
+            {
+              "cardId": 15886,
+              "rowIndices": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "cardId": 15887,
+              "rowIndices": [
+                0,
+                1
+              ]
+            },
+            {
+              "cardId": 15888,
+              "rowIndices": [
+                0
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "afterReconciliation": {
+    "canonicalEntries": 745,
+    "approvedEntryCount": 714,
+    "uniqueApprovedRelations": 714,
+    "uniqueApprovedPassages": 605,
+    "reuseApprovedHistoricalEntries": 6,
+    "unresolvedReuse": [],
+    "deferredEntries": 25,
+    "groupCoverage": 943,
+    "groupDecisions": {
+      "approved": 911,
+      "reuse_approved": 3,
+      "deferred": 29
+    },
+    "missingGroups": [],
+    "provenanceMismatch": [],
+    "sameTopicOverlap": [],
+    "canonicalRowMappings": 3571,
+    "mappingMismatch": []
+  },
+  "summary": {
+    "rounds": 22,
+    "globalCandidateGroups": 943,
+    "reviewedGroups": 943,
+    "acceptedOrReusedOriginalGroups": 914,
+    "deferredOriginalGroups": 29,
+    "additionalNonContinuousClarkeReferencesReviewed": 14,
+    "topicCount": 37,
+    "uniqueApprovedPassages": 620,
+    "uniqueApprovedTopicRelations": 732,
+    "originalOverlapPairsBothReviewed": 94,
+    "otherTopicAdmissionPendingSources": 0,
+    "supplementalTopicAdmissionRounds": 1,
+    "supplementalSourceReferencesReviewed": 25,
+    "supplementalApprovedSourceReferences": 24,
+    "supplementalDeferredSourceReferences": 1
+  },
+  "topicSummary": {
+    "adversity": {
+      "relations": 60,
+      "approvedOrReuseGroups": 80,
+      "deferredGroups": 0
+    },
+    "anxiety": {
+      "relations": 32,
+      "approvedOrReuseGroups": 43,
+      "deferredGroups": 0
+    },
+    "bereavement": {
+      "relations": 19,
+      "approvedOrReuseGroups": 25,
+      "deferredGroups": 0
+    },
+    "comfort": {
+      "relations": 32,
+      "approvedOrReuseGroups": 46,
+      "deferredGroups": 0
+    },
+    "doubt": {
+      "relations": 18,
+      "approvedOrReuseGroups": 27,
+      "deferredGroups": 0
+    },
+    "enemies": {
+      "relations": 19,
+      "approvedOrReuseGroups": 23,
+      "deferredGroups": 0
+    },
+    "injustice": {
+      "relations": 55,
+      "approvedOrReuseGroups": 63,
+      "deferredGroups": 0
+    },
+    "mercy": {
+      "relations": 14,
+      "approvedOrReuseGroups": 19,
+      "deferredGroups": 0
+    },
+    "neighbor-love": {
+      "relations": 16,
+      "approvedOrReuseGroups": 21,
+      "deferredGroups": 0
+    },
+    "orphans-widows": {
+      "relations": 23,
+      "approvedOrReuseGroups": 27,
+      "deferredGroups": 0
+    },
+    "persecution": {
+      "relations": 108,
+      "approvedOrReuseGroups": 148,
+      "deferredGroups": 12
+    },
+    "perseverance": {
+      "relations": 14,
+      "approvedOrReuseGroups": 20,
+      "deferredGroups": 0
+    },
+    "prayer": {
+      "relations": 57,
+      "approvedOrReuseGroups": 65,
+      "deferredGroups": 3
+    },
+    "repentance": {
+      "relations": 4,
+      "approvedOrReuseGroups": 6,
+      "deferredGroups": 0
+    },
+    "sorrow": {
+      "relations": 42,
+      "approvedOrReuseGroups": 61,
+      "deferredGroups": 3
+    },
+    "spiritual-growth": {
+      "relations": 12,
+      "approvedOrReuseGroups": 22,
+      "deferredGroups": 4
+    },
+    "loneliness": {
+      "relations": 13,
+      "approvedOrReuseGroups": 13,
+      "deferredGroups": 0
+    },
+    "old-age": {
+      "relations": 15,
+      "approvedOrReuseGroups": 16,
+      "deferredGroups": 1
+    },
+    "poverty": {
+      "relations": 29,
+      "approvedOrReuseGroups": 31,
+      "deferredGroups": 3
+    },
+    "atonement": {
+      "relations": 17,
+      "approvedOrReuseGroups": 20,
+      "deferredGroups": 0
+    },
+    "courage": {
+      "relations": 3,
+      "approvedOrReuseGroups": 3,
+      "deferredGroups": 0
+    },
+    "discouragement": {
+      "relations": 21,
+      "approvedOrReuseGroups": 21,
+      "deferredGroups": 0
+    },
+    "faith": {
+      "relations": 3,
+      "approvedOrReuseGroups": 4,
+      "deferredGroups": 0
+    },
+    "forgiveness": {
+      "relations": 2,
+      "approvedOrReuseGroups": 2,
+      "deferredGroups": 0
+    },
+    "gospel": {
+      "relations": 9,
+      "approvedOrReuseGroups": 13,
+      "deferredGroups": 0
+    },
+    "hope": {
+      "relations": 7,
+      "approvedOrReuseGroups": 7,
+      "deferredGroups": 0
+    },
+    "humility": {
+      "relations": 2,
+      "approvedOrReuseGroups": 2,
+      "deferredGroups": 0
+    },
+    "illness": {
+      "relations": 9,
+      "approvedOrReuseGroups": 12,
+      "deferredGroups": 3
+    },
+    "integrity": {
+      "relations": 2,
+      "approvedOrReuseGroups": 2,
+      "deferredGroups": 0
+    },
+    "intercession": {
+      "relations": 6,
+      "approvedOrReuseGroups": 9,
+      "deferredGroups": 0
+    },
+    "justice": {
+      "relations": 32,
+      "approvedOrReuseGroups": 40,
+      "deferredGroups": 0
+    },
+    "love": {
+      "relations": 5,
+      "approvedOrReuseGroups": 6,
+      "deferredGroups": 0
+    },
+    "marriage": {
+      "relations": 1,
+      "approvedOrReuseGroups": 1,
+      "deferredGroups": 0
+    },
+    "peace": {
+      "relations": 3,
+      "approvedOrReuseGroups": 5,
+      "deferredGroups": 0
+    },
+    "scripture": {
+      "relations": 1,
+      "approvedOrReuseGroups": 1,
+      "deferredGroups": 0
+    },
+    "work": {
+      "relations": 9,
+      "approvedOrReuseGroups": 10,
+      "deferredGroups": 0
+    },
+    "generosity": {
+      "relations": 18,
+      "approvedSourceReferences": 24,
+      "deferredSourceReferences": 1,
+      "note": "补充原始引用数独立于943组的统计口径。"
+    }
+  },
+  "pendingSeparateTopic": {
+    "id": "generosity",
+    "label": "慷慨",
+    "reason": "已完成独立品格主题准入和上下文审核；25条来源全部有裁决，24条通过，1条平行引用暂缓。原始pending档案予以保留，正式生成时以补充审核档案为准。",
+    "sourceInventory": "research/topics/integration/life-circumstances-inventory.json",
+    "pendingIndices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38
+    ],
+    "status": "resolved_reviewed",
+    "previousReason": "25条Nave来源在全局整合时标记pending_topic_decision，尚未获准加入统一主题目录；保持原状态，不计为943组审核的未完成项。正式扩展目录前另做准入决策。",
+    "resolutionFile": "research/topics/final-review/life-circumstances-zh-supplement-generosity-01.json"
+  },
+  "consumerOrder": [
+    "Read all 22 historical review archives, retaining each historical round number.",
+    "Apply exact round+topic+ID overrides in research/text-integrity/cmn-cu89s-topic-recheck-01.json (PSA.61.1-4 becomes approved).",
+    "Suppress four duplicate historical approved relations listed in duplicateReviewSuppressions, validating matching group provenance in surviving entry.",
+    "Replace two overlapping approved persecution relations with the one 1PE.4.12-19 entry in overlappingPassageReplacements.",
+    "Read research/topics/final-review/life-circumstances-zh-supplement-generosity-01.json; apply approved generosity topic admission and append the 19 supplemental review records, keyed by pendingReferenceIndices, never as original group indices. All 25 legacy pending source records are resolved; never re-import raw pending references independently.",
+    "Treat reuse_approved as provenance to already approved topic+ID, never a second card or relation; do not publish deferred entries.",
+    "Generate independent passages from unique book/chapter/verse IDs and topic relations from unique topic+ID. All mappings must match corrected bible blob exactly; final approved totals: 37 topics, 620 passages, 732 relations.",
+    "Do not change the runtime library in this editorial review stage."
+  ],
+  "validationMethods": [
+    "All 943 source group indices reconstructed from archived references and provenance; canonical entries checked against original group topic/reference/source objects.",
+    "Rebuilt and compared ordered card ID and row index lists for every historical and canonical review record against the verified Chinese Bible blob.",
+    "All 94 original overlap pairs have both group indices reviewed; active approved relations compared pairwise for same-topic overlapping ranges, yielding zero after replacements.",
+    "Historical review remains distinct from canonical data; cross-topic reuse and overlap may be intentional.",
+    "All 25 generosity pending source records mapped exactly once to 19 reviewed editorial records; each original reference is covered by its selected passage range. Three existing passages reused with exact same Chinese mappings.",
+    "Combined 764 canonical records revalidated against verified Bible; 3,668 ordered Chinese verse-row mappings, zero mismatches, duplicate approved relations, or overlapping approved same-topic ranges."
+  ],
+  "limitations": [
+    "This is an editorial review and mapping audit, not runtime topic database generation.",
+    "29 deferred original global groups and one deferred generosity source are retained for traceability, not included in approved runtime candidates. The provisional directory of 109 topics contains additional unreviewed proposals not approved in this 37-topic batch.",
+    "Full app build, reader UX and audio verification remain separate acceptance tasks."
+  ],
+  "baseline22RoundSummary": {
+    "rounds": 22,
+    "globalCandidateGroups": 943,
+    "reviewedGroups": 943,
+    "acceptedOrReusedOriginalGroups": 914,
+    "deferredOriginalGroups": 29,
+    "additionalNonContinuousClarkeReferencesReviewed": 14,
+    "topicCount": 36,
+    "uniqueApprovedPassages": 605,
+    "uniqueApprovedTopicRelations": 714,
+    "originalOverlapPairsBothReviewed": 94,
+    "otherTopicAdmissionPendingSources": 25
+  },
+  "supplementalAdmission": {
+    "id": "generosity",
+    "category": "virtues",
+    "label": {
+      "zh": "慷慨"
+    },
+    "decision": "approved",
+    "sourcePendingIndices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38
+    ],
+    "counts": {
+      "sourceReferences": 25,
+      "distinctExactReferenceRanges": 24,
+      "reviewRecords": 19,
+      "approvedSourceReferences": 24,
+      "deferredSourceReferences": 1,
+      "approvedRelations": 18,
+      "deferredRecords": 1,
+      "reusedExistingPassages": 3,
+      "newIndependentPassages": 15,
+      "mappedRows": 97,
+      "approvedMappedRows": 92,
+      "duplicateApprovedOrOverlappingRelations": 0
+    },
+    "reviewFile": "research/topics/final-review/life-circumstances-zh-supplement-generosity-01.json",
+    "directoryFile": "research/topics/unified-directory-v0.1.json"
+  },
+  "afterReconciliationScope": "原943组及14条Clarke非连续引用（补充入库前的规范化基线）",
+  "afterSupplement": {
+    "canonicalEntries": 764,
+    "canonicalRowMappings": 3668,
+    "mappingMismatch": [],
+    "uniqueApprovedTopicRelations": 732,
+    "uniqueApprovedPassages": 620,
+    "topicCount": 37,
+    "duplicateApprovedRelations": 0,
+    "sameTopicOverlap": [],
+    "deferredEntries": 26,
+    "reuseApprovedHistoricalEntries": 6,
+    "unresolvedReuse": []
+  }
+}

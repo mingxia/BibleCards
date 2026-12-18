@@ -1,0 +1,1913 @@
+{
+  "schemaVersion": 1,
+  "status": "reviewed_supplement_not_runtime",
+  "sourceCommit": "b636cf765e8782e5ba66ff6c74b955efc501df69",
+  "bibleBlobSha": "e141ecda73b9df7663d454e676223d609f24d6d7",
+  "indexBase": 0,
+  "reviewScope": "慷慨（generosity）主题补充专项：独立于943组全局候选的25条Nave原始引用（全局重叠档pending下标14–38），本轮正式准入并完成中文上下文审核；原始引用和22轮档案不改写。",
+  "topicAdmission": {
+    "id": "generosity",
+    "category": "virtues",
+    "label": {
+      "zh": "慷慨"
+    },
+    "decision": "approved",
+    "definition": "乐于给予、分享、奉献及按能力照顾有需要者；与怜悯（体恤）、爱邻舍（人际关怀）和贫穷（生活困乏）可相互关联但不混同。",
+    "sourcePolicy": "只批准这一批25条原始引用的审定子集，不把同一Nave父条目或Clarke整个主题自动纳入。保持自愿及按能力给予，不将古代奉献叙事普遍化为勉强耗尽生活所需或捐资获取物质收益的要求。",
+    "directoryFile": "research/topics/unified-directory-v0.1.json"
+  },
+  "sourcePendingInventory": "research/topics/integration/life-circumstances-global-overlaps.json",
+  "previousCompletionAudit": "research/topics/final-review/life-circumstances-zh-completion-audit.json",
+  "counts": {
+    "sourceReferences": 25,
+    "distinctExactReferenceRanges": 24,
+    "reviewRecords": 19,
+    "approvedSourceReferences": 24,
+    "deferredSourceReferences": 1,
+    "approvedRelations": 18,
+    "deferredRecords": 1,
+    "reusedExistingPassages": 3,
+    "newIndependentPassages": 15,
+    "mappedRows": 97,
+    "approvedMappedRows": 92,
+    "duplicateApprovedOrOverlappingRelations": 0
+  },
+  "combinedApprovedTotals": {
+    "topicCount": 37,
+    "uniqueApprovedPassages": 620,
+    "uniqueApprovedTopicRelations": 732
+  },
+  "validation": {
+    "sourcePendingIndices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38
+    ],
+    "allSourceReferencesMappedInFull": true,
+    "noDuplicateSourceIndices": true,
+    "allSelectedPassageRowsMappedAgainstVerifiedBible": true,
+    "existingPassageMappingsMatchExactly": true,
+    "approvedTopicRangeOverlapCount": 0
+  },
+  "entries": [
+    {
+      "id": "NEH.8.9-12",
+      "topic": "generosity",
+      "reference": {
+        "book": "NEH",
+        "start": [
+          8,
+          9
+        ],
+        "end": [
+          8,
+          12
+        ]
+      },
+      "decision": "approved",
+      "reason": "合并两条完全相同来源；保留百姓听律法书、圣日不再哀哭、与没有预备的人分享食物及共同欢喜的完整叙事，慷慨指向共同分享而非财富积累。",
+      "pendingReferenceIndices": [
+        14,
+        18
+      ],
+      "originalSources": [
+        {
+          "pendingReferenceIndex": 14,
+          "normalizedReference": {
+            "book": "NEH",
+            "start": [
+              8,
+              10
+            ],
+            "end": [
+              8,
+              10
+            ]
+          },
+          "provenance": {
+            "id": "nave:p-p1057.2:p-p1068:4",
+            "reviewFile": "nave-a4-part1",
+            "referenceIndex": 0
+          },
+          "sourceReference": {
+            "text": "Ne 8:10",
+            "id": "p-p1068.5",
+            "passage": "Ne 8:10",
+            "parsed": "|Neh|8|10|0|0",
+            "osisRef": "Bible:Neh.8.10",
+            "normalized": {
+              "book": "NEH",
+              "start": [
+                8,
+                10
+              ],
+              "end": null,
+              "kind": "verse",
+              "status": "valid"
+            }
+          },
+          "originalPendingReason": "pending_topic_decision"
+        },
+        {
+          "pendingReferenceIndex": 18,
+          "normalizedReference": {
+            "book": "NEH",
+            "start": [
+              8,
+              10
+            ],
+            "end": [
+              8,
+              10
+            ]
+          },
+          "provenance": {
+            "id": "nave:p-p1057.2:p-p1069:14",
+            "reviewFile": "nave-a4-part1",
+            "referenceIndex": 0
+          },
+          "sourceReference": {
+            "text": "Ne 8:10",
+            "id": "p-p1069.15",
+            "passage": "Ne 8:10",
+            "parsed": "|Neh|8|10|0|0",
+            "osisRef": "Bible:Neh.8.10",
+            "normalized": {
+              "book": "NEH",
+              "start": [
+                8,
+                10
+              ],
+              "end": null,
+              "kind": "verse",
+              "status": "valid"
+            }
+          },
+          "originalPendingReason": "pending_topic_decision"
+        }
+      ],
+      "reusedExistingPassage": false,
+      "existingApprovedTopics": [],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 6938,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 6939,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 6940,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MRK.12.38-44",
+      "topic": "generosity",
+      "reference": {
+        "book": "MRK",
+        "start": [
+          12,
+          38
+        ],
+        "end": [
+          12,
+          44
+        ]
+      },
+      "decision": "approved",
+      "reason": "合并寡妇奉献的三条重叠引用，纳入前文对侵吞寡妇家产的警告与耶稣观察奉献的完整叙事。重点是看见寡妇及其处境、非以金额判定价值；不把倾尽生活所需当成所有人应模仿的捐献要求。",
+      "pendingReferenceIndices": [
+        15,
+        16,
+        38
+      ],
+      "originalSources": [
+        {
+          "pendingReferenceIndex": 15,
+          "normalizedReference": {
+            "book": "MRK",
+            "start": [
+              12,
+              43
+            ],
+            "end": [
+              12,
+              43
+            ]
+          },
+          "provenance": {
+            "id": "nave:p-p1057.2:p-p1068:49",
+            "reviewFile": "nave-a4-part1",
+            "referenceIndex": 0
+          },
+          "sourceReference": {
+            "text": "Mr 12:43",
+            "id": "p-p1068.50",
+            "passage": "Mr 12:43",
+            "parsed": "|Mark|12|43|0|0",
+            "osisRef": "Bible:Mark.12.43",
+            "normalized": {
+              "book": "MRK",
+              "start": [
+                12,
+                43
+              ],
+              "end": null,
+              "kind": "verse",
+              "status": "valid"
+            }
+          },
+          "originalPendingReason": "pending_topic_decision"
+        },
+        {
+          "pendingReferenceIndex": 16,
+          "normalizedReference": {
+            "book": "MRK",
+            "start": [
+              12,
+              44
+            ],
+            "end": [
+              12,
+              44
+            ]
+          },
+          "provenance": {
+            "id": "nave:p-p1057.2:p-p1068:50",
+            "reviewFile": "nave-a4-part1",
+            "referenceIndex": 0
+          },
+          "sourceReference": {
+            "text": "44",
+            "passage": "Mr 12:44",
+            "id": "p-p1068.51",
+            "parsed": "|Mark|12|44|0|0",
+            "osisRef": "Bible:Mark.12.44",
+            "normalized": {
+              "book": "MRK",
+              "start": [
+                12,
+                44
+              ],
+              "end": null,
+              "kind": "verse",
+              "status": "valid"
+            }
+          },
+          "originalPendingReason": "pending_topic_decision"
+        },
+        {
+          "pendingReferenceIndex": 38,
+          "normalizedReference": {
+            "book": "MRK",
+            "start": [
+              12,
+              41
+            ],
+            "end": [
+              12,
+              44
+            ]
+          },
+          "provenance": {
+            "id": "nave:w-p445.2:w-p459:0",
+            "reviewFile": "nave-a4-part2",
+            "referenceIndex": 0
+          },
+          "sourceReference": {
+            "text": "Mr 12:41-44",
+            "id": "w-p459.1",
+            "passage": "Mr 12:41-44",
+            "parsed": "|Mark|12|41|12|44",
+            "osisRef": "Bible:Mark.12.41-Mark.12.44",
+            "normalized": {
+              "book": "MRK",
+              "start": [
+                12,
+                41
+              ],
+              "end": [
+                12,
+                44
+              ],
+              "kind": "verse_range",
+              "status": "valid"
+            }
+          },
+          "originalPendingReason": "pending_topic_decision"
+        }
+      ],
+      "reusedExistingPassage": false,
+      "existingApprovedTopics": [],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 13139,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 13140,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 13141,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "LUK.6.27-36",
+      "topic": "generosity",
+      "reference": {
+        "book": "LUK",
+        "start": [
+          6,
+          27
+        ],
+        "end": [
+          6,
+          36
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用仇敌主题已经批准的完整段落，保留爱仇敌、主动给予、非期待回报的借贷及慈悲的依据；不理解为任由他人剥削、必须放弃合理权益或忽视安全。",
+      "pendingReferenceIndices": [
+        17,
+        27
+      ],
+      "originalSources": [
+        {
+          "pendingReferenceIndex": 17,
+          "normalizedReference": {
+            "book": "LUK",
+            "start": [
+              6,
+              30
+            ],
+            "end": [
+              6,
+              35
+            ]
+          },
+          "provenance": {
+            "id": "nave:p-p1057.2:p-p1068:52",
+            "reviewFile": "nave-a4-part1",
+            "referenceIndex": 0
+          },
+          "sourceReference": {
+            "text": "Lu 6:30-35",
+            "id": "p-p1068.53",
+            "passage": "Lu 6:30-35",
+            "parsed": "|Luke|6|30|6|35",
+            "osisRef": "Bible:Luke.6.30-Luke.6.35",
+            "normalized": {
+              "book": "LUK",
+              "start": [
+                6,
+                30
+              ],
+              "end": [
+                6,
+                35
+              ],
+              "kind": "verse_range",
+              "status": "valid"
+            }
+          },
+          "originalPendingReason": "pending_topic_decision"
+        },
+        {
+          "pendingReferenceIndex": 27,
+          "normalizedReference": {
+            "book": "LUK",
+            "start": [
+              6,
+              30
+            ],
+            "end": [
+              6,
+              30
+            ]
+          },
+          "provenance": {
+            "id": "nave:p-p1057.2:p-p1069:41",
+            "reviewFile": "nave-a4-part1",
+            "referenceIndex": 0
+          },
+          "sourceReference": {
+            "text": "6:30",
+            "passage": "Lu 6:30",
+            "id": "p-p1069.42",
+            "parsed": "|Luke|6|30|0|0",
+            "osisRef": "Bible:Luke.6.30",
+            "normalized": {
+              "book": "LUK",
+              "start": [
+                6,
+                30
+              ],
+              "end": null,
+              "kind": "verse",
+              "status": "valid"
+            }
+          },
+          "originalPendingReason": "pending_topic_decision"
+        }
+      ],
+      "reusedExistingPassage": true,
+      "existingApprovedTopics": [
+        "enemies"
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 13349,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 13350,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 13351,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 13352,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 13353,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.37.21-27",
+      "topic": "generosity",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          37,
+          21
+        ],
+        "end": [
+          37,
+          27
+        ]
+      },
+      "decision": "approved",
+      "reason": "合并同篇诗歌中恩待人、施舍和借给人的两处引用，将公义、行善和诗人的个人见证联读；不将稳妥或富裕当作每一位慷慨者必得的物质报偿。",
+      "pendingReferenceIndices": [
+        19,
+        20
+      ],
+      "originalSources": [
+        {
+          "pendingReferenceIndex": 19,
+          "normalizedReference": {
+            "book": "PSA",
+            "start": [
+              37,
+              21
+            ],
+            "end": [
+              37,
+              21
+            ]
+          },
+          "provenance": {
+            "id": "nave:p-p1057.2:p-p1069:15",
+            "reviewFile": "nave-a4-part1",
+            "referenceIndex": 0
+          },
+          "sourceReference": {
+            "text": "Ps 37:21",
+            "id": "p-p1069.16",
+            "passage": "Ps 37:21",
+            "parsed": "|Ps|37|21|0|0",
+            "osisRef": "Bible:Ps.37.21",
+            "normalized": {
+              "book": "PSA",
+              "start": [
+                37,
+                21
+              ],
+              "end": null,
+              "kind": "verse",
+              "status": "valid"
+            }
+          },
+          "originalPendingReason": "pending_topic_decision"
+        },
+        {
+          "pendingReferenceIndex": 20,
+          "normalizedReference": {
+            "book": "PSA",
+            "start": [
+              37,
+              26
+            ],
+            "end": [
+              37,
+              26
+            ]
+          },
+          "provenance": {
+            "id": "nave:p-p1057.2:p-p1069:16",
+            "reviewFile": "nave-a4-part1",
+            "referenceIndex": 0
+          },
+          "sourceReference": {
+            "text": "26",
+            "passage": "Ps 37:26",
+            "id": "p-p1069.17",
+            "parsed": "|Ps|37|26|0|0",
+            "osisRef": "Bible:Ps.37.26",
+            "normalized": {
+              "book": "PSA",
+              "start": [
+                37,
+                26
+              ],
+              "end": null,
+              "kind": "verse",
+              "status": "valid"
+            }
+          },
+          "originalPendingReason": "pending_topic_decision"
+        }
+      ],
+      "reusedExistingPassage": false,
+      "existingApprovedTopics": [],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7761,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7762,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7763,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7764,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.112.4-9",
+      "topic": "generosity",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          112,
+          4
+        ],
+        "end": [
+          112,
+          9
+        ]
+      },
+      "decision": "approved",
+      "reason": "归并施恩借贷和周济贫穷两处，保留正直者的恩惠、信靠和施舍的完整连贯诗段；诗歌福分不能视作财务收益保证。既有灰心主题4–8不包含第9节，故此处选择4–9完整段落。",
+      "pendingReferenceIndices": [
+        21,
+        22
+      ],
+      "originalSources": [
+        {
+          "pendingReferenceIndex": 21,
+          "normalizedReference": {
+            "book": "PSA",
+            "start": [
+              112,
+              5
+            ],
+            "end": [
+              112,
+              5
+            ]
+          },
+          "provenance": {
+            "id": "nave:p-p1057.2:p-p1069:19",
+            "reviewFile": "nave-a4-part1",
+            "referenceIndex": 0
+          },
+          "sourceReference": {
+            "text": "5",
+            "passage": "Ps 112:5",
+            "id": "p-p1069.20",
+            "parsed": "|Ps|112|5|0|0",
+            "osisRef": "Bible:Ps.112.5",
+            "normalized": {
+              "book": "PSA",
+              "start": [
+                112,
+                5
+              ],
+              "end": null,
+              "kind": "verse",
+              "status": "valid"
+            }
+          },
+          "originalPendingReason": "pending_topic_decision"
+        },
+        {
+          "pendingReferenceIndex": 22,
+          "normalizedReference": {
+            "book": "PSA",
+            "start": [
+              112,
+              9
+            ],
+            "end": [
+              112,
+              9
+            ]
+          },
+          "provenance": {
+            "id": "nave:p-p1057.2:p-p1069:20",
+            "reviewFile": "nave-a4-part1",
+            "referenceIndex": 0
+          },
+          "sourceReference": {
+            "text": "9",
+            "passage": "Ps 112:9",
+            "id": "p-p1069.21",
+            "parsed": "|Ps|112|9|0|0",
+            "osisRef": "Bible:Ps.112.9",
+            "normalized": {
+              "book": "PSA",
+              "start": [
+                112,
+                9
+              ],
+              "end": null,
+              "kind": "verse",
+              "status": "valid"
+            }
+          },
+          "originalPendingReason": "pending_topic_decision"
+        }
+      ],
+      "reusedExistingPassage": false,
+      "existingApprovedTopics": [],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8324,
+            "rowIndices": [
+              2
+            ]
+          },
+          {
+            "cardId": 8325,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 8326,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PRO.28.27-27",
+      "topic": "generosity",
+      "reference": {
+        "book": "PRO",
+        "start": [
+          28,
+          27
+        ],
+        "end": [
+          28,
+          27
+        ]
+      },
+      "decision": "approved",
+      "reason": "独立智慧格言，保留周济贫穷与佯作不见的对照，强调关注缺乏者；智慧文学不是无条件财富或不受困苦的保证。",
+      "pendingReferenceIndices": [
+        23
+      ],
+      "originalSources": [
+        {
+          "pendingReferenceIndex": 23,
+          "normalizedReference": {
+            "book": "PRO",
+            "start": [
+              28,
+              27
+            ],
+            "end": [
+              28,
+              27
+            ]
+          },
+          "provenance": {
+            "id": "nave:p-p1057.2:p-p1069:21",
+            "reviewFile": "nave-a4-part1",
+            "referenceIndex": 0
+          },
+          "sourceReference": {
+            "text": "Pr 28:27",
+            "id": "p-p1069.22",
+            "passage": "Pr 28:27",
+            "parsed": "|Prov|28|27|0|0",
+            "osisRef": "Bible:Prov.28.27",
+            "normalized": {
+              "book": "PRO",
+              "start": [
+                28,
+                27
+              ],
+              "end": null,
+              "kind": "verse",
+              "status": "valid"
+            }
+          },
+          "originalPendingReason": "pending_topic_decision"
+        }
+      ],
+      "reusedExistingPassage": false,
+      "existingApprovedTopics": [],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8798,
+            "rowIndices": [
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PRO.31.10-20",
+      "topic": "generosity",
+      "reference": {
+        "book": "PRO",
+        "start": [
+          31,
+          10
+        ],
+        "end": [
+          31,
+          20
+        ]
+      },
+      "decision": "approved",
+      "reason": "加入才德妇人之介绍及她日常照料、劳动、经营和伸手帮助缺乏者的具体语境，避免独留主语不清的第20节；不把这幅智慧诗歌肖像当作所有女性必须符合的劳动标准。",
+      "pendingReferenceIndices": [
+        24
+      ],
+      "originalSources": [
+        {
+          "pendingReferenceIndex": 24,
+          "normalizedReference": {
+            "book": "PRO",
+            "start": [
+              31,
+              20
+            ],
+            "end": [
+              31,
+              20
+            ]
+          },
+          "provenance": {
+            "id": "nave:p-p1057.2:p-p1069:24",
+            "reviewFile": "nave-a4-part1",
+            "referenceIndex": 0
+          },
+          "sourceReference": {
+            "text": "20",
+            "passage": "Pr 31:20",
+            "id": "p-p1069.25",
+            "parsed": "|Prov|31|20|0|0",
+            "osisRef": "Bible:Prov.31.20",
+            "normalized": {
+              "book": "PRO",
+              "start": [
+                31,
+                20
+              ],
+              "end": null,
+              "kind": "verse",
+              "status": "valid"
+            }
+          },
+          "originalPendingReason": "pending_topic_decision"
+        }
+      ],
+      "reusedExistingPassage": false,
+      "existingApprovedTopics": [],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8823,
+            "rowIndices": [
+              3
+            ]
+          },
+          {
+            "cardId": 8824,
+            "rowIndices": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "cardId": 8825,
+            "rowIndices": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MAT.5.38-42",
+      "topic": "generosity",
+      "reference": {
+        "book": "MAT",
+        "start": [
+          5,
+          38
+        ],
+        "end": [
+          5,
+          42
+        ]
+      },
+      "decision": "deferred",
+      "reason": "凡有求助便给予的劝勉，与本主题已批准的路加6:27–36平行且内容重合；马太的非报复教导与借贷语境来源完整保留，暂不另建重复主题阅读段。",
+      "pendingReferenceIndices": [
+        25
+      ],
+      "originalSources": [
+        {
+          "pendingReferenceIndex": 25,
+          "normalizedReference": {
+            "book": "MAT",
+            "start": [
+              5,
+              42
+            ],
+            "end": [
+              5,
+              42
+            ]
+          },
+          "provenance": {
+            "id": "nave:p-p1057.2:p-p1069:35",
+            "reviewFile": "nave-a4-part1",
+            "referenceIndex": 0
+          },
+          "sourceReference": {
+            "text": "Mt 5:42",
+            "id": "p-p1069.36",
+            "passage": "Mt 5:42",
+            "parsed": "|Matt|5|42|0|0",
+            "osisRef": "Bible:Matt.5.42",
+            "normalized": {
+              "book": "MAT",
+              "start": [
+                5,
+                42
+              ],
+              "end": null,
+              "kind": "verse",
+              "status": "valid"
+            }
+          },
+          "originalPendingReason": "pending_topic_decision"
+        }
+      ],
+      "reusedExistingPassage": false,
+      "existingApprovedTopics": [],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 12499,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 12500,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "LUK.3.10-11",
+      "topic": "generosity",
+      "reference": {
+        "book": "LUK",
+        "start": [
+          3,
+          10
+        ],
+        "end": [
+          3,
+          11
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留听道者询问和施洗约翰回答的完整对话，将分衣与分食作为悔改结出实际果子的例子。",
+      "pendingReferenceIndices": [
+        26
+      ],
+      "originalSources": [
+        {
+          "pendingReferenceIndex": 26,
+          "normalizedReference": {
+            "book": "LUK",
+            "start": [
+              3,
+              11
+            ],
+            "end": [
+              3,
+              11
+            ]
+          },
+          "provenance": {
+            "id": "nave:p-p1057.2:p-p1069:40",
+            "reviewFile": "nave-a4-part1",
+            "referenceIndex": 0
+          },
+          "sourceReference": {
+            "text": "Lu 3:11",
+            "id": "p-p1069.41",
+            "passage": "Lu 3:11",
+            "parsed": "|Luke|3|11|0|0",
+            "osisRef": "Bible:Luke.3.11",
+            "normalized": {
+              "book": "LUK",
+              "start": [
+                3,
+                11
+              ],
+              "end": null,
+              "kind": "verse",
+              "status": "valid"
+            }
+          },
+          "originalPendingReason": "pending_topic_decision"
+        }
+      ],
+      "reusedExistingPassage": false,
+      "existingApprovedTopics": [],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 13279,
+            "rowIndices": [
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "LUK.12.32-34",
+      "topic": "generosity",
+      "reference": {
+        "book": "LUK",
+        "start": [
+          12,
+          32
+        ],
+        "end": [
+          12,
+          34
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留耶稣先对小群不要惧怕的鼓励、周济的劝勉和财宝与心所在的结语，理解为跟随者的信仰教导而非对所有读者必须出售资产的强制要求。",
+      "pendingReferenceIndices": [
+        28
+      ],
+      "originalSources": [
+        {
+          "pendingReferenceIndex": 28,
+          "normalizedReference": {
+            "book": "LUK",
+            "start": [
+              12,
+              33
+            ],
+            "end": [
+              12,
+              33
+            ]
+          },
+          "provenance": {
+            "id": "nave:p-p1057.2:p-p1069:43",
+            "reviewFile": "nave-a4-part1",
+            "referenceIndex": 0
+          },
+          "sourceReference": {
+            "text": "12:33",
+            "passage": "Lu 12:33",
+            "id": "p-p1069.44",
+            "parsed": "|Luke|12|33|0|0",
+            "osisRef": "Bible:Luke.12.33",
+            "normalized": {
+              "book": "LUK",
+              "start": [
+                12,
+                33
+              ],
+              "end": null,
+              "kind": "verse",
+              "status": "valid"
+            }
+          },
+          "originalPendingReason": "pending_topic_decision"
+        }
+      ],
+      "reusedExistingPassage": false,
+      "existingApprovedTopics": [],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 13510,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 13511,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ACT.20.33-35",
+      "topic": "generosity",
+      "reference": {
+        "book": "ACT",
+        "start": [
+          20,
+          33
+        ],
+        "end": [
+          20,
+          35
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用爱邻舍主题已有段落，保留保罗不贪财、自食其力、扶助软弱者的榜样以及施比受更有福的完整引述。",
+      "pendingReferenceIndices": [
+        29
+      ],
+      "originalSources": [
+        {
+          "pendingReferenceIndex": 29,
+          "normalizedReference": {
+            "book": "ACT",
+            "start": [
+              20,
+              35
+            ],
+            "end": [
+              20,
+              35
+            ]
+          },
+          "provenance": {
+            "id": "nave:p-p1057.2:p-p1069:47",
+            "reviewFile": "nave-a4-part1",
+            "referenceIndex": 0
+          },
+          "sourceReference": {
+            "text": "Ac 20:35",
+            "id": "p-p1069.48",
+            "passage": "Ac 20:35",
+            "parsed": "|Acts|20|35|0|0",
+            "osisRef": "Bible:Acts.20.35",
+            "normalized": {
+              "book": "ACT",
+              "start": [
+                20,
+                35
+              ],
+              "end": null,
+              "kind": "verse",
+              "status": "valid"
+            }
+          },
+          "originalPendingReason": "pending_topic_decision"
+        }
+      ],
+      "reusedExistingPassage": true,
+      "existingApprovedTopics": [
+        "neighbor-love"
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14507,
+            "rowIndices": [
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 14508,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ROM.12.6-8",
+      "topic": "generosity",
+      "reference": {
+        "book": "ROM",
+        "start": [
+          12,
+          6
+        ],
+        "end": [
+          12,
+          8
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留不同恩赐和服事的具体例子，第8节的诚实施舍置于彼此参与、各依所得恩赐服事的书信语境，避免把施舍当作身份或恩赐高低的标准。",
+      "pendingReferenceIndices": [
+        30
+      ],
+      "originalSources": [
+        {
+          "pendingReferenceIndex": 30,
+          "normalizedReference": {
+            "book": "ROM",
+            "start": [
+              12,
+              8
+            ],
+            "end": [
+              12,
+              8
+            ]
+          },
+          "provenance": {
+            "id": "nave:p-p1057.2:p-p1069:48",
+            "reviewFile": "nave-a4-part1",
+            "referenceIndex": 0
+          },
+          "sourceReference": {
+            "text": "Ro 12:8",
+            "id": "p-p1069.49",
+            "passage": "Ro 12:8",
+            "parsed": "|Rom|12|8|0|0",
+            "osisRef": "Bible:Rom.12.8",
+            "normalized": {
+              "book": "ROM",
+              "start": [
+                12,
+                8
+              ],
+              "end": null,
+              "kind": "verse",
+              "status": "valid"
+            }
+          },
+          "originalPendingReason": "pending_topic_decision"
+        }
+      ],
+      "reusedExistingPassage": false,
+      "existingApprovedTopics": [],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14804,
+            "rowIndices": [
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 14805,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2CO.9.5-11",
+      "topic": "generosity",
+      "reference": {
+        "book": "2CO",
+        "start": [
+          9,
+          5
+        ],
+        "end": [
+          9,
+          11
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留预备应许的捐资、甘心而不勉强及恩惠为了多行善事和分享的完整论述。播种收成比喻不作为捐款换取财务回报的承诺。",
+      "pendingReferenceIndices": [
+        31
+      ],
+      "originalSources": [
+        {
+          "pendingReferenceIndex": 31,
+          "normalizedReference": {
+            "book": "2CO",
+            "start": [
+              9,
+              5
+            ],
+            "end": [
+              9,
+              7
+            ]
+          },
+          "provenance": {
+            "id": "nave:p-p1057.2:p-p1069:55",
+            "reviewFile": "nave-a4-part1",
+            "referenceIndex": 0
+          },
+          "sourceReference": {
+            "text": "9:5-7",
+            "passage": "2Co 9:5-7",
+            "id": "p-p1069.56",
+            "parsed": "|2Cor|9|5|9|7",
+            "osisRef": "Bible:2Cor.9.5-2Cor.9.7",
+            "normalized": {
+              "book": "2CO",
+              "start": [
+                9,
+                5
+              ],
+              "end": [
+                9,
+                7
+              ],
+              "kind": "verse_range",
+              "status": "valid"
+            }
+          },
+          "originalPendingReason": "pending_topic_decision"
+        }
+      ],
+      "reusedExistingPassage": false,
+      "existingApprovedTopics": [],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15145,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 15146,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 15147,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 15148,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "GAL.2.9-10",
+      "topic": "generosity",
+      "reference": {
+        "book": "GAL",
+        "start": [
+          2,
+          9
+        ],
+        "end": [
+          2,
+          10
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留保罗与教会柱石相交、分工传福音以及双方记念穷人的约定，为跨群体照顾缺乏者的实际见证。",
+      "pendingReferenceIndices": [
+        32
+      ],
+      "originalSources": [
+        {
+          "pendingReferenceIndex": 32,
+          "normalizedReference": {
+            "book": "GAL",
+            "start": [
+              2,
+              10
+            ],
+            "end": [
+              2,
+              10
+            ]
+          },
+          "provenance": {
+            "id": "nave:p-p1057.2:p-p1069:57",
+            "reviewFile": "nave-a4-part1",
+            "referenceIndex": 0
+          },
+          "sourceReference": {
+            "text": "Ga \n2:10",
+            "id": "p-p1069.58",
+            "passage": "Ga 2:10",
+            "parsed": "|Gal|2|10|0|0",
+            "osisRef": "Bible:Gal.2.10",
+            "normalized": {
+              "book": "GAL",
+              "start": [
+                2,
+                10
+              ],
+              "end": null,
+              "kind": "verse",
+              "status": "valid"
+            }
+          },
+          "originalPendingReason": "pending_topic_decision"
+        }
+      ],
+      "reusedExistingPassage": false,
+      "existingApprovedTopics": [],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15216,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "EPH.4.28-28",
+      "topic": "generosity",
+      "reference": {
+        "book": "EPH",
+        "start": [
+          4,
+          28
+        ],
+        "end": [
+          4,
+          28
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用工作主题已审完整经文，将停止偷窃、诚实劳动及与缺乏者分享相连；与工作主题共享同一独立段落。",
+      "pendingReferenceIndices": [
+        33
+      ],
+      "originalSources": [
+        {
+          "pendingReferenceIndex": 33,
+          "normalizedReference": {
+            "book": "EPH",
+            "start": [
+              4,
+              28
+            ],
+            "end": [
+              4,
+              28
+            ]
+          },
+          "provenance": {
+            "id": "nave:p-p1057.2:p-p1069:59",
+            "reviewFile": "nave-a4-part1",
+            "referenceIndex": 0
+          },
+          "sourceReference": {
+            "text": "Eph 4:28",
+            "id": "p-p1069.60",
+            "passage": "Eph 4:28",
+            "parsed": "|Eph|4|28|0|0",
+            "osisRef": "Bible:Eph.4.28",
+            "normalized": {
+              "book": "EPH",
+              "start": [
+                4,
+                28
+              ],
+              "end": null,
+              "kind": "verse",
+              "status": "valid"
+            }
+          },
+          "originalPendingReason": "pending_topic_decision"
+        }
+      ],
+      "reusedExistingPassage": true,
+      "existingApprovedTopics": [
+        "work"
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15315,
+            "rowIndices": [
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "RUT.2.14-16",
+      "topic": "generosity",
+      "reference": {
+        "book": "RUT",
+        "start": [
+          2,
+          14
+        ],
+        "end": [
+          2,
+          16
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留波阿斯邀请路得同席、允许拾麦穗及主动留出麦穗的连贯叙事，同时要求不羞辱、叱吓她，体现有尊严的慷慨。",
+      "pendingReferenceIndices": [
+        34
+      ],
+      "originalSources": [
+        {
+          "pendingReferenceIndex": 34,
+          "normalizedReference": {
+            "book": "RUT",
+            "start": [
+              2,
+              14
+            ],
+            "end": [
+              2,
+              16
+            ]
+          },
+          "provenance": {
+            "id": "nave:p-p1057.2:p-p1084:0",
+            "reviewFile": "nave-a4-part1",
+            "referenceIndex": 0
+          },
+          "sourceReference": {
+            "text": "Ru 2:14-16",
+            "id": "p-p1084.1",
+            "passage": "Ru 2:14-16",
+            "parsed": "|Ruth|2|14|2|16",
+            "osisRef": "Bible:Ruth.2.14-Ruth.2.16",
+            "normalized": {
+              "book": "RUT",
+              "start": [
+                2,
+                14
+              ],
+              "end": [
+                2,
+                16
+              ],
+              "kind": "verse_range",
+              "status": "valid"
+            }
+          },
+          "originalPendingReason": "pending_topic_decision"
+        }
+      ],
+      "reusedExistingPassage": false,
+      "existingApprovedTopics": [],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 3849,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 3850,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ACT.11.27-30",
+      "topic": "generosity",
+      "reference": {
+        "book": "ACT",
+        "start": [
+          11,
+          27
+        ],
+        "end": [
+          11,
+          30
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留饥荒预告、安提阿门徒按各人力量捐助及实际送交救济款的完整历史叙事，强调自愿按所能帮助有需要者。",
+      "pendingReferenceIndices": [
+        35
+      ],
+      "originalSources": [
+        {
+          "pendingReferenceIndex": 35,
+          "normalizedReference": {
+            "book": "ACT",
+            "start": [
+              11,
+              29
+            ],
+            "end": [
+              11,
+              29
+            ]
+          },
+          "provenance": {
+            "id": "nave:p-p1057.2:p-p1093:1",
+            "reviewFile": "nave-a4-part1",
+            "referenceIndex": 0
+          },
+          "sourceReference": {
+            "text": "11:29",
+            "passage": "Ac 11:29",
+            "id": "p-p1093.2",
+            "parsed": "|Acts|11|29|0|0",
+            "osisRef": "Bible:Acts.11.29",
+            "normalized": {
+              "book": "ACT",
+              "start": [
+                11,
+                29
+              ],
+              "end": null,
+              "kind": "verse",
+              "status": "valid"
+            }
+          },
+          "originalPendingReason": "pending_topic_decision"
+        }
+      ],
+      "reusedExistingPassage": false,
+      "existingApprovedTopics": [],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14345,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 14346,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ROM.15.25-27",
+      "topic": "generosity",
+      "reference": {
+        "book": "ROM",
+        "start": [
+          15,
+          25
+        ],
+        "end": [
+          15,
+          27
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留赴耶路撒冷供给圣徒的目的、各教会乐意筹款慷慨照顾贫困者与跨地区互相补足的书信理由。",
+      "pendingReferenceIndices": [
+        36
+      ],
+      "originalSources": [
+        {
+          "pendingReferenceIndex": 36,
+          "normalizedReference": {
+            "book": "ROM",
+            "start": [
+              15,
+              26
+            ],
+            "end": [
+              15,
+              26
+            ]
+          },
+          "provenance": {
+            "id": "nave:p-p1057.2:p-p1093:3",
+            "reviewFile": "nave-a4-part1",
+            "referenceIndex": 0
+          },
+          "sourceReference": {
+            "text": "26",
+            "passage": "Ro 15:26",
+            "id": "p-p1093.4",
+            "parsed": "|Rom|15|26|0|0",
+            "osisRef": "Bible:Rom.15.26",
+            "normalized": {
+              "book": "ROM",
+              "start": [
+                15,
+                26
+              ],
+              "end": null,
+              "kind": "verse",
+              "status": "valid"
+            }
+          },
+          "originalPendingReason": "pending_topic_decision"
+        }
+      ],
+      "reusedExistingPassage": false,
+      "existingApprovedTopics": [],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14842,
+            "rowIndices": [
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 14843,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2CO.8.1-15",
+      "topic": "generosity",
+      "reference": {
+        "book": "2CO",
+        "start": [
+          8,
+          1
+        ],
+        "end": [
+          8,
+          15
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留马其顿教会在患难中甘心捐助的见证，并完整保留其后保罗明确不是强制命令、按人所有而非所无给予、避免让一方受累并彼此均平的解释；不孤立过了力量一句要求读者超出能力捐献。",
+      "pendingReferenceIndices": [
+        37
+      ],
+      "originalSources": [
+        {
+          "pendingReferenceIndex": 37,
+          "normalizedReference": {
+            "book": "2CO",
+            "start": [
+              8,
+              1
+            ],
+            "end": [
+              8,
+              4
+            ]
+          },
+          "provenance": {
+            "id": "nave:p-p1057.2:p-p1093:4",
+            "reviewFile": "nave-a4-part1",
+            "referenceIndex": 0
+          },
+          "sourceReference": {
+            "text": "2Co 8:1-4",
+            "id": "p-p1093.5",
+            "passage": "2Co 8:1-4",
+            "parsed": "|2Cor|8|1|8|4",
+            "osisRef": "Bible:2Cor.8.1-2Cor.8.4",
+            "normalized": {
+              "book": "2CO",
+              "start": [
+                8,
+                1
+              ],
+              "end": [
+                8,
+                4
+              ],
+              "kind": "verse_range",
+              "status": "valid"
+            }
+          },
+          "originalPendingReason": "pending_topic_decision"
+        }
+      ],
+      "reusedExistingPassage": false,
+      "existingApprovedTopics": [],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15131,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15132,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15133,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15134,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 15135,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15136,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15137,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15138,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "limitations": "本文件保存正式准入主题及审核成果，但不生成运行时主题数据库。仅1条平行引用暂缓，原始引用可追溯；两处主题来源为同一Nave父条目的选取子集。"
+}

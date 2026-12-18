@@ -1,0 +1,2810 @@
+{
+  "schemaVersion": 1,
+  "status": "reviewed_batch_not_runtime",
+  "sourceCommit": "169b15aafd7b81e1b921c83a0255f34ff50bbbd4",
+  "bibleBlobSha": "e141ecda73b9df7663d454e676223d609f24d6d7",
+  "indexBase": 0,
+  "reviewScope": "第二十二批：悲伤剩余21组、属灵成长15组及工作10组，共46组；完成943组全局候选的上下文审核。采用经原始USFM全量比对修复的中文底本，历史裁决修订另见 research/text-integrity/cmn-cu89s-topic-recheck-01.json。慷慨25条待主题准入的原始引用不计入本943组。",
+  "counts": {
+    "originalGroups": 46,
+    "overlapPairs": 0,
+    "approvedPassages": 34,
+    "reusedTopicRelations": 0,
+    "deferredGroups": 4,
+    "uniqueNewPassages": 25
+  },
+  "entries": [
+    {
+      "id": "PSA.10.1-11",
+      "topic": "sorrow",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          10,
+          1
+        ],
+        "end": [
+          10,
+          11
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用不公主题已审的哀诉诗段，保留诗人在受欺压者处境中追问神似乎沉默的真实感受；后半诗篇12–18节转向祈求及神看见困苦者。",
+      "originalGroupIndices": [
+        870
+      ],
+      "originalGroups": [
+        {
+          "index": 870,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              10,
+              1
+            ],
+            "end": [
+              10,
+              1
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:41",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7562,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7563,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7564,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7565,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7566,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 7567,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.13.1-6",
+      "topic": "sorrow",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          13,
+          1
+        ],
+        "end": [
+          13,
+          6
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留完整短诗，从多次追问、终日愁苦与求应允到倚靠慈爱和赞美，不只截取失望部分。",
+      "originalGroupIndices": [
+        871
+      ],
+      "originalGroups": [
+        {
+          "index": 871,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              13,
+              1
+            ],
+            "end": [
+              13,
+              4
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:43",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7579,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7580,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7581,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.25.16-21",
+      "topic": "sorrow",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          25,
+          16
+        ],
+        "end": [
+          25,
+          21
+        ]
+      },
+      "decision": "approved",
+      "reason": "从孤独困苦、愁苦、求赦免与敌意延伸至求保护及等候，区分诗人自省与他人恨恶，不将一切悲伤归咎个人过错。",
+      "originalGroupIndices": [
+        877
+      ],
+      "originalGroups": [
+        {
+          "index": 877,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              25,
+              16
+            ],
+            "end": [
+              25,
+              19
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:54",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7667,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 7668,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.30.4-5",
+      "topic": "sorrow",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          30,
+          4
+        ],
+        "end": [
+          30,
+          5
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留呼吁圣民称谢和诗人对恩典的见证；夜哭晨乐为诗篇表达，不许诺悲痛必在一夜消失。",
+      "originalGroupIndices": [
+        878
+      ],
+      "originalGroups": [
+        {
+          "index": 878,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              30,
+              5
+            ],
+            "end": [
+              30,
+              5
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-021:3",
+              "reviewFile": "clarke-03",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p485:0",
+              "reviewFile": "nave-a2-part2",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p534:24",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7696,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.31.9-16",
+      "topic": "sorrow",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          31,
+          9
+        ],
+        "end": [
+          31,
+          16
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用孤独主题已审段落，保留身体与心灵的疲惫、遭疏离和攻击，以及仍然倚靠并求慈爱的祷告。",
+      "originalGroupIndices": [
+        879
+      ],
+      "originalGroups": [
+        {
+          "index": 879,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              31,
+              9
+            ],
+            "end": [
+              31,
+              13
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p517:26",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7703,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7704,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7705,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 7706,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.38.1-10",
+      "topic": "sorrow",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          38,
+          1
+        ],
+        "end": [
+          38,
+          10
+        ]
+      },
+      "decision": "approved",
+      "reason": "原候选整篇诗分段；首先保留诗人在疾病和罪疚中的哀痛、心愿与叹息。个人悔罪语境不意味着他人的疾病或悲伤必由犯罪导致。",
+      "originalGroupIndices": [
+        880
+      ],
+      "originalGroups": [
+        {
+          "index": 880,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              38,
+              1
+            ],
+            "end": [
+              38,
+              22
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:69",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7771,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7772,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7773,
+            "rowIndices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 7774,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.38.11-17",
+      "topic": "sorrow",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          38,
+          11
+        ],
+        "end": [
+          38,
+          17
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留亲友疏远、敌意与哀痛中等候神的第二诗段；沉默是诗人的个人回应，非要求受害者放弃求助。",
+      "originalGroupIndices": [
+        880
+      ],
+      "originalGroups": [
+        {
+          "index": 880,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              38,
+              1
+            ],
+            "end": [
+              38,
+              22
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:69",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7774,
+            "rowIndices": [
+              2
+            ]
+          },
+          {
+            "cardId": 7775,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 7776,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7777,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.38.18-22",
+      "topic": "sorrow",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          38,
+          18
+        ],
+        "end": [
+          38,
+          22
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用逼迫主题已审结尾，保留认罪、无理敌意及祈求神不撇弃、快快帮助的祷告。",
+      "originalGroupIndices": [
+        880
+      ],
+      "originalGroups": [
+        {
+          "index": 880,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              38,
+              1
+            ],
+            "end": [
+              38,
+              22
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:69",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7777,
+            "rowIndices": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 7778,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.39.12-13",
+      "topic": "sorrow",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          39,
+          12
+        ],
+        "end": [
+          39,
+          13
+        ]
+      },
+      "decision": "approved",
+      "reason": "合并流泪呼求与盼望在离世前恢复力量的完整结尾，保留诗人生如寄居者的感受。",
+      "originalGroupIndices": [
+        881,
+        882
+      ],
+      "originalGroups": [
+        {
+          "index": 881,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              39,
+              12
+            ],
+            "end": [
+              39,
+              12
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:71",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 882,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              39,
+              13
+            ],
+            "end": [
+              39,
+              13
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:72",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7785,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.42.1-11",
+      "topic": "sorrow",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          42,
+          1
+        ],
+        "end": [
+          42,
+          11
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用灰心及疑惑主题完整诗篇，保留昼夜流泪、思念敬拜、遭讥诮及重复的仰望回应，不把自我劝勉解释为否认悲伤。",
+      "originalGroupIndices": [
+        883,
+        884,
+        885,
+        886
+      ],
+      "originalGroups": [
+        {
+          "index": 883,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              42,
+              3
+            ],
+            "end": [
+              42,
+              3
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:9",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 884,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              42,
+              6
+            ],
+            "end": [
+              42,
+              6
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p517:30",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 885,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              42,
+              7
+            ],
+            "end": [
+              42,
+              7
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p478:1",
+              "reviewFile": "nave-a2-part2",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p517:31",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 886,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              42,
+              10
+            ],
+            "end": [
+              42,
+              10
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:10",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7800,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 7801,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 7802,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 7803,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7804,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 7805,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7806,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.43.1-5",
+      "topic": "sorrow",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          43,
+          1
+        ],
+        "end": [
+          43,
+          5
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留完整诗篇，承接42篇的忧闷与重复副歌，包含求公义、引导和重新敬拜的祷告；仍保留独立诗篇编号。",
+      "originalGroupIndices": [
+        887
+      ],
+      "originalGroups": [
+        {
+          "index": 887,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              43,
+              1
+            ],
+            "end": [
+              43,
+              5
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:76",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7807,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7808,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7809,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.77.1-12",
+      "topic": "sorrow",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          77,
+          1
+        ],
+        "end": [
+          77,
+          12
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用灰心、疑惑和祷告主题完整段落，诚实承认夜间不安、难以受安慰及对慈爱的疑问，并保留回顾神作为的转折。",
+      "originalGroupIndices": [
+        891,
+        892
+      ],
+      "originalGroups": [
+        {
+          "index": 891,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              77,
+              2
+            ],
+            "end": [
+              77,
+              4
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p517:37",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 892,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              77,
+              7
+            ],
+            "end": [
+              77,
+              9
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:108",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8043,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 8044,
+            "rowIndices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 8045,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 8046,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 8047,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.102.3-12",
+      "topic": "sorrow",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          102,
+          3
+        ],
+        "end": [
+          102,
+          12
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留诗人衰弱、失眠、孤独和流泪的完整哀诉，补入第12节神永存的转折；这是历史祷告中的自述，不把疾病或悲伤解释为必然受惩罚。",
+      "originalGroupIndices": [
+        898
+      ],
+      "originalGroups": [
+        {
+          "index": 898,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              102,
+              3
+            ],
+            "end": [
+              102,
+              11
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p517:43",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8224,
+            "rowIndices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 8225,
+            "rowIndices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 8226,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 8227,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.116.3-9",
+      "topic": "sorrow",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          116,
+          3
+        ],
+        "end": [
+          116,
+          9
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用疾病与祷告主题已有诗段，保留困苦、呼救、蒙救后的感恩；不承诺所有悲伤立即解决。",
+      "originalGroupIndices": [
+        899
+      ],
+      "originalGroups": [
+        {
+          "index": 899,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              116,
+              3
+            ],
+            "end": [
+              116,
+              3
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p517:49",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8341,
+            "rowIndices": [
+              2
+            ]
+          },
+          {
+            "cardId": 8342,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 8343,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 8344,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.119.25-32",
+      "topic": "sorrow",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          119,
+          25
+        ],
+        "end": [
+          119,
+          32
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留完整八节诗段，愁苦中求坚立、理解神的话、选择忠信并继续遵行，允许真实表达内心困难。",
+      "originalGroupIndices": [
+        900
+      ],
+      "originalGroups": [
+        {
+          "index": 900,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              119,
+              28
+            ],
+            "end": [
+              119,
+              28
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:132",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8370,
+            "rowIndices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 8371,
+            "rowIndices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ROM.12.15-16",
+      "topic": "sorrow",
+      "reference": {
+        "book": "ROM",
+        "start": [
+          12,
+          15
+        ],
+        "end": [
+          12,
+          16
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留与喜乐者同喜、与哀哭者同哭及谦卑同心的劝勉，强调陪伴而不是评价对方的悲伤；不将仇敌段落的其他指令硬性附加于丧亲者。",
+      "originalGroupIndices": [
+        904
+      ],
+      "originalGroups": [
+        {
+          "index": 904,
+          "reference": {
+            "book": "ROM",
+            "start": [
+              12,
+              15
+            ],
+            "end": [
+              12,
+              15
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:135",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14807,
+            "rowIndices": [
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "RUT.1.19-22",
+      "topic": "sorrow",
+      "reference": {
+        "book": "RUT",
+        "start": [
+          1,
+          19
+        ],
+        "end": [
+          1,
+          22
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用丧亲主题已审完整段落，保留拿俄米归回时对邻人的悲痛表达和路得同行；拿俄米的话是人物在具体丧亲中的哀诉。",
+      "originalGroupIndices": [
+        905,
+        906
+      ],
+      "originalGroups": [
+        {
+          "index": 905,
+          "reference": {
+            "book": "RUT",
+            "start": [
+              1,
+              20
+            ],
+            "end": [
+              1,
+              20
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p540:4",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 906,
+          "reference": {
+            "book": "RUT",
+            "start": [
+              1,
+              21
+            ],
+            "end": [
+              1,
+              21
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p540:5",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 3838,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 3839,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 3840,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2CO.4.16-18",
+      "topic": "spiritual-growth",
+      "reference": {
+        "book": "2CO",
+        "start": [
+          4,
+          16
+        ],
+        "end": [
+          4,
+          18
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用患难主题已审使徒书信段落，保留外体衰败、内心更新与永恒盼望的完整对照，不贬低他人正在经历的苦痛。",
+      "originalGroupIndices": [
+        907
+      ],
+      "originalGroups": [
+        {
+          "index": 907,
+          "reference": {
+            "book": "2CO",
+            "start": [
+              4,
+              16
+            ],
+            "end": [
+              4,
+              17
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-073:11",
+              "reviewFile": "clarke-03",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15100,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15101,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JHN.15.1-8",
+      "topic": "spiritual-growth",
+      "reference": {
+        "book": "JHN",
+        "start": [
+          15,
+          1
+        ],
+        "end": [
+          15,
+          8
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留真葡萄树及枝子的完整比喻，结果与常在基督里面相连，不把修剪比喻解释为人有权伤害他人使其成长。",
+      "originalGroupIndices": [
+        914
+      ],
+      "originalGroups": [
+        {
+          "index": 914,
+          "reference": {
+            "book": "JHN",
+            "start": [
+              15,
+              2
+            ],
+            "end": [
+              15,
+              2
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p537:42",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14028,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 14029,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 14030,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 14031,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JOB.23.8-12",
+      "topic": "spiritual-growth",
+      "reference": {
+        "book": "JOB",
+        "start": [
+          23,
+          8
+        ],
+        "end": [
+          23,
+          12
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用患难主题已审段落，约伯虽寻不见神仍信靠神知道其道路、持守神话语；不将个人受试炼的表达泛化为每种创伤的必然解释。",
+      "originalGroupIndices": [
+        915
+      ],
+      "originalGroups": [
+        {
+          "index": 915,
+          "reference": {
+            "book": "JOB",
+            "start": [
+              23,
+              10
+            ],
+            "end": [
+              23,
+              10
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p523:10",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7341,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 7342,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "LAM.3.25-36",
+      "topic": "spiritual-growth",
+      "reference": {
+        "book": "LAM",
+        "start": [
+          3,
+          25
+        ],
+        "end": [
+          3,
+          36
+        ]
+      },
+      "decision": "deferred",
+      "reason": "保留原候选27–28节及前后盼望、负轭、受凌辱、神怜悯与不认可屈枉人的完整历史哀歌语境。短卡抽取负轭或独坐容易被误作要求人忍受虐待；该主题暂不另建，安慰与患难已有3:31–36批准段落。",
+      "originalGroupIndices": [
+        916,
+        917
+      ],
+      "originalGroups": [
+        {
+          "index": 916,
+          "reference": {
+            "book": "LAM",
+            "start": [
+              3,
+              27
+            ],
+            "end": [
+              3,
+              27
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p523:26",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 917,
+          "reference": {
+            "book": "LAM",
+            "start": [
+              3,
+              28
+            ],
+            "end": [
+              3,
+              28
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p523:27",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 10757,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 10758,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 10759,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 10760,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "LUK.22.39-46",
+      "topic": "spiritual-growth",
+      "reference": {
+        "book": "LUK",
+        "start": [
+          22,
+          39
+        ],
+        "end": [
+          22,
+          46
+        ]
+      },
+      "decision": "deferred",
+      "reason": "完整保留路加独立记载，悲伤主题已批准该段；属灵成长主题采用马太记录的三次交托和警醒祷告，暂缓重复平行段落。",
+      "originalGroupIndices": [
+        918
+      ],
+      "originalGroups": [
+        {
+          "index": 918,
+          "reference": {
+            "book": "LUK",
+            "start": [
+              22,
+              42
+            ],
+            "end": [
+              22,
+              42
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:202",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 13690,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 13691,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 13692,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MAT.26.36-44",
+      "topic": "spiritual-growth",
+      "reference": {
+        "book": "MAT",
+        "start": [
+          26,
+          36
+        ],
+        "end": [
+          26,
+          44
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留耶稣向父真实表达忧伤、交托旨意、提醒门徒警醒与第三次祷告的完整叙事；以此为本主题的主要客西马尼段落，不把顺服用来迫使人接受伤害。",
+      "originalGroupIndices": [
+        919,
+        920,
+        921
+      ],
+      "originalGroups": [
+        {
+          "index": 919,
+          "reference": {
+            "book": "MAT",
+            "start": [
+              26,
+              39
+            ],
+            "end": [
+              26,
+              39
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:195",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 920,
+          "reference": {
+            "book": "MAT",
+            "start": [
+              26,
+              42
+            ],
+            "end": [
+              26,
+              42
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:196",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 921,
+          "reference": {
+            "book": "MAT",
+            "start": [
+              26,
+              44
+            ],
+            "end": [
+              26,
+              44
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:197",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 12867,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 12868,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 12869,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 12870,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MRK.14.32-42",
+      "topic": "spiritual-growth",
+      "reference": {
+        "book": "MRK",
+        "start": [
+          14,
+          32
+        ],
+        "end": [
+          14,
+          42
+        ]
+      },
+      "decision": "deferred",
+      "reason": "保留马可的阿爸称呼、交托及三次返回门徒的独立叙事与来源；与本主题已选马太同一事件，暂缓重复。",
+      "originalGroupIndices": [
+        922
+      ],
+      "originalGroups": [
+        {
+          "index": 922,
+          "reference": {
+            "book": "MRK",
+            "start": [
+              14,
+              36
+            ],
+            "end": [
+              14,
+              36
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:199",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 13173,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 13174,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 13175,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 13176,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 13177,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PHP.1.19-26",
+      "topic": "spiritual-growth",
+      "reference": {
+        "book": "PHP",
+        "start": [
+          1,
+          19
+        ],
+        "end": [
+          1,
+          26
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留保罗身处捆锁、借信徒祷告与基督之灵得到帮助，以及继续活着服事他人、使信徒长进喜乐的书信语境，不孤立生死言辞。",
+      "originalGroupIndices": [
+        923
+      ],
+      "originalGroups": [
+        {
+          "index": 923,
+          "reference": {
+            "book": "PHP",
+            "start": [
+              1,
+              19
+            ],
+            "end": [
+              1,
+              19
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-073:14",
+              "reviewFile": "clarke-03",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15348,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 15349,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15350,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 15351,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PRO.3.11-12",
+      "topic": "spiritual-growth",
+      "reference": {
+        "book": "PRO",
+        "start": [
+          3,
+          11
+        ],
+        "end": [
+          3,
+          12
+        ]
+      },
+      "decision": "approved",
+      "reason": "合并接受神管教与父亲责备的智慧文学比喻，不将其用于正当化虐待或把所有苦难当作神的责罚。",
+      "originalGroupIndices": [
+        924,
+        925
+      ],
+      "originalGroups": [
+        {
+          "index": 924,
+          "reference": {
+            "book": "PRO",
+            "start": [
+              3,
+              11
+            ],
+            "end": [
+              3,
+              11
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p517:53",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p523:13",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 925,
+          "reference": {
+            "book": "PRO",
+            "start": [
+              3,
+              12
+            ],
+            "end": [
+              3,
+              12
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-073:2",
+              "reviewFile": "clarke-03",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p489:2",
+              "reviewFile": "nave-a2-part2",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p517:54",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p523:14",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8563,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PRO.17.3-3",
+      "topic": "spiritual-growth",
+      "reference": {
+        "book": "PRO",
+        "start": [
+          17,
+          3
+        ],
+        "end": [
+          17,
+          3
+        ]
+      },
+      "decision": "approved",
+      "reason": "独立智慧格言，以炼金银类比神察验人心；不视为人为伤害、强迫或苦难具有必然益处的授权。",
+      "originalGroupIndices": [
+        926
+      ],
+      "originalGroups": [
+        {
+          "index": 926,
+          "reference": {
+            "book": "PRO",
+            "start": [
+              17,
+              3
+            ],
+            "end": [
+              17,
+              3
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p517:61",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8682,
+            "rowIndices": [
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "REV.3.14-22",
+      "topic": "spiritual-growth",
+      "reference": {
+        "book": "REV",
+        "start": [
+          3,
+          14
+        ],
+        "end": [
+          3,
+          22
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留写给老底嘉教会的完整劝诫，包括自满、不冷不热、悔改、重新相交与应许；不把对教会的管教抽离为普遍苦难解释。",
+      "originalGroupIndices": [
+        932
+      ],
+      "originalGroups": [
+        {
+          "index": 932,
+          "reference": {
+            "book": "REV",
+            "start": [
+              3,
+              19
+            ],
+            "end": [
+              3,
+              19
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p489:6",
+              "reviewFile": "nave-a2-part2",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p517:90",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p540:53",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 16050,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 16051,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 16052,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 16053,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 16054,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "1TH.4.9-12",
+      "topic": "work",
+      "reference": {
+        "book": "1TH",
+        "start": [
+          4,
+          9
+        ],
+        "end": [
+          4,
+          12
+        ]
+      },
+      "decision": "approved",
+      "reason": "在弟兄相爱与更加勉励的书信语境中合并安静生活、亲手做工及对外行事端正的劝勉，不将工作能力同人的尊严划等号。",
+      "originalGroupIndices": [
+        933,
+        934
+      ],
+      "originalGroups": [
+        {
+          "index": 933,
+          "reference": {
+            "book": "1TH",
+            "start": [
+              4,
+              11
+            ],
+            "end": [
+              4,
+              11
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:l-p10.2:l-p11:16",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 934,
+          "reference": {
+            "book": "1TH",
+            "start": [
+              4,
+              12
+            ],
+            "end": [
+              4,
+              12
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:l-p10.2:l-p11:17",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15465,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15466,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2TH.3.7-13",
+      "topic": "work",
+      "reference": {
+        "book": "2TH",
+        "start": [
+          3,
+          7
+        ],
+        "end": [
+          3,
+          13
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留使徒劳动榜样、不肯工作者的具体处境和不停止行善的结尾。区分不愿做工与因疾病、残障、失业或照护责任不能做工；不以此拒绝有需要者粮食。",
+      "originalGroupIndices": [
+        935
+      ],
+      "originalGroups": [
+        {
+          "index": 935,
+          "reference": {
+            "book": "2TH",
+            "start": [
+              3,
+              7
+            ],
+            "end": [
+              3,
+              13
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:l-p10.2:l-p11:18",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15499,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 15500,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 15501,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ECC.5.10-12",
+      "topic": "work",
+      "reference": {
+        "book": "ECC",
+        "start": [
+          5,
+          10
+        ],
+        "end": [
+          5,
+          12
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留对贪爱财富、不知足与劳碌者安睡的智慧反思，不作所有劳动者生活必轻松的保证。",
+      "originalGroupIndices": [
+        936
+      ],
+      "originalGroups": [
+        {
+          "index": 936,
+          "reference": {
+            "book": "ECC",
+            "start": [
+              5,
+              12
+            ],
+            "end": [
+              5,
+              12
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:l-p10.2:l-p11:8",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8874,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 8875,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 8876,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "EPH.4.28-28",
+      "topic": "work",
+      "reference": {
+        "book": "EPH",
+        "start": [
+          4,
+          28
+        ],
+        "end": [
+          4,
+          28
+        ]
+      },
+      "decision": "approved",
+      "reason": "独立劝勉，停止偷窃、诚实劳力并分享给缺乏者；工作不仅为个人所得，也关联实际帮助他人。",
+      "originalGroupIndices": [
+        937
+      ],
+      "originalGroups": [
+        {
+          "index": 937,
+          "reference": {
+            "book": "EPH",
+            "start": [
+              4,
+              28
+            ],
+            "end": [
+              4,
+              28
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:l-p10.2:l-p11:15",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15315,
+            "rowIndices": [
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "EXO.20.8-11",
+      "topic": "work",
+      "reference": {
+        "book": "EXO",
+        "start": [
+          20,
+          8
+        ],
+        "end": [
+          20,
+          11
+        ]
+      },
+      "decision": "approved",
+      "reason": "补足记念安息日的开篇，保留劳动与安息、家人仆婢牲畜及寄居者共同休息和创造叙事依据；属于以色列安息日律例语境，不作统一现代工时规定。",
+      "originalGroupIndices": [
+        938
+      ],
+      "originalGroups": [
+        {
+          "index": 938,
+          "reference": {
+            "book": "EXO",
+            "start": [
+              20,
+              9
+            ],
+            "end": [
+              20,
+              11
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:l-p10.2:l-p11:1",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 1081,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 1082,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "EXO.23.12-12",
+      "topic": "work",
+      "reference": {
+        "book": "EXO",
+        "start": [
+          23,
+          12
+        ],
+        "end": [
+          23,
+          12
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留独立安息律例，突出劳作者、牲畜、婢女儿子和寄居者享有休息，区分与出埃及记20章创造依据的重点。",
+      "originalGroupIndices": [
+        939
+      ],
+      "originalGroups": [
+        {
+          "index": 939,
+          "reference": {
+            "book": "EXO",
+            "start": [
+              23,
+              12
+            ],
+            "end": [
+              23,
+              12
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:l-p10.2:l-p11:2",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 1139,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "EXO.34.21-21",
+      "topic": "work",
+      "reference": {
+        "book": "EXO",
+        "start": [
+          34,
+          21
+        ],
+        "end": [
+          34,
+          21
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留独立安息律例的季节性劳动重点：即使耕种收割时也安息。与前两处互补，不把古代条例直接当作现代雇佣法规。",
+      "originalGroupIndices": [
+        940
+      ],
+      "originalGroups": [
+        {
+          "index": 940,
+          "reference": {
+            "book": "EXO",
+            "start": [
+              34,
+              21
+            ],
+            "end": [
+              34,
+              21
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:l-p10.2:l-p11:3",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 1316,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "GEN.3.17-19",
+      "topic": "work",
+      "reference": {
+        "book": "GEN",
+        "start": [
+          3,
+          17
+        ],
+        "end": [
+          3,
+          19
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留伊甸园叙事中地受咒诅、劳苦取食与归土的具体对应；不将劳动本身视为咒诅，也不将现实困苦归责给个人。",
+      "originalGroupIndices": [
+        941
+      ],
+      "originalGroups": [
+        {
+          "index": 941,
+          "reference": {
+            "book": "GEN",
+            "start": [
+              3,
+              19
+            ],
+            "end": [
+              3,
+              19
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:l-p10.2:l-p11:0",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 36,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 37,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "LUK.10.5-9",
+      "topic": "work",
+      "reference": {
+        "book": "LUK",
+        "start": [
+          10,
+          5
+        ],
+        "end": [
+          10,
+          9
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留耶稣差遣门徒、愿接待家庭平安、工人应得工价及服事内容的完整语境；不把这段特定差遣当成现实工资法规。",
+      "originalGroupIndices": [
+        942
+      ],
+      "originalGroups": [
+        {
+          "index": 942,
+          "reference": {
+            "book": "LUK",
+            "start": [
+              10,
+              7
+            ],
+            "end": [
+              10,
+              7
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:l-p10.2:l-p11:12",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 13449,
+            "rowIndices": [
+              2
+            ]
+          },
+          {
+            "cardId": 13450,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 13451,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

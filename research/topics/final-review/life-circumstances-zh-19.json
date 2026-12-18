@@ -1,0 +1,2565 @@
+{
+  "schemaVersion": 1,
+  "status": "reviewed_batch_not_runtime",
+  "sourceCommit": "6aac348d1b4b556c0cc776d7138513e248c47a64",
+  "bibleBlobSha": "1bcc9a9a6b76061ad5052bc5849900b8af442a4d",
+  "indexBase": 0,
+  "reviewScope": "第十九批：忍耐与贫穷44组尚未审核候选（714–767，排除此前已审10组）；承接主分支第十八轮",
+  "counts": {
+    "originalGroups": 44,
+    "overlapPairs": 0,
+    "approvedPassages": 35,
+    "reusedTopicRelations": 0,
+    "deferredGroups": 3,
+    "uniqueNewPassages": 24
+  },
+  "entries": [
+    {
+      "id": "1PE.1.6-7",
+      "topic": "perseverance",
+      "reference": {
+        "book": "1PE",
+        "start": [
+          1,
+          6
+        ],
+        "end": [
+          1,
+          7
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用已批准的患难、灰心主题段落，合并试炼、忧愁及信心经受考验的论述；不否认真实痛苦。",
+      "originalGroupIndices": [
+        714,
+        715
+      ],
+      "originalGroups": [
+        {
+          "index": 714,
+          "reference": {
+            "book": "1PE",
+            "start": [
+              1,
+              6
+            ],
+            "end": [
+              1,
+              6
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p537:57",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 715,
+          "reference": {
+            "book": "1PE",
+            "start": [
+              1,
+              7
+            ],
+            "end": [
+              1,
+              7
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-073:19",
+              "reviewFile": "clarke-03",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p523:44",
+              "reviewFile": "nave-a2-part3",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p537:58",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15842,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 15843,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2CO.6.3-10",
+      "topic": "perseverance",
+      "reference": {
+        "book": "2CO",
+        "start": [
+          6,
+          3
+        ],
+        "end": [
+          6,
+          10
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用已有患难和逼迫主题完整段落，保留使徒在困乏、羞辱中以善行与爱心忠于职分的见证。",
+      "originalGroupIndices": [
+        716
+      ],
+      "originalGroups": [
+        {
+          "index": 716,
+          "reference": {
+            "book": "2CO",
+            "start": [
+              6,
+              4
+            ],
+            "end": [
+              6,
+              10
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p568:30",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15112,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 15113,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 15114,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2TI.2.1-7",
+      "topic": "perseverance",
+      "reference": {
+        "book": "2TI",
+        "start": [
+          2,
+          1
+        ],
+        "end": [
+          2,
+          7
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留在恩典中刚强、传承教导以及兵士、运动员、农夫的三个比喻，理解为忠心与耐力而非主动寻求伤害。",
+      "originalGroupIndices": [
+        717
+      ],
+      "originalGroups": [
+        {
+          "index": 717,
+          "reference": {
+            "book": "2TI",
+            "start": [
+              2,
+              3
+            ],
+            "end": [
+              2,
+              3
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p567:24",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15566,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 15567,
+            "rowIndices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "COL.1.9-12",
+      "topic": "perseverance",
+      "reference": {
+        "book": "COL",
+        "start": [
+          1,
+          9
+        ],
+        "end": [
+          1,
+          12
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留为信徒祈求属灵智慧、善行、忍耐宽容及感恩的完整祷告。",
+      "originalGroupIndices": [
+        718
+      ],
+      "originalGroups": [
+        {
+          "index": 718,
+          "reference": {
+            "book": "COL",
+            "start": [
+              1,
+              11
+            ],
+            "end": [
+              1,
+              11
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p567:21",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15392,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15393,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JAS.5.7-11",
+      "topic": "perseverance",
+      "reference": {
+        "book": "JAS",
+        "start": [
+          5,
+          7
+        ],
+        "end": [
+          5,
+          11
+        ]
+      },
+      "decision": "approved",
+      "reason": "合并农夫等待、互不埋怨、先知及约伯的忍耐榜样，并保留神的怜悯与慈悲。",
+      "originalGroupIndices": [
+        725,
+        726,
+        727
+      ],
+      "originalGroups": [
+        {
+          "index": 725,
+          "reference": {
+            "book": "JAS",
+            "start": [
+              5,
+              8
+            ],
+            "end": [
+              5,
+              8
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:165",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 726,
+          "reference": {
+            "book": "JAS",
+            "start": [
+              5,
+              10
+            ],
+            "end": [
+              5,
+              10
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:s-p2726.5:s-p2727:14",
+              "reviewFile": "nave-a2-part1",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p534:166",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:p-p516.2:p-p518:114",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 727,
+          "reference": {
+            "book": "JAS",
+            "start": [
+              5,
+              11
+            ],
+            "end": [
+              5,
+              11
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p486:1",
+              "reviewFile": "nave-a2-part2",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p568:33",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15832,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15833,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15834,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "LUK.21.12-19",
+      "topic": "perseverance",
+      "reference": {
+        "book": "LUK",
+        "start": [
+          21,
+          12
+        ],
+        "end": [
+          21,
+          19
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用逼迫主题既有完整教导，保留忍耐、作见证与可能受死的上下文，不把忍耐等同于身体必然免伤。",
+      "originalGroupIndices": [
+        728
+      ],
+      "originalGroups": [
+        {
+          "index": 728,
+          "reference": {
+            "book": "LUK",
+            "start": [
+              21,
+              19
+            ],
+            "end": [
+              21,
+              19
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p567:14",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 13663,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 13664,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 13665,
+            "rowIndices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "REV.2.1-5",
+      "topic": "perseverance",
+      "reference": {
+        "book": "REV",
+        "start": [
+          2,
+          1
+        ],
+        "end": [
+          2,
+          5
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留给以弗所教会的书信背景、忍耐劳苦的肯定及不可离弃起初爱心的提醒。",
+      "originalGroupIndices": [
+        729
+      ],
+      "originalGroups": [
+        {
+          "index": 729,
+          "reference": {
+            "book": "REV",
+            "start": [
+              2,
+              3
+            ],
+            "end": [
+              2,
+              3
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p518:125",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 16023,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 16024,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 16025,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ROM.12.9-13",
+      "topic": "perseverance",
+      "reference": {
+        "book": "ROM",
+        "start": [
+          12,
+          9
+        ],
+        "end": [
+          12,
+          13
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用爱邻舍主题既有段落，在真实相爱、服事及款待的语境中保留患难忍耐与恒切祷告。",
+      "originalGroupIndices": [
+        733
+      ],
+      "originalGroups": [
+        {
+          "index": 733,
+          "reference": {
+            "book": "ROM",
+            "start": [
+              12,
+              12
+            ],
+            "end": [
+              12,
+              12
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:134",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p567:18",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14806,
+            "rowIndices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 14807,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ECC.9.13-18",
+      "topic": "poverty",
+      "reference": {
+        "book": "ECC",
+        "start": [
+          9,
+          13
+        ],
+        "end": [
+          9,
+          18
+        ]
+      },
+      "decision": "approved",
+      "reason": "合并贫穷智慧人救城却被遗忘、智慧遭藐视的故事及反思；强调人的价值并非取决于财富。",
+      "originalGroupIndices": [
+        734,
+        735
+      ],
+      "originalGroups": [
+        {
+          "index": 734,
+          "reference": {
+            "book": "ECC",
+            "start": [
+              9,
+              15
+            ],
+            "end": [
+              9,
+              15
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1068:42",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 735,
+          "reference": {
+            "book": "ECC",
+            "start": [
+              9,
+              16
+            ],
+            "end": [
+              9,
+              16
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1068:43",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8923,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 8924,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 8925,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "HAB.3.17-19",
+      "topic": "poverty",
+      "reference": {
+        "book": "HAB",
+        "start": [
+          3,
+          17
+        ],
+        "end": [
+          3,
+          19
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留农业生计遭受重大损失时的信仰祷告，不将欢欣理解为否定现实短缺或停止求助。",
+      "originalGroupIndices": [
+        736
+      ],
+      "originalGroups": [
+        {
+          "index": 736,
+          "reference": {
+            "book": "HAB",
+            "start": [
+              3,
+              17
+            ],
+            "end": [
+              3,
+              18
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-026:8",
+              "reviewFile": "clarke-02",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 12202,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 12203,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ISA.25.4-4",
+      "topic": "poverty",
+      "reference": {
+        "book": "ISA",
+        "start": [
+          25,
+          4
+        ],
+        "end": [
+          25,
+          4
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用患难主题既有独立诗节，保留神作贫穷困乏者保障的意象。",
+      "originalGroupIndices": [
+        737
+      ],
+      "originalGroups": [
+        {
+          "index": 737,
+          "reference": {
+            "book": "ISA",
+            "start": [
+              25,
+              4
+            ],
+            "end": [
+              25,
+              4
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-022:16",
+              "reviewFile": "clarke-01",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:p-p1057.2:p-p1078:40",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 9271,
+            "rowIndices": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ISA.41.17-20",
+      "topic": "poverty",
+      "reference": {
+        "book": "ISA",
+        "start": [
+          41,
+          17
+        ],
+        "end": [
+          41,
+          20
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留缺水者的求助、旷野滋润与识别神作为的历史预言意象，避免把它视为即时物质保证。",
+      "originalGroupIndices": [
+        738
+      ],
+      "originalGroups": [
+        {
+          "index": 738,
+          "reference": {
+            "book": "ISA",
+            "start": [
+              41,
+              17
+            ],
+            "end": [
+              41,
+              17
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-026:4",
+              "reviewFile": "clarke-02",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:p-p1057.2:p-p1078:42",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 9483,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 9484,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JAS.1.9-11",
+      "topic": "poverty",
+      "reference": {
+        "book": "JAS",
+        "start": [
+          1,
+          9
+        ],
+        "end": [
+          1,
+          11
+        ]
+      },
+      "decision": "approved",
+      "reason": "合并卑微与富足两类信徒的反转教导，强调社会地位和财物并非持久价值。",
+      "originalGroupIndices": [
+        739,
+        740
+      ],
+      "originalGroups": [
+        {
+          "index": 739,
+          "reference": {
+            "book": "JAS",
+            "start": [
+              1,
+              9
+            ],
+            "end": [
+              1,
+              9
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-034:12",
+              "reviewFile": "clarke-02",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:p-p1057.2:p-p1068:56",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 740,
+          "reference": {
+            "book": "JAS",
+            "start": [
+              1,
+              10
+            ],
+            "end": [
+              1,
+              10
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1068:57",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15788,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JAS.2.4-9",
+      "topic": "poverty",
+      "reference": {
+        "book": "JAS",
+        "start": [
+          2,
+          4
+        ],
+        "end": [
+          2,
+          9
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用不公主题既有段落，强调不可按财富和外貌偏待、羞辱贫穷者，以及爱人如己。",
+      "originalGroupIndices": [
+        741
+      ],
+      "originalGroups": [
+        {
+          "index": 741,
+          "reference": {
+            "book": "JAS",
+            "start": [
+              2,
+              5
+            ],
+            "end": [
+              2,
+              5
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-034:13",
+              "reviewFile": "clarke-02",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:p-p1057.2:p-p1078:50",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15799,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 15800,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15801,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 15802,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JER.20.13-13",
+      "topic": "poverty",
+      "reference": {
+        "book": "JER",
+        "start": [
+          20,
+          13
+        ],
+        "end": [
+          20,
+          13
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留先知哀诉中的赞美转折，穷人的性命获搭救是诗歌见证而非给每一位困苦者的物质保证。",
+      "originalGroupIndices": [
+        742
+      ],
+      "originalGroups": [
+        {
+          "index": 742,
+          "reference": {
+            "book": "JER",
+            "start": [
+              20,
+              13
+            ],
+            "end": [
+              20,
+              13
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-034:9",
+              "reviewFile": "clarke-02",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 10127,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "LUK.6.20-21",
+      "topic": "poverty",
+      "reference": {
+        "book": "LUK",
+        "start": [
+          6,
+          20
+        ],
+        "end": [
+          6,
+          21
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留耶稣对贫穷、饥饿及哀哭者的祝福；尊重受众现实处境，不美化贫穷。",
+      "originalGroupIndices": [
+        743
+      ],
+      "originalGroups": [
+        {
+          "index": 743,
+          "reference": {
+            "book": "LUK",
+            "start": [
+              6,
+              20
+            ],
+            "end": [
+              6,
+              20
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1071:1",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 13345,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MAT.6.25-34",
+      "topic": "poverty",
+      "reference": {
+        "book": "MAT",
+        "start": [
+          6,
+          25
+        ],
+        "end": [
+          6,
+          34
+        ]
+      },
+      "decision": "deferred",
+      "reason": "原引文属于关于衣食忧虑的普遍教导，已在anxiety主题批准完整段落；未明确以贫穷为中心，暂缓新增贫穷主题关系。",
+      "originalGroupIndices": [
+        744
+      ],
+      "originalGroups": [
+        {
+          "index": 744,
+          "reference": {
+            "book": "MAT",
+            "start": [
+              6,
+              26
+            ],
+            "end": [
+              6,
+              26
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-004:5",
+              "reviewFile": "clarke-02",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 12517,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 12518,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 12519,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 12520,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 12521,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PRO.10.15-15",
+      "topic": "poverty",
+      "reference": {
+        "book": "PRO",
+        "start": [
+          10,
+          15
+        ],
+        "end": [
+          10,
+          15
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留财富对生活安全的现实影响这一对照格言；这是对社会境况的观察，不是对贫穷者的品德判决。",
+      "originalGroupIndices": [
+        745
+      ],
+      "originalGroups": [
+        {
+          "index": 745,
+          "reference": {
+            "book": "PRO",
+            "start": [
+              10,
+              15
+            ],
+            "end": [
+              10,
+              15
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1068:16",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8626,
+            "rowIndices": [
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PRO.13.7-7",
+      "topic": "poverty",
+      "reference": {
+        "book": "PRO",
+        "start": [
+          13,
+          7
+        ],
+        "end": [
+          13,
+          7
+        ]
+      },
+      "decision": "deferred",
+      "reason": "主要辨析表面装作贫富与实际财物的差异，并非关于贫穷者的处境、尊严或帮助，暂缓本主题关联。",
+      "originalGroupIndices": [
+        746
+      ],
+      "originalGroups": [
+        {
+          "index": 746,
+          "reference": {
+            "book": "PRO",
+            "start": [
+              13,
+              7
+            ],
+            "end": [
+              13,
+              7
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1068:17",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8649,
+            "rowIndices": [
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PRO.14.20-21",
+      "topic": "poverty",
+      "reference": {
+        "book": "PRO",
+        "start": [
+          14,
+          20
+        ],
+        "end": [
+          14,
+          21
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留贫穷引起社会排斥的观察及随后的道德纠正，强调不可藐视邻舍、应怜悯贫穷者。",
+      "originalGroupIndices": [
+        747
+      ],
+      "originalGroups": [
+        {
+          "index": 747,
+          "reference": {
+            "book": "PRO",
+            "start": [
+              14,
+              20
+            ],
+            "end": [
+              14,
+              20
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1068:20",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8659,
+            "rowIndices": [
+              3
+            ]
+          },
+          {
+            "cardId": 8660,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PRO.19.4-4",
+      "topic": "poverty",
+      "reference": {
+        "book": "PRO",
+        "start": [
+          19,
+          4
+        ],
+        "end": [
+          19,
+          4
+        ]
+      },
+      "decision": "deferred",
+      "reason": "与同章19:7及本轮PRO.14.20-21高度相似，保留原始引文及映射；优先采用带有道德纠正或家庭处境的较完整段落。",
+      "originalGroupIndices": [
+        748
+      ],
+      "originalGroups": [
+        {
+          "index": 748,
+          "reference": {
+            "book": "PRO",
+            "start": [
+              19,
+              4
+            ],
+            "end": [
+              19,
+              4
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1068:25",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8697,
+            "rowIndices": [
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PRO.19.7-7",
+      "topic": "poverty",
+      "reference": {
+        "book": "PRO",
+        "start": [
+          19,
+          7
+        ],
+        "end": [
+          19,
+          7
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留贫穷可能导致家人和朋友疏远的社会观察；不把他人拒绝看成贫穷者应受的对待。",
+      "originalGroupIndices": [
+        749
+      ],
+      "originalGroups": [
+        {
+          "index": 749,
+          "reference": {
+            "book": "PRO",
+            "start": [
+              19,
+              7
+            ],
+            "end": [
+              19,
+              7
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1068:26",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8698,
+            "rowIndices": [
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PRO.22.1-2",
+      "topic": "poverty",
+      "reference": {
+        "book": "PRO",
+        "start": [
+          22,
+          1
+        ],
+        "end": [
+          22,
+          2
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留美名胜于财物及贫富皆由神所造的教导，突出不因财富而改变人的尊严。",
+      "originalGroupIndices": [
+        750
+      ],
+      "originalGroups": [
+        {
+          "index": 750,
+          "reference": {
+            "book": "PRO",
+            "start": [
+              22,
+              2
+            ],
+            "end": [
+              22,
+              2
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1068:31",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8723,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PRO.28.11-11",
+      "topic": "poverty",
+      "reference": {
+        "book": "PRO",
+        "start": [
+          28,
+          11
+        ],
+        "end": [
+          28,
+          11
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留财富与智慧并不等同的独立对照格言，避免按经济地位判断一个人的能力。",
+      "originalGroupIndices": [
+        751
+      ],
+      "originalGroups": [
+        {
+          "index": 751,
+          "reference": {
+            "book": "PRO",
+            "start": [
+              28,
+              11
+            ],
+            "end": [
+              28,
+              11
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1068:36",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8793,
+            "rowIndices": [
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.9.18-18",
+      "topic": "poverty",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          9,
+          18
+        ],
+        "end": [
+          9,
+          18
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留穷乏者不被遗忘的诗歌盼望，不把盼望解释为指定时间的经济改善保证。",
+      "originalGroupIndices": [
+        752
+      ],
+      "originalGroups": [
+        {
+          "index": 752,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              9,
+              18
+            ],
+            "end": [
+              9,
+              18
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-034:0",
+              "reviewFile": "clarke-02",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:p-p1057.2:p-p1078:9",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7560,
+            "rowIndices": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.12.1-8",
+      "topic": "poverty",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          12,
+          1
+        ],
+        "end": [
+          12,
+          8
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用不公主题既有完整诗篇，保留受压迫者的叹息和神公正言语的对照。",
+      "originalGroupIndices": [
+        753
+      ],
+      "originalGroups": [
+        {
+          "index": 753,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              12,
+              5
+            ],
+            "end": [
+              12,
+              5
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1078:11",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7575,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7576,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7577,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7578,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.14.4-7",
+      "topic": "poverty",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          14,
+          4
+        ],
+        "end": [
+          14,
+          7
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留百姓被欺压、困苦人被羞辱但仍有神作避难所的哀诉与群体盼望。",
+      "originalGroupIndices": [
+        754
+      ],
+      "originalGroups": [
+        {
+          "index": 754,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              14,
+              6
+            ],
+            "end": [
+              14,
+              6
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1078:12",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7585,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 7586,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7587,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.34.6-8",
+      "topic": "poverty",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          34,
+          6
+        ],
+        "end": [
+          34,
+          8
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留困苦诗人呼求获垂听及邀请人投靠神的见证，避免把诗人的经历变成无条件现世保证。",
+      "originalGroupIndices": [
+        755
+      ],
+      "originalGroups": [
+        {
+          "index": 755,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              34,
+              6
+            ],
+            "end": [
+              34,
+              6
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1078:13",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7727,
+            "rowIndices": [
+              2
+            ]
+          },
+          {
+            "cardId": 7728,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.35.9-10",
+      "topic": "poverty",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          35,
+          9
+        ],
+        "end": [
+          35,
+          10
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用不公主题的独立赞美段落，重点保留神救护困苦者脱离强者抢夺的见证。",
+      "originalGroupIndices": [
+        756
+      ],
+      "originalGroups": [
+        {
+          "index": 756,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              35,
+              10
+            ],
+            "end": [
+              35,
+              10
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1078:14",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7736,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.37.12-17",
+      "topic": "poverty",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          37,
+          12
+        ],
+        "end": [
+          37,
+          17
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用不公主题既有段落，保留穷乏者遭欺压、少有而正直胜于不义富余的对照。",
+      "originalGroupIndices": [
+        757
+      ],
+      "originalGroups": [
+        {
+          "index": 757,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              37,
+              16
+            ],
+            "end": [
+              37,
+              16
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1068:12",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7756,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7757,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7758,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.68.9-10",
+      "topic": "poverty",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          68,
+          9
+        ],
+        "end": [
+          68,
+          10
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留神以雨水坚固疲乏百姓及为困苦人预备恩惠的历史诗歌回顾。",
+      "originalGroupIndices": [
+        758
+      ],
+      "originalGroups": [
+        {
+          "index": 758,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              68,
+              10
+            ],
+            "end": [
+              68,
+              10
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-034:1",
+              "reviewFile": "clarke-02",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:p-p1057.2:p-p1078:15",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7964,
+            "rowIndices": [
+              2
+            ]
+          },
+          {
+            "cardId": 7965,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.69.32-34",
+      "topic": "poverty",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          69,
+          32
+        ],
+        "end": [
+          69,
+          34
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用患难和安慰主题既有段落，强调穷乏和被囚者的呼求不被藐视。",
+      "originalGroupIndices": [
+        759
+      ],
+      "originalGroups": [
+        {
+          "index": 759,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              69,
+              33
+            ],
+            "end": [
+              69,
+              33
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-034:2",
+              "reviewFile": "clarke-02",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:p-p1057.2:p-p1078:16",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7991,
+            "rowIndices": [
+              2
+            ]
+          },
+          {
+            "cardId": 7992,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 7993,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.102.16-22",
+      "topic": "poverty",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          102,
+          16
+        ],
+        "end": [
+          102,
+          22
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留重建锡安、垂听穷人及被囚者叹息的群体祷告，并使末尾目的句完整。",
+      "originalGroupIndices": [
+        761
+      ],
+      "originalGroups": [
+        {
+          "index": 761,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              102,
+              17
+            ],
+            "end": [
+              102,
+              17
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-034:6",
+              "reviewFile": "clarke-02",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8228,
+            "rowIndices": [
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 8229,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 8230,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.107.6-9",
+      "topic": "poverty",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          107,
+          6
+        ],
+        "end": [
+          107,
+          9
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留流离困苦者哀求、找到可居住之地并饱足的赞美段落，不把见证绝对化。",
+      "originalGroupIndices": [
+        762
+      ],
+      "originalGroups": [
+        {
+          "index": 762,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              107,
+              9
+            ],
+            "end": [
+              107,
+              9
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-026:7",
+              "reviewFile": "clarke-02",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:p-p1057.2:p-p1078:22",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8286,
+            "rowIndices": [
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 8287,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.107.39-43",
+      "topic": "poverty",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          107,
+          39
+        ],
+        "end": [
+          107,
+          43
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留因暴虐而降低与神帮助穷乏者的反转，以及默想慈爱的诗歌结尾。",
+      "originalGroupIndices": [
+        763
+      ],
+      "originalGroups": [
+        {
+          "index": 763,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              107,
+              41
+            ],
+            "end": [
+              107,
+              41
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-034:7",
+              "reviewFile": "clarke-02",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8298,
+            "rowIndices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 8299,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.113.5-9",
+      "topic": "poverty",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          113,
+          5
+        ],
+        "end": [
+          113,
+          9
+        ]
+      },
+      "decision": "approved",
+      "reason": "合并从灰尘中提拔贫寒人、使之与尊贵者同坐的赞美诗节，肯定人的尊严。",
+      "originalGroupIndices": [
+        764,
+        765
+      ],
+      "originalGroups": [
+        {
+          "index": 764,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              113,
+              7
+            ],
+            "end": [
+              113,
+              7
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-034:8",
+              "reviewFile": "clarke-02",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:p-p1057.2:p-p1078:26",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 765,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              113,
+              8
+            ],
+            "end": [
+              113,
+              8
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1078:27",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8328,
+            "rowIndices": [
+              3
+            ]
+          },
+          {
+            "cardId": 8329,
+            "rowIndices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.132.13-16",
+      "topic": "poverty",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          132,
+          13
+        ],
+        "end": [
+          132,
+          16
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留锡安成为居所、粮食丰满和贫穷者得饱足的群体应许背景，不作个人致富保证。",
+      "originalGroupIndices": [
+        766
+      ],
+      "originalGroups": [
+        {
+          "index": 766,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              132,
+              15
+            ],
+            "end": [
+              132,
+              15
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1078:28",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8447,
+            "rowIndices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.146.5-10",
+      "topic": "poverty",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          146,
+          5
+        ],
+        "end": [
+          146,
+          10
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用盼望、不公、孤儿寡妇等主题的既有完整诗节，将赐食物给饥饿者及扶持受压者的教导归入贫穷主题。",
+      "originalGroupIndices": [
+        767
+      ],
+      "originalGroups": [
+        {
+          "index": 767,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              146,
+              7
+            ],
+            "end": [
+              146,
+              7
+            ]
+          },
+          "sources": [
+            {
+              "id": "clarke:CL-026:3",
+              "reviewFile": "clarke-02",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:p-p1057.2:p-p1078:31",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8519,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 8520,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 8521,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

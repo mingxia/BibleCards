@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "status": "release_blocker_pending_source_reconciliation",
+  "observedAtRound": 20,
+  "checkedBibleBlobSha": "1bcc9a9a6b76061ad5052bc5849900b8af442a4d",
+  "baseSource": "cmn-cu89s USFM / bible-cards.json",
+  "rootCause": "unknown; current build_data.py imports legacy bibleData rather than re-parsing original USFM; investigate original import path, do not assume cause",
+  "scope": "Two confirmed text omissions, not an exhaustive source comparison. Verse-row mapping coverage does not guarantee complete text.",
+  "findings": [
+    {
+      "reference": "PSA.27.9",
+      "cardId": 7680,
+      "rowIndex": 2,
+      "issue": "Verse contains only opening plea; subsequent lines in matching source are absent.",
+      "source": "https://ebible.org/study/content/texts/cmn-cu89s/PS27.html",
+      "affectedCandidate": "No current round-20 approved passage includes this verse; inspect any current and historical references and sequential reading."
+    },
+    {
+      "reference": "PSA.61.2",
+      "cardId": 7927,
+      "rowIndex": 1,
+      "issue": "Verse lacks final petition.",
+      "source": "https://ebible.org/study/content/texts/cmn-cu89s/PS61.html",
+      "affectedCandidate": "Round 20 deferred PSA.61.1-4, original groups 811 and 812, until source text is restored and independently checked."
+    }
+  ],
+  "requiredBeforeRuntimeRelease": [
+    "Obtain and confirm the exact licensed cmn-cu89s source/version; compare all 66 books at the verse level including continuation lines, paragraph boundaries and combined verse labels.",
+    "Produce an exhaustive discrepancy inventory, distinguish actual omissions from permissible formatting/edition variants, and review fixes against the source.",
+    "Preserve stable card IDs and row addresses where possible; revalidate all mappings, record the new source blob SHA and migrate explicitly when addresses change.",
+    "Re-review any research decisions affected by the corrected wording, including deferred PSA.61.1-4.",
+    "Do not generate the final runtime topic library until text integrity is verified."
+  ],
+  "runtimeChanges": false
+}

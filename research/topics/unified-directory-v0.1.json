@@ -2,7 +2,7 @@
   "status": "provisional editorial directory; not runtime",
   "referencePolicy": "Stable topic IDs independent of language. Future approved references use book/chapter/verse ranges, never card indexes.",
   "counts": {
-    "topics": 108,
+    "topics": 109,
     "naveUnique": 106,
     "clarkeUnique": 178,
     "dual": 69,
@@ -1185,6 +1185,35 @@
         }
       ],
       "status": "candidate_pending_context"
+    },
+    {
+      "id": "generosity",
+      "category": "virtues",
+      "label": {
+        "zh": "慷慨"
+      },
+      "sources": [
+        {
+          "source": "nave",
+          "id": "p-p1057.2",
+          "proposal": "慷慨",
+          "action": "subset",
+          "status": "context_reviewed"
+        },
+        {
+          "source": "nave",
+          "id": "w-p445.2",
+          "proposal": "慷慨",
+          "action": "subset",
+          "status": "context_reviewed"
+        }
+      ],
+      "status": "approved_context",
+      "review": {
+        "scope": "25条已审定的原始引用子集，非父主题全量引文",
+        "file": "research/topics/final-review/life-circumstances-zh-supplement-generosity-01.json",
+        "approvedPassages": 18
+      }
     },
     {
       "id": "patience",

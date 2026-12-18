@@ -8,7 +8,9 @@
     "start": "node scripts/serve-static.mjs",
     "lint": "tsc --noEmit",
     "import:data": "python3 scripts/build_data.py --source ./legacy-sources",
-    "test:data": "python3 tests/check_data.py",
+    "build:topics": "python3 scripts/build_topic_library.py",
+    "test:topics": "python3 scripts/build_topic_library.py --check && python3 -m unittest discover -s tests -p test_topic_library.py",
+    "test:data": "python3 tests/check_data.py && npm run test:topics",
     "check:release": "npm run test:data && npm run test:reader && npm run lint && npm run build && node scripts/check-export.mjs",
     "test:reader": "node tests/reader-core.test.mjs"
   },

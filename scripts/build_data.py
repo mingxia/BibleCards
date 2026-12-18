@@ -66,6 +66,15 @@ def main():
     if unresolved or not after['verseOrderMatches'] or not after['bookOrderMatches']:
         raise ValueError('Source text reconciliation failed; no runtime data written')
     print(json.dumps({'bible_text_repaired_rows':len(differences),'bible_text_differences':after['nonWhitespaceDifferenceRows']},ensure_ascii=False))
+    # The reviewed topic library binds exact verse-row addresses to a verified
+    # Bible blob. Legacy rebuilds must never silently invalidate that binding.
+    topic_library=root/'public/data/topic-library.json'
+    if topic_library.exists():
+        from build_topic_library import git_blob_sha, VERIFIED_BIBLE_BLOB
+        pinned=load(topic_library)['localization']['bibleBlobSha']
+        candidate=json.dumps(bible,ensure_ascii=False,separators=(',',':')).encode('utf8')
+        if pinned!=VERIFIED_BIBLE_BLOB or git_blob_sha(candidate)!=pinned:
+            raise ValueError('Rebuilt Bible would invalidate reviewed topic library; no runtime data written')
     save(root/'public/data/bible-cards.json',bible)
     bookcodes=[b[0] for b in bible['books']];lookup=defaultdict(list);chaptercards=defaultdict(list)
     for i,c in enumerate(bible['cards']):

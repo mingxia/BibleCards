@@ -1,14 +1,15 @@
 {
   "schemaVersion": 1,
   "status": "completed_context_review_not_runtime",
-  "sourceCommit": "3418978da461d70095d416cbbf00952920baada2",
+  "sourceCommit": "6bda41d3536630d359cc02afbdf09d8be30d83ac",
   "bibleBlobSha": "e141ecda73b9df7663d454e676223d609f24d6d7",
-  "scope": "全部943组life-circumstances全局候选、94对重叠组、另14条Clarke非连续引用；原始候选及前22轮审核档案永久保留。另25条慷慨候选尚处于目录准入待定，不属于943组，不作准入决定。",
+  "scope": "全部943组life-circumstances全局候选、94对重叠组、另14条Clarke非连续引用，以及经独立准入审核的25条慷慨补充引用；原始候选及前22轮审核档案永久保留。补充引用不重新计入943组全局候选。",
   "inputFiles": {
     "rounds": "research/topics/final-review/life-circumstances-zh-01.json through -22.json",
     "sourceGroups": "research/topics/integration/life-circumstances-global-01.json through -07.json",
     "overlapInventory": "research/topics/integration/life-circumstances-global-overlaps.json",
-    "historicalDecisionOverrides": "research/text-integrity/cmn-cu89s-topic-recheck-01.json"
+    "historicalDecisionOverrides": "research/text-integrity/cmn-cu89s-topic-recheck-01.json",
+    "generositySupplement": "research/topics/final-review/life-circumstances-zh-supplement-generosity-01.json"
   },
   "beforeReconciliation": {
     "totalGroups": 943,
@@ -460,11 +461,15 @@
     "acceptedOrReusedOriginalGroups": 914,
     "deferredOriginalGroups": 29,
     "additionalNonContinuousClarkeReferencesReviewed": 14,
-    "topicCount": 36,
-    "uniqueApprovedPassages": 605,
-    "uniqueApprovedTopicRelations": 714,
+    "topicCount": 37,
+    "uniqueApprovedPassages": 620,
+    "uniqueApprovedTopicRelations": 732,
     "originalOverlapPairsBothReviewed": 94,
-    "otherTopicAdmissionPendingSources": 25
+    "otherTopicAdmissionPendingSources": 0,
+    "supplementalTopicAdmissionRounds": 1,
+    "supplementalSourceReferencesReviewed": 25,
+    "supplementalApprovedSourceReferences": 24,
+    "supplementalDeferredSourceReferences": 1
   },
   "topicSummary": {
     "adversity": {
@@ -646,12 +651,18 @@
       "relations": 9,
       "approvedOrReuseGroups": 10,
       "deferredGroups": 0
+    },
+    "generosity": {
+      "relations": 18,
+      "approvedSourceReferences": 24,
+      "deferredSourceReferences": 1,
+      "note": "补充原始引用数独立于943组的统计口径。"
     }
   },
   "pendingSeparateTopic": {
     "id": "generosity",
     "label": "慷慨",
-    "reason": "25条Nave来源在全局整合时标记pending_topic_decision，尚未获准加入统一主题目录；保持原状态，不计为943组审核的未完成项。正式扩展目录前另做准入决策。",
+    "reason": "已完成独立品格主题准入和上下文审核；25条来源全部有裁决，24条通过，1条平行引用暂缓。原始pending档案予以保留，正式生成时以补充审核档案为准。",
     "sourceInventory": "research/topics/integration/life-circumstances-inventory.json",
     "pendingIndices": [
       14,
@@ -679,26 +690,110 @@
       36,
       37,
       38
-    ]
+    ],
+    "status": "resolved_reviewed",
+    "previousReason": "25条Nave来源在全局整合时标记pending_topic_decision，尚未获准加入统一主题目录；保持原状态，不计为943组审核的未完成项。正式扩展目录前另做准入决策。",
+    "resolutionFile": "research/topics/final-review/life-circumstances-zh-supplement-generosity-01.json"
   },
   "consumerOrder": [
-    "Read all 22 review archives, retaining each historical round number.",
+    "Read all 22 historical review archives, retaining each historical round number.",
     "Apply exact round+topic+ID overrides in research/text-integrity/cmn-cu89s-topic-recheck-01.json (PSA.61.1-4 becomes approved).",
     "Suppress four duplicate historical approved relations listed in duplicateReviewSuppressions, validating matching group provenance in surviving entry.",
     "Replace two overlapping approved persecution relations with the one 1PE.4.12-19 entry in overlappingPassageReplacements.",
+    "Read research/topics/final-review/life-circumstances-zh-supplement-generosity-01.json; apply approved generosity topic admission and append the 19 supplemental review records, keyed by pendingReferenceIndices, never as original group indices. All 25 legacy pending source records are resolved; never re-import raw pending references independently.",
     "Treat reuse_approved as provenance to already approved topic+ID, never a second card or relation; do not publish deferred entries.",
-    "Generate independent passages from unique book/chapter/verse IDs and topic relations from unique topic+ID. All mappings must match corrected bible blob exactly.",
-    "Do not add pending generosity source records or change the runtime library in this review stage."
+    "Generate independent passages from unique book/chapter/verse IDs and topic relations from unique topic+ID. All mappings must match corrected bible blob exactly; final approved totals: 37 topics, 620 passages, 732 relations.",
+    "Do not change the runtime library in this editorial review stage."
   ],
   "validationMethods": [
     "All 943 source group indices reconstructed from archived references and provenance; canonical entries checked against original group topic/reference/source objects.",
     "Rebuilt and compared ordered card ID and row index lists for every historical and canonical review record against the verified Chinese Bible blob.",
     "All 94 original overlap pairs have both group indices reviewed; active approved relations compared pairwise for same-topic overlapping ranges, yielding zero after replacements.",
-    "Historical review remains distinct from canonical data; cross-topic reuse and overlap may be intentional."
+    "Historical review remains distinct from canonical data; cross-topic reuse and overlap may be intentional.",
+    "All 25 generosity pending source records mapped exactly once to 19 reviewed editorial records; each original reference is covered by its selected passage range. Three existing passages reused with exact same Chinese mappings.",
+    "Combined 764 canonical records revalidated against verified Bible; 3,668 ordered Chinese verse-row mappings, zero mismatches, duplicate approved relations, or overlapping approved same-topic ranges."
   ],
   "limitations": [
     "This is an editorial review and mapping audit, not runtime topic database generation.",
-    "The separate unadmitted generosity topic remains pending, and 29 deferred groups are retained for traceability, not included in approved runtime candidates.",
+    "29 deferred original global groups and one deferred generosity source are retained for traceability, not included in approved runtime candidates. The provisional directory of 109 topics contains additional unreviewed proposals not approved in this 37-topic batch.",
     "Full app build, reader UX and audio verification remain separate acceptance tasks."
-  ]
+  ],
+  "baseline22RoundSummary": {
+    "rounds": 22,
+    "globalCandidateGroups": 943,
+    "reviewedGroups": 943,
+    "acceptedOrReusedOriginalGroups": 914,
+    "deferredOriginalGroups": 29,
+    "additionalNonContinuousClarkeReferencesReviewed": 14,
+    "topicCount": 36,
+    "uniqueApprovedPassages": 605,
+    "uniqueApprovedTopicRelations": 714,
+    "originalOverlapPairsBothReviewed": 94,
+    "otherTopicAdmissionPendingSources": 25
+  },
+  "supplementalAdmission": {
+    "id": "generosity",
+    "category": "virtues",
+    "label": {
+      "zh": "慷慨"
+    },
+    "decision": "approved",
+    "sourcePendingIndices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38
+    ],
+    "counts": {
+      "sourceReferences": 25,
+      "distinctExactReferenceRanges": 24,
+      "reviewRecords": 19,
+      "approvedSourceReferences": 24,
+      "deferredSourceReferences": 1,
+      "approvedRelations": 18,
+      "deferredRecords": 1,
+      "reusedExistingPassages": 3,
+      "newIndependentPassages": 15,
+      "mappedRows": 97,
+      "approvedMappedRows": 92,
+      "duplicateApprovedOrOverlappingRelations": 0
+    },
+    "reviewFile": "research/topics/final-review/life-circumstances-zh-supplement-generosity-01.json",
+    "directoryFile": "research/topics/unified-directory-v0.1.json"
+  },
+  "afterReconciliationScope": "原943组及14条Clarke非连续引用（补充入库前的规范化基线）",
+  "afterSupplement": {
+    "canonicalEntries": 764,
+    "canonicalRowMappings": 3668,
+    "mappingMismatch": [],
+    "uniqueApprovedTopicRelations": 732,
+    "uniqueApprovedPassages": 620,
+    "topicCount": 37,
+    "duplicateApprovedRelations": 0,
+    "sameTopicOverlap": [],
+    "deferredEntries": 26,
+    "reuseApprovedHistoricalEntries": 6,
+    "unresolvedReuse": []
+  }
 }

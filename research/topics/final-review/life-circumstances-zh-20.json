@@ -1,0 +1,3300 @@
+{
+  "schemaVersion": 1,
+  "status": "reviewed_batch_not_runtime",
+  "sourceCommit": "6aac348d1b4b556c0cc776d7138513e248c47a64",
+  "bibleBlobSha": "1bcc9a9a6b76061ad5052bc5849900b8af442a4d",
+  "indexBase": 0,
+  "reviewScope": "第二十批：祷告主题50组尚未审核候选（768–821，排除先前已审779–780、793–794）；含两首全诗分段及中文源文本缺句待修复",
+  "counts": {
+    "originalGroups": 50,
+    "overlapPairs": 0,
+    "approvedPassages": 43,
+    "reusedTopicRelations": 0,
+    "deferredGroups": 5,
+    "uniqueNewPassages": 33
+  },
+  "entries": [
+    {
+      "id": "1SA.1.9-18",
+      "topic": "prayer",
+      "reference": {
+        "book": "1SA",
+        "start": [
+          1,
+          9
+        ],
+        "end": [
+          1,
+          18
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留哈拿心中愁苦、不住默祷、澄清误会及获安慰的叙事；本段虽然此前不适合疾病主题，但祷告主题明确。",
+      "originalGroupIndices": [
+        768
+      ],
+      "originalGroups": [
+        {
+          "index": 768,
+          "reference": {
+            "book": "1SA",
+            "start": [
+              1,
+              15
+            ],
+            "end": [
+              1,
+              15
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:s-p2305.2:s-p2314:0",
+              "reviewFile": "nave-a3",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 3883,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 3884,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 3885,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 3886,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 3887,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2CH.14.11-11",
+      "topic": "prayer",
+      "reference": {
+        "book": "2CH",
+        "start": [
+          14,
+          11
+        ],
+        "end": [
+          14,
+          11
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留亚撒在国难中承认软弱、向神求助的历史祷告；不将战场语境当作今日对他人宣战的原则。",
+      "originalGroupIndices": [
+        769
+      ],
+      "originalGroups": [
+        {
+          "index": 769,
+          "reference": {
+            "book": "2CH",
+            "start": [
+              14,
+              11
+            ],
+            "end": [
+              14,
+              11
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:14",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 6339,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2CO.12.7-10",
+      "topic": "prayer",
+      "reference": {
+        "book": "2CO",
+        "start": [
+          12,
+          7
+        ],
+        "end": [
+          12,
+          10
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用患难主题段落，保留三次求告、未按所求移除困难与在软弱中领受恩典的回应。",
+      "originalGroupIndices": [
+        770
+      ],
+      "originalGroups": [
+        {
+          "index": 770,
+          "reference": {
+            "book": "2CO",
+            "start": [
+              12,
+              8
+            ],
+            "end": [
+              12,
+              8
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:209",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 15181,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 15182,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 15183,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "2SA.22.4-7",
+      "topic": "prayer",
+      "reference": {
+        "book": "2SA",
+        "start": [
+          22,
+          4
+        ],
+        "end": [
+          22,
+          7
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留大卫回顾危险、呼求与得到垂听的赞美诗节，理解为历史感恩而非无条件获救保证。",
+      "originalGroupIndices": [
+        771
+      ],
+      "originalGroups": [
+        {
+          "index": 771,
+          "reference": {
+            "book": "2SA",
+            "start": [
+              22,
+              7
+            ],
+            "end": [
+              22,
+              7
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:8",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 4742,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 4743,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 4744,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ACT.16.23-25",
+      "topic": "prayer",
+      "reference": {
+        "book": "ACT",
+        "start": [
+          16,
+          23
+        ],
+        "end": [
+          16,
+          25
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留保罗与西拉遭囚禁时仍祷告、歌颂神的历史见证。",
+      "originalGroupIndices": [
+        772
+      ],
+      "originalGroups": [
+        {
+          "index": 772,
+          "reference": {
+            "book": "ACT",
+            "start": [
+              16,
+              23
+            ],
+            "end": [
+              16,
+              25
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p576:0",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 14431,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 14432,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "DAN.6.9-11",
+      "topic": "prayer",
+      "reference": {
+        "book": "DAN",
+        "start": [
+          6,
+          9
+        ],
+        "end": [
+          6,
+          11
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留但以理面对禁令仍按素常祷告感谢的叙事，表明持守信仰；不把具体历史处境作为主动冒险要求。",
+      "originalGroupIndices": [
+        773
+      ],
+      "originalGroups": [
+        {
+          "index": 773,
+          "reference": {
+            "book": "DAN",
+            "start": [
+              6,
+              10
+            ],
+            "end": [
+              6,
+              10
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:186",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 11666,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 11667,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 11668,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ISA.33.2-2",
+      "topic": "prayer",
+      "reference": {
+        "book": "ISA",
+        "start": [
+          33,
+          2
+        ],
+        "end": [
+          33,
+          2
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留等候、每日向神求力量和遭难时求救的完整短祷。",
+      "originalGroupIndices": [
+        774
+      ],
+      "originalGroups": [
+        {
+          "index": 774,
+          "reference": {
+            "book": "ISA",
+            "start": [
+              33,
+              2
+            ],
+            "end": [
+              33,
+              2
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:159",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 9369,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ISA.38.9-20",
+      "topic": "prayer",
+      "reference": {
+        "book": "ISA",
+        "start": [
+          38,
+          9
+        ],
+        "end": [
+          38,
+          20
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用疾病主题完整感恩诗，保留希西家在患病中的哀求、恢复后的感谢及历史背景；不作普遍康复保证。",
+      "originalGroupIndices": [
+        775
+      ],
+      "originalGroups": [
+        {
+          "index": 775,
+          "reference": {
+            "book": "ISA",
+            "start": [
+              38,
+              14
+            ],
+            "end": [
+              38,
+              14
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p392.2:o-p394:4",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 9439,
+            "rowIndices": [
+              2
+            ]
+          },
+          {
+            "cardId": 9440,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 9441,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 9442,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 9443,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 9444,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 9445,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 9446,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 9447,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JER.10.23-24",
+      "topic": "prayer",
+      "reference": {
+        "book": "JER",
+        "start": [
+          10,
+          23
+        ],
+        "end": [
+          10,
+          24
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留承认人的有限及求神从宽惩治的独立祈求。",
+      "originalGroupIndices": [
+        776
+      ],
+      "originalGroups": [
+        {
+          "index": 776,
+          "reference": {
+            "book": "JER",
+            "start": [
+              10,
+              24
+            ],
+            "end": [
+              10,
+              24
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:167",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 9982,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JER.15.15-21",
+      "topic": "prayer",
+      "reference": {
+        "book": "JER",
+        "start": [
+          15,
+          15
+        ],
+        "end": [
+          15,
+          21
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留先知因凌辱与孤独而向神倾诉、质问及得到回应的完整语境，不把历史哀诉中的报仇措辞当作个人复仇指令。",
+      "originalGroupIndices": [
+        777
+      ],
+      "originalGroups": [
+        {
+          "index": 777,
+          "reference": {
+            "book": "JER",
+            "start": [
+              15,
+              15
+            ],
+            "end": [
+              15,
+              15
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p536:1",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 10054,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 10055,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 10056,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 10057,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 10058,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "JER.17.14-18",
+      "topic": "prayer",
+      "reference": {
+        "book": "JER",
+        "start": [
+          17,
+          14
+        ],
+        "end": [
+          17,
+          18
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留先知求医治、求拯救、述说受挑战及求公义的历史祷告，显明其处境而非给个人施害的许可。",
+      "originalGroupIndices": [
+        778
+      ],
+      "originalGroups": [
+        {
+          "index": 778,
+          "reference": {
+            "book": "JER",
+            "start": [
+              17,
+              15
+            ],
+            "end": [
+              17,
+              18
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p536:2",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 10081,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 10082,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 10083,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "LUK.18.1-8",
+      "topic": "prayer",
+      "reference": {
+        "book": "LUK",
+        "start": [
+          18,
+          1
+        ],
+        "end": [
+          18,
+          8
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用灰心与不公主题的完整比喻，保留常常祷告、不灰心与神关心公义的教导。",
+      "originalGroupIndices": [
+        781
+      ],
+      "originalGroups": [
+        {
+          "index": 781,
+          "reference": {
+            "book": "LUK",
+            "start": [
+              18,
+              1
+            ],
+            "end": [
+              18,
+              1
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:201",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p539:8",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 13601,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 13602,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 13603,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "LUK.22.39-46",
+      "topic": "prayer",
+      "reference": {
+        "book": "LUK",
+        "start": [
+          22,
+          39
+        ],
+        "end": [
+          22,
+          46
+        ]
+      },
+      "decision": "deferred",
+      "reason": "与本轮MAT.26.36-42是同一客西马尼祷告，保留路加独特的伤痛和得力量细节、出处与映射，暂缓重复生成主题卡。",
+      "originalGroupIndices": [
+        782
+      ],
+      "originalGroups": [
+        {
+          "index": 782,
+          "reference": {
+            "book": "LUK",
+            "start": [
+              22,
+              42
+            ],
+            "end": [
+              22,
+              42
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p567:15",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p575:2",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 13690,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 13691,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 13692,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "LUK.23.44-47",
+      "topic": "prayer",
+      "reference": {
+        "book": "LUK",
+        "start": [
+          23,
+          44
+        ],
+        "end": [
+          23,
+          47
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留十字架上耶稣向父交托灵魂的历史祷告及叙事结尾，不将经文解释为个人主动寻求死亡的劝勉。",
+      "originalGroupIndices": [
+        783
+      ],
+      "originalGroups": [
+        {
+          "index": 783,
+          "reference": {
+            "book": "LUK",
+            "start": [
+              23,
+              46
+            ],
+            "end": [
+              23,
+              46
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:203",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 13721,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 13722,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MAT.8.23-27",
+      "topic": "prayer",
+      "reference": {
+        "book": "MAT",
+        "start": [
+          8,
+          23
+        ],
+        "end": [
+          8,
+          27
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用忧虑与疑惑主题段落，保留门徒在危难中直接求助和耶稣回应的历史叙事。",
+      "originalGroupIndices": [
+        784
+      ],
+      "originalGroups": [
+        {
+          "index": 784,
+          "reference": {
+            "book": "MAT",
+            "start": [
+              8,
+              25
+            ],
+            "end": [
+              8,
+              25
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:192",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 12546,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 12547,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MAT.14.28-33",
+      "topic": "prayer",
+      "reference": {
+        "book": "MAT",
+        "start": [
+          14,
+          28
+        ],
+        "end": [
+          14,
+          33
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用疑惑主题段落，保留彼得在危险中呼求、耶稣伸手搭救及众人敬拜的叙事。",
+      "originalGroupIndices": [
+        785
+      ],
+      "originalGroups": [
+        {
+          "index": 785,
+          "reference": {
+            "book": "MAT",
+            "start": [
+              14,
+              30
+            ],
+            "end": [
+              14,
+              30
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:193",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 12662,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 12663,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MAT.26.36-42",
+      "topic": "prayer",
+      "reference": {
+        "book": "MAT",
+        "start": [
+          26,
+          36
+        ],
+        "end": [
+          26,
+          42
+        ]
+      },
+      "decision": "approved",
+      "reason": "以马太记载作为客西马尼祷告的主段落，保留耶稣诚实表达苦痛、交托父旨意和警醒祷告的教导。",
+      "originalGroupIndices": [
+        786
+      ],
+      "originalGroups": [
+        {
+          "index": 786,
+          "reference": {
+            "book": "MAT",
+            "start": [
+              26,
+              39
+            ],
+            "end": [
+              26,
+              39
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p567:12",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p575:0",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 12867,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 12868,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 12869,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 12870,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MRK.14.32-39",
+      "topic": "prayer",
+      "reference": {
+        "book": "MRK",
+        "start": [
+          14,
+          32
+        ],
+        "end": [
+          14,
+          39
+        ]
+      },
+      "decision": "deferred",
+      "reason": "同一客西马尼祷告已采用MAT.26.36-42；保留马可独有的阿爸称呼、原始出处及中文映射，暂缓另建平行主题卡。",
+      "originalGroupIndices": [
+        787
+      ],
+      "originalGroups": [
+        {
+          "index": 787,
+          "reference": {
+            "book": "MRK",
+            "start": [
+              14,
+              36
+            ],
+            "end": [
+              14,
+              36
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p567:13",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p575:1",
+              "reviewFile": "nave-a2-part6",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 13173,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 13174,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 13175,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 13176,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "NEH.4.7-9",
+      "topic": "prayer",
+      "reference": {
+        "book": "NEH",
+        "start": [
+          4,
+          7
+        ],
+        "end": [
+          4,
+          9
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留面对阻挠时既祷告又采取现实防备的历史叙事，显示祈祷与具体责任可以并存。",
+      "originalGroupIndices": [
+        788
+      ],
+      "originalGroups": [
+        {
+          "index": 788,
+          "reference": {
+            "book": "NEH",
+            "start": [
+              4,
+              9
+            ],
+            "end": [
+              4,
+              9
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:20",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 6874,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 6875,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "NEH.6.8-9",
+      "topic": "prayer",
+      "reference": {
+        "book": "NEH",
+        "start": [
+          6,
+          8
+        ],
+        "end": [
+          6,
+          9
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留尼希米面对捏造指控与恐吓时求神坚固自己继续工作的祷告。",
+      "originalGroupIndices": [
+        789
+      ],
+      "originalGroups": [
+        {
+          "index": 789,
+          "reference": {
+            "book": "NEH",
+            "start": [
+              6,
+              9
+            ],
+            "end": [
+              6,
+              9
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:21",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 6900,
+            "rowIndices": [
+              1
+            ]
+          },
+          {
+            "cardId": 6901,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.4.1-3",
+      "topic": "prayer",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          4,
+          1
+        ],
+        "end": [
+          4,
+          3
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留诗人求怜恤与垂听、回顾恩助并在受羞辱时持守信靠的祷告。",
+      "originalGroupIndices": [
+        790
+      ],
+      "originalGroups": [
+        {
+          "index": 790,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              4,
+              1
+            ],
+            "end": [
+              4,
+              1
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:32",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7523,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 7524,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.5.7-8",
+      "topic": "prayer",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          5,
+          7
+        ],
+        "end": [
+          5,
+          8
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留凭慈爱来到神面前、求公义引领道路的短祷。",
+      "originalGroupIndices": [
+        791
+      ],
+      "originalGroups": [
+        {
+          "index": 791,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              5,
+              8
+            ],
+            "end": [
+              5,
+              8
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:33",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7530,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.16.1-2",
+      "topic": "prayer",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          16,
+          1
+        ],
+        "end": [
+          16,
+          2
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留求保护、投靠以及称神为主的简短祷告。",
+      "originalGroupIndices": [
+        792
+      ],
+      "originalGroups": [
+        {
+          "index": 792,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              16,
+              1
+            ],
+            "end": [
+              16,
+              1
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:44",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7591,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.27.11-12",
+      "topic": "prayer",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          27,
+          11
+        ],
+        "end": [
+          27,
+          12
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留求指教道路、保护自己免受妄作见证者伤害的祷告；本次所选11–12节不包括另经核实有缺句的27:9，基础文本问题另列。",
+      "originalGroupIndices": [
+        795
+      ],
+      "originalGroups": [
+        {
+          "index": 795,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              27,
+              11
+            ],
+            "end": [
+              27,
+              11
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:56",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7682,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.28.1-2",
+      "topic": "prayer",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          28,
+          1
+        ],
+        "end": [
+          28,
+          2
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留向神呼求、诚实表达害怕失去回应并求倾听的诗歌。",
+      "originalGroupIndices": [
+        796
+      ],
+      "originalGroups": [
+        {
+          "index": 796,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              28,
+              1
+            ],
+            "end": [
+              28,
+              1
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:58",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7684,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.30.8-12",
+      "topic": "prayer",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          30,
+          8
+        ],
+        "end": [
+          30,
+          12
+        ]
+      },
+      "decision": "approved",
+      "reason": "合并危难中的恳求、诗人所经历的转变及最后感谢，保留从祈求到赞美的完整脉络。",
+      "originalGroupIndices": [
+        797,
+        798
+      ],
+      "originalGroups": [
+        {
+          "index": 797,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              30,
+              9
+            ],
+            "end": [
+              30,
+              9
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:59",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 798,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              30,
+              10
+            ],
+            "end": [
+              30,
+              10
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:60",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7698,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 7699,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.31.1-5",
+      "topic": "prayer",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          31,
+          1
+        ],
+        "end": [
+          31,
+          5
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留祈求保护、引领、脱离陷害并向神交托的完整开篇。",
+      "originalGroupIndices": [
+        799
+      ],
+      "originalGroups": [
+        {
+          "index": 799,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              31,
+              1
+            ],
+            "end": [
+              31,
+              4
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:61",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7700,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7701,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.31.14-18",
+      "topic": "prayer",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          31,
+          14
+        ],
+        "end": [
+          31,
+          18
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留被逼迫者的信靠、求神慈爱拯救及伸张公义的历史诗歌，不把对恶人受审判的祈求用于报复他人。",
+      "originalGroupIndices": [
+        800
+      ],
+      "originalGroups": [
+        {
+          "index": 800,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              31,
+              14
+            ],
+            "end": [
+              31,
+              18
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:62",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7706,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 7707,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.35.1-10",
+      "topic": "prayer",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          35,
+          1
+        ],
+        "end": [
+          35,
+          10
+        ]
+      },
+      "decision": "approved",
+      "reason": "原候选为整篇诗；第一部分保留受追逼者求救和期待公义的哀诉及赞美，诗中审判意象按历史祷告理解而非私人报复。",
+      "originalGroupIndices": [
+        801
+      ],
+      "originalGroups": [
+        {
+          "index": 801,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              35,
+              1
+            ],
+            "end": [
+              35,
+              28
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:e-p607.2:e-p608:3",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7733,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 7734,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 7735,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7736,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.35.11-18",
+      "topic": "prayer",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          35,
+          11
+        ],
+        "end": [
+          35,
+          18
+        ]
+      },
+      "decision": "approved",
+      "reason": "原候选为整篇诗；第二部分保留面对虚假指控，回顾曾为加害者哀悼、求救并愿公开感谢神的祷告。",
+      "originalGroupIndices": [
+        801
+      ],
+      "originalGroups": [
+        {
+          "index": 801,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              35,
+              1
+            ],
+            "end": [
+              35,
+              28
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:e-p607.2:e-p608:3",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7737,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 7738,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 7739,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7740,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.35.19-28",
+      "topic": "prayer",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          35,
+          19
+        ],
+        "end": [
+          35,
+          28
+        ]
+      },
+      "decision": "approved",
+      "reason": "原候选为整篇诗；第三部分保留求神辨清冤屈、以公义判断及最后赞美的完整结尾。",
+      "originalGroupIndices": [
+        801
+      ],
+      "originalGroups": [
+        {
+          "index": 801,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              35,
+              1
+            ],
+            "end": [
+              35,
+              28
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:e-p607.2:e-p608:3",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7741,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 7742,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 7743,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 7744,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7745,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.40.11-17",
+      "topic": "prayer",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          40,
+          11
+        ],
+        "end": [
+          40,
+          17
+        ]
+      },
+      "decision": "approved",
+      "reason": "合并祈求慈爱、承认困境和个人过失、求迅速搭救及赞美神的结尾；保留公义祈求，不把敌对措辞作私人报复。",
+      "originalGroupIndices": [
+        802,
+        803
+      ],
+      "originalGroups": [
+        {
+          "index": 802,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              40,
+              13
+            ],
+            "end": [
+              40,
+              13
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:73",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 803,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              40,
+              17
+            ],
+            "end": [
+              40,
+              17
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:74",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7791,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7792,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 7793,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.44.20-26",
+      "topic": "prayer",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          44,
+          20
+        ],
+        "end": [
+          44,
+          26
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用逼迫主题的群体哀诉段落，保留患难中的质问、求神记念和凭慈爱搭救的祷告。",
+      "originalGroupIndices": [
+        804
+      ],
+      "originalGroups": [
+        {
+          "index": 804,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              44,
+              24
+            ],
+            "end": [
+              44,
+              24
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:o-p392.2:o-p394:1",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7818,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 7819,
+            "rowIndices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.50.14-15",
+      "topic": "prayer",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          50,
+          14
+        ],
+        "end": [
+          50,
+          15
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留感谢、守约及患难中呼求神的完整教导，不解读为每一次祈求必以指定方式得到回应。",
+      "originalGroupIndices": [
+        805
+      ],
+      "originalGroups": [
+        {
+          "index": 805,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              50,
+              15
+            ],
+            "end": [
+              50,
+              15
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p534:36",
+              "reviewFile": "nave-a2-part4",
+              "referenceIndex": 0
+            },
+            {
+              "id": "nave:a-p468.12:a-p561:79",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7856,
+            "rowIndices": [
+              2
+            ]
+          },
+          {
+            "cardId": 7857,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.54.1-4",
+      "topic": "prayer",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          54,
+          1
+        ],
+        "end": [
+          54,
+          4
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留面对强暴和威胁时求伸冤、垂听及信靠神扶持的祈求。",
+      "originalGroupIndices": [
+        806
+      ],
+      "originalGroups": [
+        {
+          "index": 806,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              54,
+              1
+            ],
+            "end": [
+              54,
+              3
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:80",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7880,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 7881,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.57.1-11",
+      "topic": "prayer",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          57,
+          1
+        ],
+        "end": [
+          57,
+          11
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用仇敌与不公主题已批准整篇诗，合并怜悯、求告、经历危险与最终赞美的祷告。",
+      "originalGroupIndices": [
+        807,
+        808
+      ],
+      "originalGroups": [
+        {
+          "index": 807,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              57,
+              1
+            ],
+            "end": [
+              57,
+              1
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:83",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 808,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              57,
+              2
+            ],
+            "end": [
+              57,
+              2
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:84",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7900,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7901,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 7902,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 7903,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 7904,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 7905,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 7906,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.59.1-4",
+      "topic": "prayer",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          59,
+          1
+        ],
+        "end": [
+          59,
+          4
+        ]
+      },
+      "decision": "approved",
+      "reason": "合并遭受攻击时求救、述说受威胁原因及祈求鉴察帮助的开篇。",
+      "originalGroupIndices": [
+        809,
+        810
+      ],
+      "originalGroups": [
+        {
+          "index": 809,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              59,
+              1
+            ],
+            "end": [
+              59,
+              1
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p527:1",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 810,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              59,
+              2
+            ],
+            "end": [
+              59,
+              2
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p516.2:p-p527:2",
+              "reviewFile": "nave-a5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7912,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7913,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.61.1-4",
+      "topic": "prayer",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          61,
+          1
+        ],
+        "end": [
+          61,
+          4
+        ]
+      },
+      "decision": "deferred",
+      "reason": "主题高度相关，但对照仓库标注的cmn-cu89s同版来源发现第2节后半句缺失（cardId 7927,rowIndex 1）。保留候选、编号和映射，待基础中文文本修复复审后再批准；来源：https://ebible.org/study/content/texts/cmn-cu89s/PS61.html。",
+      "originalGroupIndices": [
+        811,
+        812
+      ],
+      "originalGroups": [
+        {
+          "index": 811,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              61,
+              1
+            ],
+            "end": [
+              61,
+              1
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:88",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 812,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              61,
+              2
+            ],
+            "end": [
+              61,
+              2
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:89",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7927,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 7928,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.70.1-5",
+      "topic": "prayer",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          70,
+          1
+        ],
+        "end": [
+          70,
+          5
+        ]
+      },
+      "decision": "deferred",
+      "reason": "与本轮PSA.40.11-17末段近乎相同；保留独立诗篇的原始出处及中文映射，暂缓生成重复祷告卡。",
+      "originalGroupIndices": [
+        813
+      ],
+      "originalGroups": [
+        {
+          "index": 813,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              70,
+              1
+            ],
+            "end": [
+              70,
+              1
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:93",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7994,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 7995,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.71.1-4",
+      "topic": "prayer",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          71,
+          1
+        ],
+        "end": [
+          71,
+          4
+        ]
+      },
+      "decision": "approved",
+      "reason": "合并投靠神、求公义搭救、求保护脱离残暴者的完整开篇。",
+      "originalGroupIndices": [
+        814,
+        815
+      ],
+      "originalGroups": [
+        {
+          "index": 814,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              71,
+              1
+            ],
+            "end": [
+              71,
+              1
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:95",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 815,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              71,
+              2
+            ],
+            "end": [
+              71,
+              2
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:96",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7996,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 7997,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.71.9-14",
+      "topic": "prayer",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          71,
+          9
+        ],
+        "end": [
+          71,
+          14
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用仇敌和老年主题既有段落，保留年老、遭威胁时求神不离弃及继续盼望赞美的祷告。",
+      "originalGroupIndices": [
+        816
+      ],
+      "originalGroups": [
+        {
+          "index": 816,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              71,
+              12
+            ],
+            "end": [
+              71,
+              12
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:99",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 7998,
+            "rowIndices": [
+              2
+            ]
+          },
+          {
+            "cardId": 7999,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 8000,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.77.1-12",
+      "topic": "prayer",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          77,
+          1
+        ],
+        "end": [
+          77,
+          12
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用灰心与疑惑主题完整段落，保留在夜间呼求、诚实表达未获安慰、回忆神作为的祷告过程。",
+      "originalGroupIndices": [
+        817,
+        818
+      ],
+      "originalGroups": [
+        {
+          "index": 817,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              77,
+              1
+            ],
+            "end": [
+              77,
+              1
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:106",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 818,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              77,
+              2
+            ],
+            "end": [
+              77,
+              2
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:107",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8043,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 8044,
+            "rowIndices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "cardId": 8045,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 8046,
+            "rowIndices": [
+              0
+            ]
+          },
+          {
+            "cardId": 8047,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.86.1-7",
+      "topic": "prayer",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          86,
+          1
+        ],
+        "end": [
+          86,
+          7
+        ]
+      },
+      "decision": "approved",
+      "reason": "原候选为整篇诗；第一部分保留困乏中的求告、慈爱、饶恕以及向神倾诉的祈求。",
+      "originalGroupIndices": [
+        819
+      ],
+      "originalGroups": [
+        {
+          "index": 819,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              86,
+              1
+            ],
+            "end": [
+              86,
+              17
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:119",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8120,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 8121,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 8122,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.86.8-13",
+      "topic": "prayer",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          86,
+          8
+        ],
+        "end": [
+          86,
+          13
+        ]
+      },
+      "decision": "approved",
+      "reason": "原候选为整篇诗；第二部分保留敬拜、求神指教、专心敬畏和感谢慈爱的祷告。",
+      "originalGroupIndices": [
+        819
+      ],
+      "originalGroups": [
+        {
+          "index": 819,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              86,
+              1
+            ],
+            "end": [
+              86,
+              17
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:119",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8123,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 8124,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 8125,
+            "rowIndices": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.86.14-17",
+      "topic": "prayer",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          86,
+          14
+        ],
+        "end": [
+          86,
+          17
+        ]
+      },
+      "decision": "approved",
+      "reason": "原候选为整篇诗；第三部分保留遭受敌对时求恩典、力量与安慰的结尾。",
+      "originalGroupIndices": [
+        819
+      ],
+      "originalGroups": [
+        {
+          "index": 819,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              86,
+              1
+            ],
+            "end": [
+              86,
+              17
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:119",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8126,
+            "rowIndices": [
+              0,
+              1
+            ]
+          },
+          {
+            "cardId": 8127,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.102.1-2",
+      "topic": "prayer",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          102,
+          1
+        ],
+        "end": [
+          102,
+          2
+        ]
+      },
+      "decision": "approved",
+      "reason": "保留急难中渴望被倾听、求神应允的完整短祷。",
+      "originalGroupIndices": [
+        820
+      ],
+      "originalGroups": [
+        {
+          "index": 820,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              102,
+              2
+            ],
+            "end": [
+              102,
+              2
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:a-p468.12:a-p561:124",
+              "reviewFile": "nave-a2-part5",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8223,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PSA.102.16-22",
+      "topic": "prayer",
+      "reference": {
+        "book": "PSA",
+        "start": [
+          102,
+          16
+        ],
+        "end": [
+          102,
+          22
+        ]
+      },
+      "decision": "approved",
+      "reason": "复用贫穷主题既有段落，保留神垂听穷人的祈求及群体赞美的背景。",
+      "originalGroupIndices": [
+        821
+      ],
+      "originalGroups": [
+        {
+          "index": 821,
+          "reference": {
+            "book": "PSA",
+            "start": [
+              102,
+              17
+            ],
+            "end": [
+              102,
+              17
+            ]
+          },
+          "sources": [
+            {
+              "id": "nave:p-p1057.2:p-p1078:21",
+              "reviewFile": "nave-a4-part1",
+              "referenceIndex": 0
+            }
+          ]
+        }
+      ],
+      "zhMapping": {
+        "slices": [
+          {
+            "cardId": 8228,
+            "rowIndices": [
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 8229,
+            "rowIndices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "cardId": 8230,
+            "rowIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

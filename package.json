@@ -10,12 +10,14 @@
     "import:data": "python3 scripts/build_data.py --source ./legacy-sources",
     "build:topics": "python3 scripts/build_topic_library.py",
     "test:topics": "python3 scripts/build_topic_library.py --check && python3 -m unittest discover -s tests -p test_topic_library.py",
-    "test:data": "python3 tests/check_data.py && npm run test:topics",
+    "test:data": "python3 tests/check_data.py && npm run test:topics && npm run test:daily",
     "check:release": "npm run test:data && npm run test:reader && npm run lint && npm run build && node scripts/check-export.mjs",
     "test:reader": "node tests/reader-core.test.mjs",
-    "test:browser": "python3 tests/browser_acceptance.py",
+    "test:browser": "python3 tests/browser_acceptance.py && python3 tests/daily_browser_acceptance.py",
     "audit:daily": "python3 scripts/audit_daily_precision.py",
-    "check:publication": "python3 scripts/audit_daily_precision.py --require-exact && npm run check:release && npm run test:browser"
+    "check:publication": "python3 scripts/audit_daily_precision.py --require-exact && npm run check:release && npm run test:browser",
+    "build:daily": "python3 scripts/build_daily_library.py",
+    "test:daily": "python3 scripts/build_daily_library.py --check && python3 -m unittest discover -s tests -p test_daily_library.py"
   },
   "dependencies": {
     "next": "^15.5.0",

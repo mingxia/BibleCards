@@ -2,9 +2,8 @@
 """Convert verified BibleCards legacy archives into the v8 app data layout.
 Run with --source /path/to/legacy-assets. Never replace original archives.
 """
-import argparse, json, re, shutil
+import argparse, json, shutil
 from pathlib import Path
-from collections import defaultdict
 from audit_bible_text import load_source, analyze, sha256
 
 # The exact original cmn-cu89s archive used for the verified Chinese data.
@@ -15,14 +14,6 @@ def load(p):
     with p.open(encoding='utf8') as f:return json.load(f)
 def save(p,obj):
     p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(obj,ensure_ascii=False,separators=(',',':')),encoding='utf8')
-
-def verses_from_label(s):
-    a=[]
-    for p in re.split(r'\s*[,，、]\s*',str(s)):
-        m=re.match(r'(\d+)(?:-(\d+))?',p)
-        if m:
-            x,y=int(m[1]),int(m[2] or m[1]);a.extend(range(x,min(x+150,y)+1))
-    return a
 
 def main():
     parser=argparse.ArgumentParser();parser.add_argument('--source',type=Path,required=True);parser.add_argument('--output',type=Path,default=Path(__file__).resolve().parents[1]);parser.add_argument('--usfm',type=Path,help='Original verified cmn-cu89s_usfm.zip (defaults to <source>/cmn-cu89s_usfm.zip)');o=parser.parse_args();src=o.source;root=o.output
@@ -59,32 +50,22 @@ def main():
         candidate=json.dumps(bible,ensure_ascii=False,separators=(',',':')).encode('utf8')
         if pinned!=VERIFIED_BIBLE_BLOB or git_blob_sha(candidate)!=pinned:
             raise ValueError('Rebuilt Bible would invalidate reviewed topic library; no runtime data written')
+    from build_daily_library import PINS, SOURCE, AUDIT, blob
+    for path,name in ((SOURCE,'daily-light-round4.json'),(AUDIT,'daily-light-round4-audit.json')):
+        if blob((src/name).read_bytes())!=PINS[path]:
+            raise ValueError('Daily Light source differs from the reviewed archive; audit before rebuilding')
     save(root/'public/data/bible-cards.json',bible)
-    bookcodes=[b[0] for b in bible['books']];lookup=defaultdict(list)
-    for i,c in enumerate(bible['cards']):
-        book=bookcodes[c[0]];ch=c[1]
-        for verse,text in c[7]:
-            for v in verses_from_label(verse):lookup[book,ch,v].append(i)
-
-    daily=load(src/'daily-light-round4.json');daily_entries=[];unmapped_daily=0
-    for e in daily['entries']:
-        ids=[];refs=[]
-        for r in e['references']:
-            ref={'raw':r['raw'],'book':r['book'],'chapter':r['chapter'],'verses':r['verses']};refs.append(ref)
-            for v in r['verses']:
-                got=lookup.get((r['book'],r['chapter'],v),[])
-                if not got:unmapped_daily+=1
-                ids.extend(got)
-        daily_entries.append({'date':e['date'],'period':e['period'],'cardIds':list(dict.fromkeys(ids)),'references':refs,'sourceHeading':e['source_heading'],'source':'Daily Light on the Daily Path'})
-    assert len(daily_entries)==732
-    save(root/'public/data/daily.json',daily_entries)
     # Research is intentionally separate from the shipped PWA. Preserve all originals, audits and scripts.
     for name,out in [('nave-round10.json','nave/nave-round10.json'),('nave-round10-audit.json','nave/nave-round10-audit.json'),('nave-round11-review.json','nave/nave-round11-review.json'),('nave-round11.py','nave/nave-round11.py'),('clarke-round6.json','clarke/clarke-round6.json'),('clarke-round6-audit.json','clarke/clarke-round6-audit.json'),('daily-light-round4.json','daily-light/daily-light-round4.json'),('daily-light-round4-audit.json','daily-light/daily-light-round4-audit.json')]:
-        shutil.copy2(src/name,root/'research'/out)
+        dest=root/'research'/out;dest.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(src/name,dest)
     for name in ['navestopicalbibl00nave.epub','collectionofprom00clar.epub','dailylightondail00lond.epub','bible-topics-dataset-main.zip','MORNING JANUARY 1.html','MORNING JULY 1.html','PRECIOUS BIBLE PROMISES; compiled by Samuel Clarke, D.D. (1675-1729).html']:
         p=src/name
         if p.exists():shutil.copy2(p,root/'research/sources'/p.name)
     (root/'research/sources').joinpath('ORIGIN.md').write_text('Original source files are kept for reproducibility. Check source-specific rights before public distribution.\n',encoding='utf8')
-    print(json.dumps({'bible_books':len(bible['books']),'bible_cards':len(bible['cards']),'daily_entries':len(daily_entries),'unmapped_daily_verse_refs':unmapped_daily},ensure_ascii=False,indent=2))
+    from build_daily_library import build, compact, OUTPUT, PROVENANCE
+    runtime, provenance = build(root)
+    (root/OUTPUT).write_bytes(compact(runtime))
+    (root/PROVENANCE).write_bytes(json.dumps(provenance,ensure_ascii=False,indent=2).encode()+b'\n')
+    print(json.dumps({'bible_books':len(bible['books']),'bible_cards':len(bible['cards']),'daily_entries':runtime['counts']['entries'],'unmapped_daily_verse_refs':0},ensure_ascii=False,indent=2))
 
 if __name__=='__main__':main()

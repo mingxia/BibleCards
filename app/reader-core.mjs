@@ -73,8 +73,8 @@ export function resolveTopicLibrary(bible, library) {
   return {topics,passages};
 }
 
-export function readingCard(bible, library, target) {
-  return typeof target === 'number' ? bible.cards[target] : library?.passages.get(target)?.card;
+export function readingCard(bible, library, target, daily=null) {
+  return typeof target === 'number' ? bible.cards[target] : library?.passages.get(target)?.card ?? daily?.segments.get(target)?.card;
 }
 
 // Horizontal gestures leave the reviewed passage and resume whole-Bible order.
@@ -102,4 +102,91 @@ export function continuousTarget(bible, library, target, scope) {
   const ids = library?.topics.find(t=>t.id===scope)?.passageIds ?? [];
   const position = ids.indexOf(target);
   return position >= 0 ? ids[position+1] ?? null : null;
+}
+
+// Daily Light preserves the original citation group sequence (even repeated
+// or descending verse references). Only the verified row(s) are read aloud.
+const DAILY_COUNTS={entries:732,referenceGroups:5712,verseReferences:7731,orderedRows:7728,uniqueRowsPerEntry:7710,repeatedRowsAcrossGroups:18,nonAscendingGroups:22,combinedBoundaryExceptions:6,headingCorrections:1,historicalReviewedEntries:33};
+const DAILY_BOUNDARIES=new Set(['01-23.evening.2:9045:0:3','01-29.evening.2:8174:1:3','02-11.morning.7:9771:0:7','04-22.evening.3:7844:0:9','05-31.morning.1:11880:0:5','06-17.evening.4:7939:0:6']);
+const expandVerseLabel=label=>label.split(/[,，、]/).flatMap(p=>{
+  const m=p.trim().match(/^(\d+)(?:\s*[-–—]\s*(\d+))?$/);
+  if(!m)throw Error('晨晚读经文节号无效');
+  const a=Number(m[1]),z=Number(m[2]??m[1]);
+  if(a<1||z<a||z-a>=200)throw Error('晨晚读经文节号范围无效');
+  return Array.from({length:z-a+1},(_,i)=>a+i);
+});
+function sequenceLabel(verses){
+  const spans=[];
+  let first=verses[0],last=first;
+  for(const v of verses.slice(1)){
+    if(v===last+1){last=v;continue}
+    spans.push(first===last?String(first):first+'-'+last);first=last=v;
+  }
+  spans.push(first===last?String(first):first+'-'+last);
+  return spans.join(',');
+}
+export function resolveDailyLibrary(bible,daily){
+  if(daily.schemaVersion!==1||daily.libraryId!=='biblecards-daily-light-v1'||daily.status!=='reviewed-reference-mapping'||
+      daily.localization?.language!=='zh-Hans'||daily.localization?.editionId!=='cmn-cu89s'||daily.localization?.bibleBlobSha!=='e141ecda73b9df7663d454e676223d609f24d6d7'||
+      daily.sourceBlobSha!=='683a2bdfea1f80c733d65fc0044f4bbdd8a6f984'||daily.sourceReviewBlobSha!=='b314f9b7a523f858a22147d56ac001d1da0c34ab')
+    throw Error('正式晨晚读库版本不兼容');
+  for(const [k,v] of Object.entries(DAILY_COUNTS))if(daily.counts?.[k]!==v)throw Error('正式晨晚读统计校验失败');
+  const index=new Map(),rowVerses=new Map();
+  bible.cards.forEach((card,cardId)=>card[7].forEach(([label],rowIndex)=>{
+    const vals=expandVerseLabel(label),key=cardId+':'+rowIndex;
+    rowVerses.set(key,vals);
+    for(const v of vals){
+      const ref=bible.books[card[0]][0]+':'+card[1]+':'+v;
+      if(index.has(ref))throw Error('晨晚读底本节号有歧义');
+      index.set(ref,[cardId,rowIndex]);
+    }
+  }));
+  const dates=[];
+  for(let month=1;month<=12;month++)
+    for(let day=1;day<=new Date(Date.UTC(2000,month,0)).getUTCDate();day++)
+      for(const period of ['morning','evening'])dates.push([String(month).padStart(2,'0')+'-'+String(day).padStart(2,'0'),period]);
+  if(daily.entries?.length!==dates.length)throw Error('晨晚读日期不完整');
+  const segments=new Map(),entries=[],seenEx=new Set();
+  let referenceGroups=0,verseReferences=0,orderedRows=0,uniqueRowsPerEntry=0,repeatedRowsAcrossGroups=0,nonAscendingGroups=0;
+  daily.entries.forEach((entry,i)=>{
+    const [date,period]=dates[i];
+    if(entry.date!==date||entry.period!==period||!entry.groups?.length)throw Error('晨晚读日期或顺序错误');
+    const ids=[],seenRows=new Set();
+    entry.groups.forEach((g,position)=>{
+      const id='daily:'+date+':'+period+':'+position,bookIndex=bible.books.findIndex(b=>b[0]===g.book);
+      if(bookIndex<0||!Number.isInteger(g.chapter)||!g.verses?.length||new Set(g.verses).size!==g.verses.length||g.verses.some(v=>!Number.isInteger(v)||v<1))throw Error('晨晚读原著引用无效: '+id);
+      const expected=[],rowKeys=new Set();
+      for(const v of g.verses){
+        const address=index.get(g.book+':'+g.chapter+':'+v);
+        if(!address)throw Error('晨晚读经文不存在: '+id);
+        const k=address.join(':');
+        if(!rowKeys.has(k)){expected.push(address);rowKeys.add(k)}
+      }
+      if(JSON.stringify(expected)!==JSON.stringify(g.rows))throw Error('晨晚读经文行与引用不一致: '+id);
+      const boundaries=[],rows=[],actualVerses=[];
+      for(const [cardId,rowIndex] of expected){
+        const k=cardId+':'+rowIndex,original=bible.cards[cardId][7][rowIndex],vv=rowVerses.get(k);
+        const additionalVerses=vv.filter(v=>!g.verses.includes(v));
+        if(additionalVerses.length){
+          const exKey=[date,period,position].join('.')+':'+k+':'+additionalVerses.join(',');
+          if(!DAILY_BOUNDARIES.has(exKey)||seenEx.has(exKey))throw Error('未裁决的中文合并节: '+id);
+          seenEx.add(exKey);boundaries.push({row:[cardId,rowIndex],label:original[0],additionalVerses});
+        }
+        rows.push(original);actualVerses.push(...vv);
+        if(seenRows.has(k))repeatedRowsAcrossGroups++;
+        seenRows.add(k);
+      }
+      if(JSON.stringify(g.combinedBoundaries??[])!==JSON.stringify(boundaries))throw Error('晨晚读合并节裁决不一致: '+id);
+      const prefix=bible.books[bookIndex][1]+' '+g.chapter+':';
+      const mark=prefix+sequenceLabel(actualVerses),requestedMark=prefix+sequenceLabel(g.verses);
+      segments.set(id,{id,date,period,position,mark,requestedMark,combinedBoundary:boundaries.length>0,card:[bookIndex,g.chapter,rows[0][0],rows[rows.length-1][0],1,1,true,rows]});
+      ids.push(id);referenceGroups++;verseReferences+=g.verses.length;orderedRows+=rows.length;
+      if(g.verses.some((v,i)=>i>0&&v<g.verses[i-1]))nonAscendingGroups++;
+    });
+    uniqueRowsPerEntry+=seenRows.size;
+    entries.push({date,period,segmentIds:ids});
+  });
+  const observed={referenceGroups,verseReferences,orderedRows,uniqueRowsPerEntry,repeatedRowsAcrossGroups,nonAscendingGroups,combinedBoundaryExceptions:seenEx.size};
+  for(const [k,v] of Object.entries(observed))if(DAILY_COUNTS[k]!==v)throw Error('晨晚读实际映射统计失败: '+k);
+  return {entries,segments};
 }

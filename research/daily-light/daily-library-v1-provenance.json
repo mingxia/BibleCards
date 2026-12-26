@@ -1,0 +1,726 @@
+{
+  "status": "reviewed-reference-mapping",
+  "scope": "All archived raw references replayed through documented fourth-round corrections, independently parsed and mapped in source order; full Chinese verse rows, not English excerpt-level translation",
+  "rawNormalizationReplay": {
+    "entries": 732,
+    "specificHistoricalCorrections": 14,
+    "mismatches": 0
+  },
+  "inputs": {
+    "research/daily-light/daily-light-round4.json": "683a2bdfea1f80c733d65fc0044f4bbdd8a6f984",
+    "research/daily-light/daily-light-round4-audit.json": "b314f9b7a523f858a22147d56ac001d1da0c34ab",
+    "public/data/bible-cards.json": "e141ecda73b9df7663d454e676223d609f24d6d7"
+  },
+  "counts": {
+    "entries": 732,
+    "referenceGroups": 5712,
+    "verseReferences": 7731,
+    "orderedRows": 7728,
+    "uniqueRowsPerEntry": 7710,
+    "repeatedRowsAcrossGroups": 18,
+    "nonAscendingGroups": 22,
+    "combinedBoundaryExceptions": 6,
+    "headingCorrections": 1,
+    "historicalReviewedEntries": 33
+  },
+  "runtimeBlobSha": "fbf8a8306eeccdce0eb3a67458d33bb5431351da",
+  "approvedExceptions": [
+    {
+      "date": "01-23",
+      "period": "evening",
+      "groupIndex": 2,
+      "reference": "Isa . 4:4",
+      "requestedVerses": [
+        4
+      ],
+      "row": [
+        9045,
+        0
+      ],
+      "label": "3-4",
+      "additionalVerses": [
+        3
+      ],
+      "decision": "preserve-indivisible-verified-chinese-row-and-disclose"
+    },
+    {
+      "date": "01-29",
+      "period": "evening",
+      "groupIndex": 2,
+      "reference": "Psa . 92:1,2",
+      "requestedVerses": [
+        1,
+        2
+      ],
+      "row": [
+        8174,
+        1
+      ],
+      "label": "2-3",
+      "additionalVerses": [
+        3
+      ],
+      "decision": "preserve-indivisible-verified-chinese-row-and-disclose"
+    },
+    {
+      "date": "02-11",
+      "period": "morning",
+      "groupIndex": 7,
+      "reference": "Isa . 65:6",
+      "requestedVerses": [
+        6
+      ],
+      "row": [
+        9771,
+        0
+      ],
+      "label": "6-7",
+      "additionalVerses": [
+        7
+      ],
+      "decision": "preserve-indivisible-verified-chinese-row-and-disclose"
+    },
+    {
+      "date": "04-22",
+      "period": "evening",
+      "groupIndex": 3,
+      "reference": "Psa . 49:6-8",
+      "requestedVerses": [
+        6,
+        7,
+        8
+      ],
+      "row": [
+        7844,
+        0
+      ],
+      "label": "8-9",
+      "additionalVerses": [
+        9
+      ],
+      "decision": "preserve-indivisible-verified-chinese-row-and-disclose"
+    },
+    {
+      "date": "05-31",
+      "period": "morning",
+      "groupIndex": 1,
+      "reference": "Hos . 12:3,4",
+      "requestedVerses": [
+        3,
+        4
+      ],
+      "row": [
+        11880,
+        0
+      ],
+      "label": "4-5",
+      "additionalVerses": [
+        5
+      ],
+      "decision": "preserve-indivisible-verified-chinese-row-and-disclose"
+    },
+    {
+      "date": "06-17",
+      "period": "evening",
+      "groupIndex": 4,
+      "reference": "Psa . 63:3-5",
+      "requestedVerses": [
+        3,
+        4,
+        5
+      ],
+      "row": [
+        7939,
+        0
+      ],
+      "label": "5-6",
+      "additionalVerses": [
+        6
+      ],
+      "decision": "preserve-indivisible-verified-chinese-row-and-disclose"
+    }
+  ],
+  "preservedRepeatedRows": [
+    {
+      "date": "01-14",
+      "period": "morning",
+      "groupIndex": 7,
+      "row": [
+        14017,
+        0
+      ],
+      "reference": "John 14:8-10",
+      "decision": "preserve-source-reference-order"
+    },
+    {
+      "date": "03-08",
+      "period": "evening",
+      "groupIndex": 6,
+      "row": [
+        15562,
+        0
+      ],
+      "reference": "II Tim . 1:12",
+      "decision": "preserve-source-reference-order"
+    },
+    {
+      "date": "03-17",
+      "period": "evening",
+      "groupIndex": 4,
+      "row": [
+        15944,
+        1
+      ],
+      "reference": "I John 2:16",
+      "decision": "preserve-source-reference-order"
+    },
+    {
+      "date": "04-06",
+      "period": "evening",
+      "groupIndex": 5,
+      "row": [
+        9103,
+        0
+      ],
+      "reference": "Isa . 9:6",
+      "decision": "preserve-source-reference-order"
+    },
+    {
+      "date": "04-06",
+      "period": "evening",
+      "groupIndex": 7,
+      "row": [
+        9103,
+        0
+      ],
+      "reference": "Isa . 9:6",
+      "decision": "preserve-source-reference-order"
+    },
+    {
+      "date": "05-03",
+      "period": "evening",
+      "groupIndex": 1,
+      "row": [
+        15119,
+        0
+      ],
+      "reference": "II Cor . 7:1",
+      "decision": "preserve-source-reference-order"
+    },
+    {
+      "date": "05-22",
+      "period": "evening",
+      "groupIndex": 4,
+      "row": [
+        14746,
+        0
+      ],
+      "reference": "Rom . 8:26,27",
+      "decision": "preserve-source-reference-order"
+    },
+    {
+      "date": "06-10",
+      "period": "evening",
+      "groupIndex": 4,
+      "row": [
+        15419,
+        1
+      ],
+      "reference": "Col . 3:12,13",
+      "decision": "preserve-source-reference-order"
+    },
+    {
+      "date": "06-22",
+      "period": "evening",
+      "groupIndex": 9,
+      "row": [
+        15107,
+        2
+      ],
+      "reference": "II Cor . 5:14,15",
+      "decision": "preserve-source-reference-order"
+    },
+    {
+      "date": "07-19",
+      "period": "evening",
+      "groupIndex": 2,
+      "row": [
+        8449,
+        2
+      ],
+      "reference": "Psa . 133:3",
+      "decision": "preserve-source-reference-order"
+    },
+    {
+      "date": "08-17",
+      "period": "morning",
+      "groupIndex": 6,
+      "row": [
+        15837,
+        1
+      ],
+      "reference": "Jas . 5:16,17",
+      "decision": "preserve-source-reference-order"
+    },
+    {
+      "date": "08-23",
+      "period": "evening",
+      "groupIndex": 2,
+      "row": [
+        9559,
+        1
+      ],
+      "reference": "Isa . 46:4",
+      "decision": "preserve-source-reference-order"
+    },
+    {
+      "date": "09-22",
+      "period": "morning",
+      "groupIndex": 11,
+      "row": [
+        8983,
+        2
+      ],
+      "reference": "Song 5:13",
+      "decision": "preserve-source-reference-order"
+    },
+    {
+      "date": "09-29",
+      "period": "morning",
+      "groupIndex": 10,
+      "row": [
+        15958,
+        2
+      ],
+      "reference": "I John 3:16",
+      "decision": "preserve-source-reference-order"
+    },
+    {
+      "date": "11-17",
+      "period": "evening",
+      "groupIndex": 5,
+      "row": [
+        15268,
+        1
+      ],
+      "reference": "Gal . 6:8-10",
+      "decision": "preserve-source-reference-order"
+    },
+    {
+      "date": "12-17",
+      "period": "morning",
+      "groupIndex": 5,
+      "row": [
+        13861,
+        0
+      ],
+      "reference": "John 6:63",
+      "decision": "preserve-source-reference-order"
+    },
+    {
+      "date": "12-20",
+      "period": "morning",
+      "groupIndex": 1,
+      "row": [
+        15277,
+        1
+      ],
+      "reference": "Eph . 1:4",
+      "decision": "preserve-source-reference-order"
+    },
+    {
+      "date": "12-26",
+      "period": "morning",
+      "groupIndex": 1,
+      "row": [
+        15050,
+        2
+      ],
+      "reference": "I Cor . 15:58",
+      "decision": "preserve-source-reference-order"
+    }
+  ],
+  "preservedNonAscendingGroups": [
+    {
+      "date": "01-09",
+      "period": "evening",
+      "groupIndex": 4,
+      "reference": "John 6:35,34",
+      "verses": [
+        35,
+        34
+      ]
+    },
+    {
+      "date": "02-03",
+      "period": "evening",
+      "groupIndex": 1,
+      "reference": "Job 34:21,2",
+      "verses": [
+        21,
+        2
+      ]
+    },
+    {
+      "date": "02-16",
+      "period": "evening",
+      "groupIndex": 1,
+      "reference": "Psa . 38:9,4",
+      "verses": [
+        9,
+        4
+      ]
+    },
+    {
+      "date": "02-24",
+      "period": "morning",
+      "groupIndex": 8,
+      "reference": "John 16:26,27,24",
+      "verses": [
+        26,
+        27,
+        24
+      ]
+    },
+    {
+      "date": "03-14",
+      "period": "evening",
+      "groupIndex": 4,
+      "reference": "Psa . 119:9,50,11,16,42,72,93,103,104",
+      "verses": [
+        9,
+        50,
+        11,
+        16,
+        42,
+        72,
+        93,
+        103,
+        104
+      ]
+    },
+    {
+      "date": "03-21",
+      "period": "evening",
+      "groupIndex": 6,
+      "reference": "Heb . 2:17,15",
+      "verses": [
+        17,
+        15
+      ]
+    },
+    {
+      "date": "03-22",
+      "period": "evening",
+      "groupIndex": 4,
+      "reference": "Eph . 6:14,12,13",
+      "verses": [
+        14,
+        12,
+        13
+      ]
+    },
+    {
+      "date": "03-26",
+      "period": "morning",
+      "groupIndex": 2,
+      "reference": "I Cor . 12:11,7",
+      "verses": [
+        11,
+        7
+      ]
+    },
+    {
+      "date": "03-31",
+      "period": "evening",
+      "groupIndex": 7,
+      "reference": "Prov . 4:19,18",
+      "verses": [
+        19,
+        18
+      ]
+    },
+    {
+      "date": "04-29",
+      "period": "morning",
+      "groupIndex": 2,
+      "reference": "Psa . 119:75,71,67",
+      "verses": [
+        75,
+        71,
+        67
+      ]
+    },
+    {
+      "date": "06-20",
+      "period": "morning",
+      "groupIndex": 6,
+      "reference": "Matt . 25:37,38,40,34",
+      "verses": [
+        37,
+        38,
+        40,
+        34
+      ]
+    },
+    {
+      "date": "06-28",
+      "period": "evening",
+      "groupIndex": 4,
+      "reference": "Psa . 119:165,103,104",
+      "verses": [
+        165,
+        103,
+        104
+      ]
+    },
+    {
+      "date": "07-03",
+      "period": "evening",
+      "groupIndex": 5,
+      "reference": "John 15:16,5",
+      "verses": [
+        16,
+        5
+      ]
+    },
+    {
+      "date": "07-12",
+      "period": "evening",
+      "groupIndex": 8,
+      "reference": "Gal . 6:2,1",
+      "verses": [
+        2,
+        1
+      ]
+    },
+    {
+      "date": "07-27",
+      "period": "morning",
+      "groupIndex": 2,
+      "reference": "John 1:18,14",
+      "verses": [
+        18,
+        14
+      ]
+    },
+    {
+      "date": "08-01",
+      "period": "evening",
+      "groupIndex": 8,
+      "reference": "Matt . 10:30,29,31",
+      "verses": [
+        30,
+        29,
+        31
+      ]
+    },
+    {
+      "date": "08-09",
+      "period": "evening",
+      "groupIndex": 3,
+      "reference": "Gen . 13:11,10,13",
+      "verses": [
+        11,
+        10,
+        13
+      ]
+    },
+    {
+      "date": "08-29",
+      "period": "evening",
+      "groupIndex": 1,
+      "reference": "Psa . 91:5,4",
+      "verses": [
+        5,
+        4
+      ]
+    },
+    {
+      "date": "10-03",
+      "period": "morning",
+      "groupIndex": 1,
+      "reference": "Song 8:7,6",
+      "verses": [
+        7,
+        6
+      ]
+    },
+    {
+      "date": "10-03",
+      "period": "evening",
+      "groupIndex": 2,
+      "reference": "I Cor . 12:28,11",
+      "verses": [
+        28,
+        11
+      ]
+    },
+    {
+      "date": "10-24",
+      "period": "evening",
+      "groupIndex": 2,
+      "reference": "Eccl . 2:22,23,17",
+      "verses": [
+        22,
+        23,
+        17
+      ]
+    },
+    {
+      "date": "12-23",
+      "period": "evening",
+      "groupIndex": 1,
+      "reference": "John 5:26,21",
+      "verses": [
+        26,
+        21
+      ]
+    }
+  ],
+  "headingCorrections": [
+    {
+      "date": "09-09",
+      "period": "morning",
+      "sourceHeading": "EVENING SEPTEMBER 9",
+      "sourceFile": "MORNING JULY 1.html",
+      "sourceParagraph": 881,
+      "decision": "correct-period-confirmed-by-source-order-and-saved-historical-edition",
+      "historicalEvidence": "dailylightondail00lond.epub EPUB/page_263.html, SEPTEMBER 9; same opening Luke 1:53"
+    }
+  ],
+  "historicalReviewedEntries": [
+    {
+      "date": "02-04",
+      "period": "evening"
+    },
+    {
+      "date": "03-03",
+      "period": "evening"
+    },
+    {
+      "date": "03-06",
+      "period": "morning"
+    },
+    {
+      "date": "03-10",
+      "period": "morning"
+    },
+    {
+      "date": "03-26",
+      "period": "morning"
+    },
+    {
+      "date": "04-01",
+      "period": "morning"
+    },
+    {
+      "date": "04-08",
+      "period": "morning"
+    },
+    {
+      "date": "04-13",
+      "period": "morning"
+    },
+    {
+      "date": "04-16",
+      "period": "morning"
+    },
+    {
+      "date": "04-18",
+      "period": "morning"
+    },
+    {
+      "date": "05-03",
+      "period": "morning"
+    },
+    {
+      "date": "05-30",
+      "period": "evening"
+    },
+    {
+      "date": "06-19",
+      "period": "evening"
+    },
+    {
+      "date": "06-26",
+      "period": "morning"
+    },
+    {
+      "date": "06-28",
+      "period": "evening"
+    },
+    {
+      "date": "07-03",
+      "period": "morning"
+    },
+    {
+      "date": "07-09",
+      "period": "morning"
+    },
+    {
+      "date": "07-14",
+      "period": "evening"
+    },
+    {
+      "date": "07-16",
+      "period": "evening"
+    },
+    {
+      "date": "08-02",
+      "period": "evening"
+    },
+    {
+      "date": "08-08",
+      "period": "evening"
+    },
+    {
+      "date": "08-15",
+      "period": "evening"
+    },
+    {
+      "date": "08-21",
+      "period": "evening"
+    },
+    {
+      "date": "08-22",
+      "period": "evening"
+    },
+    {
+      "date": "09-23",
+      "period": "evening"
+    },
+    {
+      "date": "10-01",
+      "period": "evening"
+    },
+    {
+      "date": "10-15",
+      "period": "evening"
+    },
+    {
+      "date": "10-23",
+      "period": "evening"
+    },
+    {
+      "date": "10-25",
+      "period": "morning"
+    },
+    {
+      "date": "10-26",
+      "period": "evening"
+    },
+    {
+      "date": "11-12",
+      "period": "evening"
+    },
+    {
+      "date": "11-28",
+      "period": "morning"
+    },
+    {
+      "date": "12-10",
+      "period": "evening"
+    }
+  ]
+}

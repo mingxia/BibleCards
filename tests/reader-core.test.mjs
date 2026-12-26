@@ -96,3 +96,38 @@ for(const path of ['/data/bible-cards.json','/data/daily.json','/data/topic-libr
 assert.equal((await offlineRequest('/data/topics.json')).type,'error');
 assert.equal((await offlineRequest('/data/missing.json')).type,'error');
 console.log('Offline worker: complete precache, failed-install isolation, old cache removal and no legacy/data-to-HTML fallback checked');
+
+import {resolveDailyLibrary} from '../app/reader-core.mjs';
+const dailyRaw=readFileSync(new URL('../public/data/daily.json',import.meta.url));
+assert.equal(createHash('sha1').update('blob '+dailyRaw.length+'\0').update(dailyRaw).digest('hex'),'fbf8a8306eeccdce0eb3a67458d33bb5431351da');
+const dailyJson=JSON.parse(dailyRaw), daily=resolveDailyLibrary(bible,dailyJson);
+assert.equal(daily.entries.length,732);
+assert.equal(daily.segments.size,5712);
+let dailyRows=0,dailyExceptions=0;
+for(const e of dailyJson.entries){
+  const entry=daily.entries.find(x=>x.date===e.date&&x.period===e.period);
+  assert.equal(entry.segmentIds.length,e.groups.length);
+  for(const [position,g] of e.groups.entries()){
+    const id=entry.segmentIds[position],segment=daily.segments.get(id),card=readingCard(bible,library,id,daily);
+    const expected=g.rows.map(([i,j])=>bible.cards[i][7][j]);
+    assert.deepEqual(card[7],expected,id);
+    assert.equal(card[7].flatMap(([,text])=>splitText(text)).join(''),expected.map(r=>r[1]).join(''),id);
+    if(g.combinedBoundaries){assert(segment.combinedBoundary);assert.notEqual(segment.mark,segment.requestedMark);dailyExceptions++;}
+    else{assert(!segment.combinedBoundary);assert.equal(segment.mark,segment.requestedMark);}
+    dailyRows+=expected.length;
+  }
+}
+assert.equal(dailyRows,7728);assert.equal(dailyExceptions,6);
+assert.equal(readingCard(bible,library,'daily:01-01:morning:0'),undefined);
+assert.throws(()=>resolveDailyLibrary(bible,[]));
+for(const mutate of [
+  d=>d.entries[0].groups[0].rows.push([0,0]),
+  d=>d.entries[0].groups[0].rows.reverse(),
+  d=>d.entries[0].groups.pop(),
+  d=>d.entries.reverse(),
+  d=>delete d.entries.find(e=>e.date==='01-23'&&e.period==='evening').groups[2].combinedBoundaries,
+  d=>d.localization.bibleBlobSha='incorrect',
+]){
+  const broken=structuredClone(dailyJson);mutate(broken);assert.throws(()=>resolveDailyLibrary(bible,broken));
+}
+console.log('Daily Light: 732 entries, 5,712 exact ordered groups, 7,728 rendered/speech rows and 6 disclosed combined boundaries; corruption rejected');

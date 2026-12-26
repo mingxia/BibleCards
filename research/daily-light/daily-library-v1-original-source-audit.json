@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "sourceFilesSha256": {
+    "MORNING JANUARY 1.html": "a6ff35d590d316c8e879e6b5a196b4d9a704c5db94c186b4a5bca43b95a23ef3",
+    "MORNING JULY 1.html": "d3fc95a4e572a9d50d88eef590bf2bc957466c836d914071841330bd249d0977",
+    "dailylightondail00lond.epub": "76bbce33d24d5d23df806ffbc25d2aa14101d1aadd8c1fd1fe87b009c93df684"
+  },
+  "htmlAudits": [
+    {
+      "sourceFile": "MORNING JANUARY 1.html",
+      "entries": 364,
+      "paragraphs": 2305,
+      "matchedHeadings": 364,
+      "matchedRawReferences": 364,
+      "matchedBodyParagraphCounts": 364
+    },
+    {
+      "sourceFile": "MORNING JULY 1.html",
+      "entries": 368,
+      "paragraphs": 2316,
+      "matchedHeadings": 368,
+      "matchedRawReferences": 368,
+      "matchedBodyParagraphCounts": 368
+    }
+  ],
+  "totalEntries": 732,
+  "historicalCorrectionsWithMatchingOriginalEnglishBody": 33,
+  "headingCorrectionEvidence": {
+    "date": "09-09",
+    "period": "morning",
+    "originalHeading": "EVENING SEPTEMBER 9",
+    "historicalFile": "dailylightondail00lond.epub",
+    "historicalPage": "EPUB/page_263.html",
+    "check": "September 9 heading and identical opening sentence (punctuation normalized); both adjacent daily headings and source sequence also agree"
+  },
+  "scope": "Original HTML headings, reference paragraphs, original raw reference strings, body paragraph counts, historical 33 corrected entries and September 9 period; not an exhaustive cross-edition English excerpt-to-KJV comparison"
+}

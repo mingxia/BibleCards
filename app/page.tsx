@@ -1,7 +1,7 @@
 'use client';
 import type React from 'react';
-import { splitText, resolveTopicLibrary, readingCard, sequentialTarget, continuousTarget } from './reader-core.mjs';
-import type { ReadingTarget, ResolvedLibrary } from './reader-core.mjs';
+import { splitText, resolveTopicLibrary, resolveDailyLibrary, readingCard, sequentialTarget, continuousTarget } from './reader-core.mjs';
+import type { ReadingTarget, ResolvedLibrary, ResolvedDailyLibrary, DailyEntry } from './reader-core.mjs';
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { BookOpen, CalendarDays, ChevronDown, ChevronLeft, ChevronRight, Heart, LocateFixed, Settings2, Shuffle, X } from 'lucide-react';
 
@@ -9,9 +9,8 @@ type Verse = [string, string];
 type Book = [string, string];
 type BibleCard = [number,number,string,string,number,number,boolean,Verse[]];
 type Bible = {books:Book[];cards:BibleCard[];source:string;paragraphCount:number};
-type Daily = {date:string;period:'morning'|'evening';cardIds:number[];references:{raw:string;book:string;chapter:number;verses:number[]}[];sourceHeading:string};
 type Dialog = 'guide'|'scope'|'settings'|'locate'|'daily'|'stats'|'favourites'|null;
-type Context = {kind:'normal'}|{kind:'daily';date:string;period:'morning'|'evening';indices:number[];position:number;returnTarget:ReadingTarget;returnAnchor:number};
+type Context = {kind:'normal'}|{kind:'daily';date:string|null;entryDate:string;period:'morning'|'evening';indices:string[];position:number;returnTarget:ReadingTarget;returnAnchor:number};
 const TOPIC_POSITION = 'biblecards.topic-position.v1';
 const ADDRESS = 'biblecards.address.v1';
 const sentences=(card:BibleCard)=>card[7].flatMap(([verse,text])=>splitText(text).map((text,i)=>({verse,text,first:i===0})));
@@ -41,7 +40,7 @@ export default function Page(){
   const [bible,setBible]=useState<Bible|null>(null);
   const [library,setLibrary]=useState<ResolvedLibrary|null>(null);
   const topics=useMemo(()=>library?.topics??[],[library]);
-  const [daily,setDaily]=useState<Daily[]>([]);
+  const [daily,setDaily]=useState<ResolvedDailyLibrary|null>(null);
   const [loadError,setLoadError]=useState('');
   const [target,setTarget]=useState<ReadingTarget>(0);
   const [scope,setScope]=useState('all');
@@ -72,7 +71,8 @@ export default function Page(){
   const swipeRef=useRef<{x:number;y:number;time:number;longText:boolean;scrollTop:number;scrollLimit:number}|null>(null);
   const timerRef=useRef<number|undefined>(undefined);
   const passage=typeof target==='string'?library?.passages.get(target):undefined;
-  const current = bible?readingCard(bible,library,target):undefined;
+  const dailySegment=typeof target==='string'?daily?.segments.get(target):undefined;
+  const current = bible?readingCard(bible,library,target,daily):undefined;
   const lines=useMemo(()=>current?sentences(current):[],[current]);
   const [anchor,setAnchor]=useState(0);
   const [located,setLocated]=useState(-1);
@@ -110,7 +110,7 @@ export default function Page(){
   const backCard=queued===null||!bible?null:readingCard(bible,library,queued);
   useEffect(()=>()=>{window.clearTimeout(moveTimer.current);window.clearTimeout(returnTimer.current)},[]);
   const activeTopic = topics.find(t=>t.id===scope);
-  const scopeLabel = context.kind==='daily' ? (context.period==='morning'?'今日晨读':'今日晚读') : (activeTopic?.label??'全本圣经');
+  const scopeLabel = context.kind==='daily' ? (context.date?'今日':context.entryDate+' ')+(context.period==='morning'?'晨读':'晚读') : (activeTopic?.label??'全本圣经');
 
   useEffect(()=>{
     if('serviceWorker' in navigator){
@@ -126,24 +126,25 @@ export default function Page(){
     Promise.all([
       fetch('/data/bible-cards.json').then(r=>{if(!r.ok)throw new Error('中文圣经全文尚未入库');return r.arrayBuffer()}),
       fetch('/data/topic-library.json').then(r=>{if(!r.ok)throw new Error('正式主题库尚未入库');return r.arrayBuffer()}),
-      fetch('/data/daily.json').then(r=>{if(!r.ok)throw new Error('晨晚读数据尚未入库');return r.json() as Promise<Daily[]>})
-    ]).then(async ([bytes,topicBytes,d])=>{
+      fetch('/data/daily.json').then(r=>{if(!r.ok)throw new Error('晨晚读数据尚未入库');return r.arrayBuffer()})
+    ]).then(async ([bytes,topicBytes,dailyBytes])=>{
       const b=JSON.parse(new TextDecoder().decode(bytes)) as Bible;
       const t=JSON.parse(new TextDecoder().decode(topicBytes));
+      const d=JSON.parse(new TextDecoder().decode(dailyBytes));
       if(globalThis.crypto?.subtle){
         const gitBlobSha=async(data:ArrayBuffer)=>{
           const header=new TextEncoder().encode('blob '+data.byteLength+'\0');
           const contents=new Uint8Array(header.length+data.byteLength);contents.set(header);contents.set(new Uint8Array(data),header.length);
           return Array.from(new Uint8Array(await crypto.subtle.digest('SHA-1',contents)),x=>x.toString(16).padStart(2,'0')).join('');
         };
-        const [bibleSha,topicSha]=await Promise.all([gitBlobSha(bytes),gitBlobSha(topicBytes)]);
-        if(bibleSha!==t.localization?.bibleBlobSha||topicSha!=='7118114abff999cb2bb795d46b15f8b314e5bd65')throw new Error('正式主题库或中文底本版本不一致');
+        const [bibleSha,topicSha,dailySha]=await Promise.all([gitBlobSha(bytes),gitBlobSha(topicBytes),gitBlobSha(dailyBytes)]);
+        if(bibleSha!==t.localization?.bibleBlobSha||topicSha!=='7118114abff999cb2bb795d46b15f8b314e5bd65'||dailySha!=='fbf8a8306eeccdce0eb3a67458d33bb5431351da')throw new Error('正式主题库、晨晚读或中文底本版本不一致');
       }
       if(gone)return;
       if(b.books.length!==66||b.cards.length!==16255)throw new Error('经文数据校验失败，未通过完整性检查');
       const resolved=resolveTopicLibrary(b,t);
-      if(!Array.isArray(d)||d.length!==732)throw new Error('晨晚读数据不完整');
-      setBible(b);setLibrary(resolved);setDaily(d);
+      const dailyResolved=resolveDailyLibrary(b,d);
+      setBible(b);setLibrary(resolved);setDaily(dailyResolved);
       const savedAddress=read<{book:number;chapter:number;first:string;part:number;verse:string;anchor:number;sentence?:boolean}|null>(ADDRESS,null);
       let restored=Math.min(b.cards.length-1,Math.max(0,read(PROGRESS,0)));
       if(savedAddress){const exact=b.cards.findIndex(c=>c[0]===savedAddress.book&&c[1]===savedAddress.chapter&&c[2]===savedAddress.first&&c[4]===savedAddress.part);const fallback=b.cards.findIndex(c=>c[0]===savedAddress.book&&c[1]===savedAddress.chapter&&c[7].some(v=>v[0]===savedAddress.verse));if(exact>=0||fallback>=0){restored=exact>=0?exact:fallback;const ls=sentences(b.cards[restored]);const v=ls.findIndex(v=>v.verse===savedAddress.verse);const a=savedAddress.anchor;setAnchor(savedAddress.sentence===true&&ls[a]?.verse===savedAddress.verse?a:Math.max(0,v))}}
@@ -153,7 +154,7 @@ export default function Page(){
       setFontSize(Math.max(22,Math.min(42,Math.round(cfg.fontSize/2)*2)));setRate(cfg.rate);setMorningTime(cfg.morningTime);setEveningTime(cfg.eveningTime);const validScope=resolved.topics.find(t=>t.id===cfg.scope);setScope(validScope?.id??'all');
       const savedTopic=read<{id:string;anchor:number}|null>(TOPIC_POSITION,null);
       if(savedTopic&&validScope?.passageIds.includes(savedTopic.id)){const card=resolved.passages.get(savedTopic.id)?.card;if(card){setTarget(savedTopic.id);setAnchor(Math.max(0,Math.min(sentences(card).length-1,Number.isInteger(savedTopic.anchor)?savedTopic.anchor:0)))}}
-      setFavourites(read<ReadingTarget[]>(FAVS,[]).filter(id=>typeof id==='number'?Number.isInteger(id)&&id>=0&&id<b.cards.length:resolved.passages.has(id)));const saved=read<Record<string,number>>(STATS,{});setHistory(saved);historyRef.current=saved;
+      setFavourites(read<ReadingTarget[]>(FAVS,[]).filter(id=>typeof id==='number'?Number.isInteger(id)&&id>=0&&id<b.cards.length:(resolved.passages.has(id)||dailyResolved.segments.has(id))));const saved=read<Record<string,number>>(STATS,{});setHistory(saved);historyRef.current=saved;
       setCompleted(read(COMPLETED,[]));setNow(new Date());setFirstEntry(true);
     }).catch(e=>!gone&&setLoadError(String(e)));
     return ()=>{gone=true};
@@ -191,11 +192,11 @@ export default function Page(){
     timerRef.current=window.setTimeout(()=>setNotice(''),3600);
   },[]);
   const changeTo=useCallback((next:ReadingTarget,direction:'left'|'right'|'up'|'down'='left',quiet=false,nextAnchor?:number)=>{
-    const b=bible;if(!b)return;const card=readingCard(b,library,next);if(!card)return;
+    const b=bible;if(!b)return;const card=readingCard(b,library,next,daily);if(!card)return;
     if(!quiet)stopSpeech();
     window.clearTimeout(moveTimer.current);movingRef.current=false;setReturnPoint(null);setLocated(-1);setAnchor(nextAnchor??(direction==='right'?Math.max(0,sentences(card).length-1):0));if(next!==positionRef.current.target)setPages([]);setTarget(next);setCurrentVerse(-1);setAnim('page-turn-'+direction);
     window.setTimeout(()=>setAnim(''),230);
-  },[bible,library,stopSpeech]);
+  },[bible,library,daily,stopSpeech]);
   const closeDaily=useCallback(()=>{
     if(context.kind!=='daily')return;
     stopSpeech();setContext({kind:'normal'});setLocated(-1);setAnchor(context.returnAnchor);setPages([]);setTarget(context.returnTarget);
@@ -208,7 +209,7 @@ export default function Page(){
       if(p>=0&&p<pages.length){stopSpeech();setAnchor(pages[p][0]);return}
     }
     if(c.context.kind==='daily'){
-      const p=c.context.position+(direction==='right'?-1:1);
+      const p=c.context.position+(direction==='right'||direction==='down'?-1:1);
       if(p<0||p>=c.context.indices.length){showNotice('当天的经文已经读完');return}
       setContext({...c.context,position:p});changeTo(c.context.indices[p],direction);return;
     }
@@ -238,7 +239,7 @@ export default function Page(){
     setContinuous(keepGoing);setReading(true);setPaused(false);
     const speakPart=(cardIdx:ReadingTarget,verseIdx:number)=>{
       if(tokenRef.current!==myToken)return;
-      const c=readingCard(bible,library,cardIdx);if(!c){setReading(false);return}
+      const c=readingCard(bible,library,cardIdx,daily);if(!c){setReading(false);return}
       const verses=sentences(c);
       if(verseIdx>=verses.length){
         if(!keepGoing){stopSpeech();return}
@@ -266,7 +267,7 @@ export default function Page(){
       try{speechSynthesis.resume();speechSynthesis.speak(u)}catch{stopSpeech();showNotice('语音服务暂时不可用')}
     };
     window.setTimeout(()=>speakPart(startCard,startVerse),120);
-  },[bible,library,rate,stopSpeech,commitStudy,showNotice]);
+  },[bible,library,daily,rate,stopSpeech,commitStudy,showNotice]);
   const tapSentence=(i:number)=>{
     setLocated(-1);setAnchor(i);
     if(reading&&currentVerse===i&&!paused){tokenRef.current++;commitStudy();try{speechSynthesis.cancel()}catch{}utterRef.current=null;setPaused(true);return}
@@ -314,18 +315,34 @@ export default function Page(){
     stopSpeech();setScope(id);setCategory('');setDialog(null);
     if(id!=='all'){const pool=topics.find(t=>t.id===id)?.passageIds??[];if(pool.length)changeTo(pickRandom(pool,target,recentRef.current),'up')}else if(passage){changeTo(passage.first.cardId,'left',false,Math.max(0,sentences(bible!.cards[passage.first.cardId]).findIndex(v=>v.verse===bible!.cards[passage.first.cardId][7][passage.first.rowIndex][0])))}
   };
+  const openDaily=(entry:DailyEntry,position:number,completionDate:string|null)=>{
+    if(!entry.segmentIds[position])return;
+    stopSpeech();setContext({kind:'daily',period:entry.period,date:completionDate,entryDate:entry.date,indices:entry.segmentIds,position,returnTarget:context.kind==='daily'?context.returnTarget:target,returnAnchor:context.kind==='daily'?context.returnAnchor:activeAnchor});
+    window.clearTimeout(moveTimer.current);movingRef.current=false;setAnim('');setLocated(-1);setAnchor(0);if(target!==entry.segmentIds[position])setPages([]);setReturnPoint(null);setTarget(entry.segmentIds[position]);setDialog(null);setFirstEntry(false);
+  };
   const startDaily=(period:'morning'|'evening')=>{
-    const d=now??new Date();const entry=daily.find(x=>x.date===monthDay(d)&&x.period===period);
-    if(!entry||!entry.cardIds.length){showNotice('今天的晨晚读数据尚不可用');return}
-    stopSpeech();setContext({kind:'daily',period,date:dateKey(d),indices:entry.cardIds,position:0,returnTarget:context.kind==='daily'?context.returnTarget:target,returnAnchor:context.kind==='daily'?context.returnAnchor:activeAnchor});
-    window.clearTimeout(moveTimer.current);movingRef.current=false;setAnim('');setLocated(-1);setAnchor(0);setPages([]);setReturnPoint(null);setTarget(entry.cardIds[0]);setDialog(null);setFirstEntry(false);
+    const d=now??new Date();const entry=daily?.entries.find(x=>x.date===monthDay(d)&&x.period===period);
+    if(!entry||!entry.segmentIds.length){showNotice('今天的晨晚读数据尚不可用');return}
+    openDaily(entry,0,dateKey(d));
   };
   const finishDaily=()=>{
-    if(context.kind==='daily'){
+    if(context.kind==='daily'&&context.date){
       const key=`${context.date}-${context.period}`;
       const next=[...new Set([...completed,key])];setCompleted(next);localStorage.setItem(COMPLETED,JSON.stringify(next));
+      closeDaily();showNotice('已记录本次晨晚读');return;
     }
-    closeDaily();showNotice('已记录本次晨晚读');
+    closeDaily();showNotice('已结束本次读经');
+  };
+  const openFavourite=(id:ReadingTarget)=>{
+    const segment=typeof id==='string'?daily?.segments.get(id):undefined;
+    if(segment){
+      const entry=daily?.entries.find(e=>e.date===segment.date&&e.period===segment.period);
+      if(entry)openDaily(entry,segment.position,null);
+      return;
+    }
+    setContext({kind:'normal'});
+    if(typeof id==='string')setScope(topics.find(t=>t.id===scope&&t.passageIds.includes(id))?.id??topics.find(t=>t.passageIds.includes(id))?.id??'all');
+    changeTo(id);setDialog(null);
   };
   const toggleFavourite=()=>{
     const next=favourites.includes(target)?favourites.filter(x=>x!==target):[target,...favourites];
@@ -347,7 +364,7 @@ export default function Page(){
   const eveningDue=currentTime>=eveningTime&&!completed.includes(`${today}-evening`);
   const canPrompt=!reading&&!dialog&&firstEntry&&context.kind==='normal'&&(morningDue||eveningDue);
   const currentBook=current&&bible?bible.books[current[0]][1]:'';
-  const mark=passage?.mark??(current?`${currentBook} ${current[1]}:${current[2]}${current[3]!==current[2]?'-'+current[3]:''}`:'');
+  const mark=dailySegment?.mark??passage?.mark??(current?`${currentBook} ${current[1]}:${current[2]}${current[3]!==current[2]?'-'+current[3]:''}`:'');
   const isFavourite=favourites.includes(target);
   const scopeNames=[...new Set(topics.map(t=>t.category))];
 
@@ -369,22 +386,22 @@ export default function Page(){
     <section className="reading" aria-label="圣经阅读区域">
       <div className="edge-card" aria-hidden="true">{backCard&&context.kind==='normal'&&<><strong>{typeof queued==='string'?library?.passages.get(queued)?.mark:`${bible.books[backCard[0]][1]} ${backCard[1]}:${backCard[2]}`}</strong><p>{backCard[7][0]?.[1]}</p></>}</div>
       <article className={`card ${anim}`} style={{'--verse-size':`${fontSize}px`} as React.CSSProperties} onTouchStart={onSwipeStart} onTouchMove={onSwipeMove} onTouchEnd={onSwipeEnd} onTouchCancel={()=>{swipeRef.current=null}}>
-        <div className="card-head"><div className="reference">{mark}</div><div className="card-controls">
+        <div className="card-head"><div><div className="reference">{mark}</div>{dailySegment?.combinedBoundary&&<div className="note daily-boundary">原著：{dailySegment.requestedMark}；中文合并节完整保留</div>}</div><div className="card-controls">
           <button className={`seg ${reading&&!continuous?'active':''}`} onClick={()=>reading&&!continuous?stopSpeech():speak(target,anchor,false)} aria-label="单读本卡">单读</button>
           <button className={`seg ${reading&&continuous?'active':''}`} onClick={()=>reading&&continuous?stopSpeech():speak(target,anchor,true)} aria-label="连续朗读">连读</button>
         </div></div>
         <div className="verses" ref={viewportRef} aria-live="off">{visible.map(i=>{const item=lines[i];if(!item)return null;const {verse:v,text}=item;return <div className={`verse ${reading&&currentVerse===i?'active':located===i?'located':''}`} key={i} onClick={()=>tapSentence(i)} role="button" tabIndex={0} onKeyDown={e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();tapSentence(i)}}}>{(item.first||i===visible[0])&&<sup>{v}</sup>}<span className="verse-text">{text}</span></div>})}</div>
         <div className="verse-measure" ref={measureRef} aria-hidden="true">{lines.map(({verse:v,text},i)=><div className="verse" key={i}><sup>{v}</sup><span className="verse-text">{text}</span></div>)}</div>
-        <div className="footnote"><span>{context.kind==='daily'?'今日经文 '+(context.position+1)+' / '+context.indices.length:passage&&activeTopic?`主题 · ${activeTopic.label}`:'完整圣经 · 66 卷'}</span><button className="iconbtn" aria-label={isFavourite?'取消收藏':'收藏经文'} title={isFavourite?'取消收藏':'收藏经文'} onClick={toggleFavourite}><Heart size={21} fill={isFavourite?'#873f37':'none'}/></button></div>
+        <div className="footnote"><span>{context.kind==='daily'?'经文 '+(context.position+1)+' / '+context.indices.length:passage&&activeTopic?`主题 · ${activeTopic.label}`:'完整圣经 · 66 卷'}</span><button className="iconbtn" aria-label={isFavourite?'取消收藏':'收藏经文'} title={isFavourite?'取消收藏':'收藏经文'} onClick={toggleFavourite}><Heart size={21} fill={isFavourite?'#873f37':'none'}/></button></div>
       </article>
       {returnPoint&&!movingRef.current&&context.kind==='normal'&&<button className="return-reading" onClick={()=>{stopSpeech();setTarget(returnPoint.target);setAnchor(returnPoint.anchor);setPages([]);setReturnPoint(null)}}>↶ 回到刚才</button>}
     </section>
     <nav className="footer" aria-label="经文翻页及随机范围">
       <button className="squarebtn" title="上一段经文" aria-label="上一段经文" onClick={()=>nextCard('right')}><ChevronLeft size={27}/></button>
-      <div className="footer-center"><button className="scope-pill" onClick={()=>context.kind==='daily'?showNotice('完成晨晚读后可选择主题'):setDialog('scope')}><Shuffle size={16}/><span>{scopeLabel}</span><ChevronDown size={15}/></button><div style={{marginTop:6}}>左右顺序 · 上下随机</div></div>
+      <div className="footer-center"><button className="scope-pill" onClick={()=>context.kind==='daily'?showNotice('完成晨晚读后可选择主题'):setDialog('scope')}><Shuffle size={16}/><span>{scopeLabel}</span><ChevronDown size={15}/></button><div style={{marginTop:6}}>{context.kind==='daily'?'按原著顺序阅读':'左右顺序 · 上下随机'}</div></div>
       <button className="squarebtn" title="下一段经文" aria-label="下一段经文" onClick={()=>nextCard('left')}><ChevronRight size={27}/></button>
     </nav>
-    {context.kind==='daily'&&<div className="action-row" style={{justifyContent:'center',paddingBottom:4}}><button className="outlinebtn" onClick={closeDaily}>返回原阅读位置</button><button className="solidbtn" onClick={finishDaily}>完成本次{context.period==='morning'?'晨读':'晚读'}</button></div>}
+    {context.kind==='daily'&&<div className="action-row" style={{justifyContent:'center',paddingBottom:4}}><button className="outlinebtn" onClick={closeDaily}>返回原阅读位置</button><button className="solidbtn" onClick={finishDaily}>{context.date?'完成本次'+(context.period==='morning'?'晨读':'晚读'):'结束本次读经'}</button></div>}
     {notice&&<div role="status" style={{position:'fixed',zIndex:30,bottom:105,left:'50%',transform:'translateX(-50%)',background:'#873f37',color:'white',padding:'11px 20px',borderRadius:12,maxWidth:'85vw',textAlign:'center',fontSize:13}}>{notice}</div>}
     {dialog&&<div className="dialog-cover" onClick={closeDialog}><div className="dialog" role="dialog" aria-modal="true" onClick={e=>e.stopPropagation()}>
       <div className="dialog-title"><h2>{dialog==='guide'?'如何阅读卡片圣经':dialog==='scope'?'选择随机阅读范围':dialog==='settings'?'设置':dialog==='locate'?'经文定位':dialog==='daily'?'今日晨读与晚读':dialog==='stats'?'听读记录':'我的收藏'}</h2><button className="iconbtn" onClick={closeDialog} aria-label="关闭"><X size={24}/></button></div>
@@ -423,7 +440,7 @@ export default function Page(){
         <p className="note">只统计浏览器确认朗读启动后的时间；数据仅保存在当前设备，不上传服务器。</p>
       </>}
       {dialog==='favourites'&&<>
-        {favourites.length===0?<p className="empty">还没有收藏。轻点经文卡片下方的爱心即可收藏。</p>:<div className="small-list">{favourites.map(i=>{const c=readingCard(bible,library,i);return c?<button key={i} className="small-item" onClick={()=>{setContext({kind:'normal'});if(typeof i==='string')setScope(topics.find(t=>t.id===scope&&t.passageIds.includes(i))?.id??topics.find(t=>t.passageIds.includes(i))?.id??'all');changeTo(i);setDialog(null)}}><strong>{typeof i==='string'?library?.passages.get(i)?.mark:`${bible.books[c[0]][1]} ${c[1]}:${c[2]}`}</strong><span>{c[7][0]?.[1].slice(0,16)}…</span></button>:null})}</div>}
+        {favourites.length===0?<p className="empty">还没有收藏。轻点经文卡片下方的爱心即可收藏。</p>:<div className="small-list">{favourites.map(i=>{const c=readingCard(bible,library,i,daily);return c?<button key={i} className="small-item" onClick={()=>openFavourite(i)}><strong>{typeof i==='string'?(daily?.segments.get(i)?.mark??library?.passages.get(i)?.mark):`${bible.books[c[0]][1]} ${c[1]}:${c[2]}`}</strong><span>{c[7][0]?.[1].slice(0,16)}…</span></button>:null})}</div>}
       </>}
     </div></div>}
   </main>;

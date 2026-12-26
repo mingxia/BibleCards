@@ -13,3 +13,5 @@
 
 /* 3D: sentence-level playback and pagination */
 .verse[role=button]{cursor:pointer}.verse[role=button]:focus-visible{outline:2px solid var(--accent);outline-offset:2px}.verses{touch-action:none}/* Touch scrolling is handled by the reader only on oversize pages. */
+
+.card-controls{flex-shrink:0}.reference{overflow-wrap:anywhere}.daily-boundary{margin-top:4px;font-size:12px;line-height:1.45}
